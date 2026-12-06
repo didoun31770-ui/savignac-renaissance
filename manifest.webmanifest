@@ -1,0 +1,25 @@
+{
+  "id": "./renaissance-v2.html",
+  "name": "Château de Savignac-Mona",
+  "short_name": "Savignac-Mona",
+  "lang": "fr",
+  "start_url": "./renaissance-v2.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f0e7",
+  "theme_color": "#303b42",
+  "icons": [
+    {
+      "src": "images/pwa-croquis.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "images/logo-croquis.png",
+      "sizes": "708x472",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
