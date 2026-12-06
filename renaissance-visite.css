@@ -1,0 +1,29 @@
+#main .visit-enrichment{margin-block:clamp(28px,6vw,72px);color:var(--ink);scroll-margin-top:var(--top,110px)}
+#main .visit-enrichment h2{margin-bottom:.55em}
+#main .visit-enrichment p{line-height:1.55}
+#main .visit-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2.4vw,25px);margin-top:20px}
+#main .visit-cards figure,#main .visit-illustration{margin:0}
+#main .visit-cards img,#main .visit-illustration img{width:100%;height:auto;display:block;background:var(--paper,#f4f0e7)}
+#main .visit-photo img{aspect-ratio:4/3;object-fit:cover}
+#main .visit-cards figcaption{padding:10px 0}
+#main .visit-cards figcaption strong{display:block;margin-bottom:.3em}
+#main .visit-illustration{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(15px,4vw,40px);margin-top:24px}
+#main .visit-illustration img{object-fit:contain;aspect-ratio:3/2}
+#main .visit-table{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#main .visit-suite-facts{margin:0;border:1px solid currentColor;padding:14px;min-width:0}
+#main .visit-suite-facts h3{margin:0 0 .6em;font-size:1.15rem}
+#main .visit-suite-facts dl{margin:0}
+#main .visit-suite-facts dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:8px;margin:.28em 0;align-items:start}
+#main .visit-suite-facts dd{margin:0}
+#main .visit-suite-facts dt{font-weight:600}
+#main .visit-share{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin-block:.6rem}
+#main .visit-share [aria-live]{font-size:.92rem}
+#main .visit-share input{max-width:100%;font-size:1rem}
+#main .visit-reperage figure{display:flex;flex-direction:column;align-items:start}
+#main .visit-reperage figure button{margin-top:auto}
+#main .visit-art-link{margin-block:14px}
+#main .visit-focus:focus{outline:none}
+@media(max-width:720px){#main .visit-cards,#main .visit-table,#main .visit-illustration{grid-template-columns:1fr}#main .visit-reperage figure{margin-block:4px}#main .visit-cards img{max-height:320px}}
+#main .visit-reperage figure details{margin:0 0 12px;width:100%}
+#main .visit-reperage figure details img{margin-top:8px;aspect-ratio:auto;object-fit:contain}
+#main .visit-focus,#main #suite-aile-est{scroll-margin-top:155px}
