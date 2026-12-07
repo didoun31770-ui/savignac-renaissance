@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Cartes de visite NFC | Château de Savignac-Mona</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f4f0e7; color: #303b42; font: 16px/1.5 system-ui, sans-serif }
+    main { max-width: 960px; margin: auto; padding: 28px 16px 40px }
+    h1, h2 { font: normal 1.65rem Georgia, serif }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 }
+    p { margin: 0 0 18px }
+    h2 { margin: 24px 0 8px }
+    article { border: 1px solid #c8bea9; border-radius: 12px; padding: clamp(12px, 3vw, 24px); background: #faf8f3 }
+    article h2 { margin-top: 0 }
+    img { display: block; width: 100%; height: auto; border-radius: 7px }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px }
+    a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 1px solid #303b42; border-radius: 7px; color: #303b42; text-decoration: none }
+    .primary { background: #303b42; color: #faf8f3 }
+    a:focus-visible { outline: 3px solid #a87b36; outline-offset: 3px }
+    table { width: 100%; border-collapse: collapse; text-align: left }
+    td, th { padding: 8px 5px; border-bottom: 1px solid #d5ccba }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Cartes de visite NFC</h1>
+    <p>Château de Savignac-Mona</p>
+    <article>
+      <h2>Maquette du 7 décembre 2026</h2>
+      <p>Rectos et versos à valider. Les QR codes sont des exemples de présentation.</p>
+      <img src="apercu-nfc-2026-12-07.webp" alt="Rectos et versos des cartes Visiteurs, Propriétaires et Développeur">
+      <nav aria-label="Fichiers de la maquette">
+        <a class="primary" href="maquette-nfc-2026-12-07.png" download>Télécharger la planche PNG</a>
+        <a href="https://github.com/didoun31770-ui/savignac-renaissance/tree/main/images/cartes-de-visite">Ouvrir le dossier GitHub</a>
+      </nav>
+      <h2>Les trois profils</h2>
+      <table>
+        <thead><tr><th scope="col">Profil</th><th scope="col">Couleur</th><th scope="col">Libellé au verso</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">Visiteurs</th><td>Écru</td><td>Votre séjour</td></tr>
+        <tr><th scope="row">Propriétaires</th><td>Anthracite</td><td>Espace de gestion</td></tr>
+        <tr><th scope="row">Développeur</th><td>Bleu ardoise</td><td>Portail technique</td></tr>
+        </tbody>
+      </table>
+    </article>
+  </main>
+</body>
+</html>
