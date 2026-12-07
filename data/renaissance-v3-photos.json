@@ -1,0 +1,25 @@
+{
+  "images/1000051746.webp": {
+    "title": "Photo de contrôle · Galerie uniquement",
+    "caption": "Affectation de démonstration sur Renaissance V3.",
+    "targets": [
+      "galerie"
+    ]
+  },
+  "images/1000076420.webp": {
+    "title": "Photo de contrôle · Galerie, mariage et réceptions",
+    "caption": "Affectation de démonstration sur Renaissance V3.",
+    "targets": [
+      "galerie",
+      "mariage",
+      "receptions"
+    ]
+  },
+  "images/1000076365.webp": {
+    "title": "Photo de contrôle · Mariage uniquement",
+    "caption": "Affectation de démonstration sur Renaissance V3.",
+    "targets": [
+      "mariage"
+    ]
+  }
+}
