@@ -34,3 +34,10 @@ Préserver les fonctionnalités du site (chambres, galerie, plans, réceptions, 
 
 ## Gouvernance documentaire alignée sur Ispagnac (16/12/2026)
 Index : `REGISTRES.md`. Quatre registres permanents : `REGISTRE-A-FAIRE.md` (feuille de route), `REGISTRE-IDEES.md` (propositions), `REGISTRE-REPRISE.md` (état et prompt), `REGISTRE-VALIDATIONS.md` (preuves). Consulter l'index et les deux registres principaux avant tout changement ; mettre à jour les quatre selon les événements. Distinguer idée, décision, développement, test, publication et validation utilisateur. Les registres Ispagnac ont été consultés comme modèle ; éviter de reproduire leur accumulation historique massive, préférer des synthèses maintenables et l'historique Git.
+
+## Jalon technique du 16/12/2026 — bascule V3
+- Branche de sauvegarde de l'ancien état : `backup-avant-bascule-v3-20261216`.
+- `index.html` remplacé par le contenu de `renaissance-v3.html`, titre officiel et robots index/follow, bandeau de test retiré ; commit `a9dbf1bb8d3f92ca35b6f11155e7bd4a8c97f10d`.
+- `manifest.webmanifest` : `start_url` vers `./index.html`, `id` vers `./` ; commit `953f6a8bded1469d33e21b4b7609118f5a62b85a`.
+- Vérification statique initiale anti-Base64 sur la page source : OK. Tests navigateur, liens, publication GitHub Pages et domaine OVH : non encore validés.
+- Livret `/livret/` reportable après Noël, décision utilisateur ; priorité à la publication du site et aux portails familiaux.
