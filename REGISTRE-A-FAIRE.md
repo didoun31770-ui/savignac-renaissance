@@ -22,3 +22,8 @@ Décision utilisateur du 16 décembre 2026 : `renaissance-v3.html` reconnu visue
 - **Livret d'accueil (`SAV-004`) :** non commencé ; livraison facultative pour Noël, report explicitement autorisé après les fêtes si nécessaire.
 - **Portails familiaux (père, frère, oncle, tante, etc.) :** livraisons à prioriser également avant Noël ; suivre leurs tâches dans leurs dépôts respectifs, sans présumer de leur état de validation.
 - **POST-001 | Priorité basse | Reporté après les fêtes :** réaliser un inventaire rétrospectif des conversations ChatGPT par projet, identifier les fils archivables, sauvegarder les décisions manquantes dans les registres et ne rien supprimer. Tâche transversale à reporter aussi dans le second cerveau dès que son registre central est identifié.
+
+## Décision de gouvernance — cadeau Noël 2026
+- **SAV-010 | Haute | Décidé, à mettre en œuvre** — Séparer une version de démonstration stable (branche publiée) des révisions de travail ; validation de la mère et de Bruno avant promotion des changements.
+- **SAV-011 | Haute | Décidé** — Site présenté à Noël comme maquette évolutive, sans ouverture commerciale immédiate ; contenus, textes et photos provisoires jusqu'à arbitrage familial.
+- **SAV-012 | Moyenne | À clarifier avec les intéressés** — Définir les droits d'accès GitHub et la gouvernance éditoriale entre la mère, Bruno et l'administrateur technique, sans partager d'identifiants.
