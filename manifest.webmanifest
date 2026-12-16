@@ -1,9 +1,9 @@
 {
-  "id": "./renaissance-v2.html",
+  "id": "./",
   "name": "Château de Savignac-Mona",
   "short_name": "Savignac-Mona",
   "lang": "fr",
-  "start_url": "./renaissance-v2.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f4f0e7",
