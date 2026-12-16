@@ -64,3 +64,11 @@ Le site est un **cadeau de Noël** destiné à la mère de l'utilisateur et à B
 L'utilisateur refuse la création de branches supplémentaires : les développements doivent se faire directement sur `main`, avec commits traçables et rollback via l'historique Git. La recommandation antérieure de créer une branche de travail est annulée. Le site reste un prototype évolutif. DATAtourisme est le chantier prioritaire.
 ## Inspection du moteur commun
 Dépôt `didoun31770-ui/tourisme-mutualise` confirmé accessible. `README.md` le décrit comme base de données touristique commune ; aucun `index.html` à la racine (404). `snapshots/active.json` indique le snapshot actif `snapshot-970f257713242b3dbed3866fb3565043a26e90de5cc5668195789b8035701296`, avec 5 450 éléments Savignac (nombre rapporté par le manifeste, pas validé par lecture des fiches). Ne pas traiter l'URL GitHub Pages du dépôt comme une interface vérifiée. Il reste à identifier les fichiers et le contrat de consommation réellement utilisés par Ispagnac. Aucune intégration applicative encore réalisée.
+
+## Investigation Ispagnac DATAtourisme — 16/12/2026
+- Source vérifiée : `didoun31770-ui/ispagnac-demo/prototype-tourisme-v92/index.html` et `app.js`, moteur Explorer V9.9.10.
+- Le portail charge `prototype-tourisme-v92/?explorer=1&v=1030&source=tour` dans une iframe (`js/app.js`).
+- Le moteur accepte `?zone=savignac` et adapte le titre ; coordonnées initiales approximatives 43.52,0.98 (à vérifier).
+- Les données sont lues dans `https://didoun31770-ui.github.io/tourisme-mutualise/data/tourisme-index-60/savignac/manifest.json`, puis dans sept segments `bands` chargés selon le rayon ; fiches détails chargées à la demande. Repli local Ispagnac `../data/tourisme-index-60/savignac/`.
+- Filtres : 5/10/20/30/40/50/60 km, catégories, recherche, événements, carte Leaflet, photos externes, favoris ; fonctionnalités collaboratives liées à Firebase Ispagnac à ne pas importer telles quelles.
+- Intégration Savignac : adapter une copie autonome du module de présentation dans le dépôt Savignac, tout en réutilisant la base distante unique. Éviter la dépendance visuelle et Firebase au portail familial. Aucune modification Ispagnac.
