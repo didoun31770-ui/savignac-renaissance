@@ -1,0 +1,22 @@
+# REGISTRE-VALIDATIONS — Château de Savignac-Mona
+Dernière mise à jour : 2026-12-16.
+
+## Objet
+Journal des preuves : séparer le développement, les tests automatisés, la publication et la validation utilisateur. Les déclarations sans preuve restent « à vérifier ».
+
+| ID | Date | Périmètre | Résultat observé | Nature de la preuve | État |
+|---|---|---|---|---|---|
+| VAL-001 | 2026-12-16 | Identification du site | L'utilisateur a ouvert le lien Renaissance V3 et confirmé « C'est bien lui ». | Validation utilisateur explicite | Validé : identité de la version |
+| VAL-002 | 2026-12-16 | Ancien site `index.html` | Fichier de 3 839 874 octets identifié comme ancienne version ; ne plus le considérer comme référence. | Inventaire GitHub et décision utilisateur | Décision validée, archivage non exécuté |
+| VAL-003 | 2026-12-16 | Nouveau nom et URL | « Château de Savignac-Mona » pour le site principal, `/livret/` pour le livret. | Décision utilisateur dans la conversation | Décision validée, publication non effectuée |
+| VAL-004 | 2026-12-16 | Base64 | Purge historique rappelée et acceptée comme déjà faite ; conserver contrôle automatisé à chaque livraison. | Historique conversationnel, non audit actuel | Audit historique non répété |
+| VAL-005 | 2026-12-16 | Registres projet | Deux registres existants, création de deux registres complémentaires et index documentaire. | Commits GitHub à vérifier | Documentation mise en place |
+| VAL-006 | 2026-12-16 | DATAtourisme Savignac | Raccordement au moteur mutualisé prévu. | Décision d'architecture | Non développé, non testé |
+| VAL-007 | 2026-12-16 | Livret d'accueil | Livret avec charte du site, URL `/livret/`, DATAtourisme approfondi. | Décision utilisateur | Non développé, non testé |
+
+## Protocole de validation
+1. Avant modification : noter SHA, version active, dépendances et possibilité de retour arrière.
+2. Après développement : tests syntaxiques, absence de Base64/Data URI, liens et intégrité des ressources, non-régression des fonctions existantes.
+3. Après publication : vérifier URL réelle, HTTPS, chargement sur ordinateur et smartphone, PWA si applicable.
+4. Inscrire les résultats et les liens vers commits ou runs GitHub Actions, sans assimiler tests automatiques et validation utilisateur.
+5. Seule une confirmation explicite de l'utilisateur permet le statut « validé par utilisateur ».
