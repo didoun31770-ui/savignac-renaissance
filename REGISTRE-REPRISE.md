@@ -1,0 +1,33 @@
+# REGISTRE-REPRISE — Château de Savignac-Mona
+Dernière mise à jour : 2026-12-16.
+
+## Contexte et décision validée
+Dépôt : https://github.com/didoun31770-ui/savignac-renaissance ; branche principale `main`.
+Le 16 décembre 2026, l'utilisateur a ouvert et reconnu la version `renaissance-v3.html` comme **le bon site**. Elle doit devenir le site principal « Château de Savignac-Mona ». URL de prévisualisation : https://didoun31770-ui.github.io/savignac-renaissance/renaissance-v3.html
+Ancien `index.html` : 3 839 874 octets, **ne pas utiliser comme référence**. `renaissance-v3.html` : 230 011 octets. L'ancien site doit être archivé et sorti du point d'entrée après vérification ; aucune suppression sans sauvegarde.
+Branches relevées : `main`, `backup-parc-v2-72-1`, `apercu/visite-et-reperage-20261206`.
+Le document `NON-REGRESSION.md` porte une ancienne référence V2.69 ; ne pas la confondre avec la validation V3.
+
+## Architecture actuelle constatée
+Site statique GitHub Pages ; ressources dans `images/` et `videos/chateau.mp4`, données dans `data/`. `manifest.webmanifest` pointe encore vers `renaissance-v2.html` : à corriger lors de la bascule. V3 contient une mention « test » et un `noindex` : à retirer seulement au moment de la publication officielle.
+L'ancien registre touristique `data/registre-touristique.json` fait 167 522 octets. Ne pas détruire avant migration vérifiée.
+Moteur partagé : https://github.com/didoun31770-ui/tourisme-mutualise ; publication https://didoun31770-ui.github.io/tourisme-mutualise/ ; territoires Ispagnac, Savignac-Mona, Jalberterie. Préserver la version Ispagnac validée.
+Domaine cible : https://chateaudesavignacmona.fr/ ; livret d'accueil envisagé sous `/accueil/` (adresse de travail, non publiée).
+
+## Décisions d'architecture
+- Site vitrine : sélection éditoriale « Alentours » puis accès au catalogue complet DATAtourisme.
+- Livret d'accueil : même charte graphique, informations pratiques du château, équipements, consignes, bonnes adresses, activités, sorties, cartes ; intégration DATAtourisme particulièrement développée.
+- Base touristique mutualisée, sans duplication massive ; séparation code, données et ressources graphiques ; chemins relatifs pour les ressources propres au site.
+- Purge historique Base64 déjà réalisée selon les échanges précédents ; ne pas relancer un audit complet inutilement. Garder le contrôle automatique anti-Base64 à chaque livraison.
+- Ne pas charger les médias volumineux ou les vidéos lors des audits.
+
+## État réel des opérations
+Réalisé : inventaire GitHub, identification V3 et confirmation visuelle utilisateur ; rédaction des deux registres.
+Non réalisé : changement de point d'entrée, archivage ancien index, modification du manifeste, raccordement DATAtourisme, création du livret, configuration domaine et tests navigateur.
+Aucune publication ni bascule effectuée à cette date.
+
+## Contrôles et risques
+Préserver les fonctionnalités du site (chambres, galerie, plans, réceptions, réservation, navigation, PWA), vérifier les chemins après renommage, tester sur ordinateur et mobile, vérifier HTTPS/DNS. Les contrôles statiques ne constituent pas une validation navigateur. Conserver un retour arrière par SHA/branche.
+
+## Prompt de reprise
+« Reprendre Château de Savignac-Mona dans `didoun31770-ui/savignac-renaissance`. Lire d'abord `REGISTRE-REPRISE.md`, `REGISTRE-A-FAIRE.md` et `NON-REGRESSION.md`, vérifier les SHA et l'état réel du dépôt. La version officielle reconnue par l'utilisateur est `renaissance-v3.html` (~230 Ko), pas l'ancien `index.html` (~3,84 Mo). Archiver l'ancien site sans perte, basculer le point d'entrée vers V3, harmoniser nom/PWA, raccorder Alentours au moteur `didoun31770-ui/tourisme-mutualise`, puis créer un livret d'accueil cohérent sous `/accueil/` avec DATAtourisme enrichi. Ne pas refaire la purge historique Base64 ; maintenir contrôles automatiques. Ne pas modifier Ispagnac. Préserver rollback et actualiser les deux registres après chaque jalon. » 
