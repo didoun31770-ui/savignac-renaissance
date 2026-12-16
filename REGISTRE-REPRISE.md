@@ -56,3 +56,6 @@ Le 16/12/2026, après ouverture de `https://didoun31770-ui.github.io/savignac-re
 - Contrôle HTTP/DNS externe depuis l'environnement : non concluant (résolution DNS indisponible pour les deux domaines testés), **ne pas déduire une panne publique**.
 - Avant d'ajouter `CNAME`, vérifier les réglages GitHub Pages (Custom domain) et la zone DNS OVH. Éviter de modifier le DNS à l'aveugle ou d'interrompre le site de prévisualisation.
 - Demander la valeur affichée dans GitHub > Settings > Pages > Custom domain, puis procéder à la configuration et aux tests HTTPS.
+
+## Décision utilisateur — 16 décembre 2026 : statut maquette et propriété
+Le site est un **cadeau de Noël** destiné à la mère de l'utilisateur et à Bruno, qui en seront les propriétaires et participeront aux choix. L'utilisateur continuera à l'administrer avec eux. Le site est une **maquette prête à l'essai**, pas une mise en activité commerciale immédiate. Architecture et présentation prioritaires ; textes et photographies sont provisoires, de nombreuses révisions sont prévues après Noël. GitHub reste le référentiel versionné et GitHub Pages l'hébergement actuel ; OVH gère le domaine. Ne pas confondre connexion d'un domaine OVH avec migration vers hébergement OVH. Prévoir une branche stable publiée et une branche de travail pour éviter les publications accidentelles ; pas encore implémenté.
