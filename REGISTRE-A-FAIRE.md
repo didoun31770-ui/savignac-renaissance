@@ -31,3 +31,5 @@ Décision utilisateur du 16 décembre 2026 : `renaissance-v3.html` reconnu visue
 ## Décision utilisateur — développement direct, 16/12/2026
 - **SAV-010 : révisé** — Aucune nouvelle branche de développement ; travailler directement sur `main` avec commits ciblés et historique Git pour retour arrière. Ne pas imposer de séparation stable/travail.
 - **SAV-003 : priorité immédiate** — Raccorder le moteur DATAtourisme à partir de son vrai contrat de données ; `tourisme-mutualise` est un dépôt de snapshots et non une application web (`index.html` absent). Vérifier comment Ispagnac consomme les données avant toute intégration.
+
+- **SAV-003 — Investigation réalisée** : moteur `prototype-tourisme-v92/` identifié dans Ispagnac, `?zone=savignac` pris en charge, données mutualisées par manifeste et 7 segments. Prochaine action : adapter module autonome dans Savignac sans dépendances Firebase familiales ; tests HTTP, interface, non-régression et anti-Base64 encore à effectuer.
