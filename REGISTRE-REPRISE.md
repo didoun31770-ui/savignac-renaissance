@@ -49,3 +49,10 @@ Le 16/12/2026, après ouverture de `https://didoun31770-ui.github.io/savignac-re
 - `index.html` : texte provisoire « seront recensés » remplacé par une introduction éditoriale publique (marchés de Samatan, villages, promenades), commit `d41cc77a54ca5a49f8a2b237bf41ae1c8d2b8b02`.
 - Raccordement DATAtourisme **non effectué** : le dépôt `tourisme-mutualise` existe, mais son point d'entrée public et le contrat de données Savignac n'ont pas encore été identifiés et vérifiés. Ne pas insérer de lien présumé fonctionnel.
 - Contrôle statique anti-Base64 de la page modifiée : OK. Tests navigateur à faire.
+
+## Contrôle domaine du 16/12/2026
+- Fichier racine `CNAME` : absent (404 GitHub).
+- Workflows `.github/workflows/deploy.yml` et `pages.yml` : absents aux chemins vérifiés ; cela n'exclut pas une publication GitHub Pages depuis une branche.
+- Contrôle HTTP/DNS externe depuis l'environnement : non concluant (résolution DNS indisponible pour les deux domaines testés), **ne pas déduire une panne publique**.
+- Avant d'ajouter `CNAME`, vérifier les réglages GitHub Pages (Custom domain) et la zone DNS OVH. Éviter de modifier le DNS à l'aveugle ou d'interrompre le site de prévisualisation.
+- Demander la valeur affichée dans GitHub > Settings > Pages > Custom domain, puis procéder à la configuration et aux tests HTTPS.
