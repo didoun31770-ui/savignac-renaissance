@@ -82,3 +82,8 @@ Dépôt `didoun31770-ui/tourisme-mutualise` confirmé accessible. `README.md` le
 
 ## Étape suivante DATAtourisme — fiches détaillées (16/12/2026)
 Ajout de l'ouverture des fiches touristiques par clic dans `alentours/explorer.js` : chargement à la demande du JSON `details/...`, affichage description, adresse, téléphone et site officiel lorsqu'ils existent. Cache mémoire de session ; aucun stockage local des photos ni copie de la base. CSS dédié ajouté. Commits `e07e85cf6ab33fb7c93c6ea5802a037be42f5998` et `5b3e1b8a5b55b9bf6cc89b3a1e3c215b16b64984`. Tests de chargement dans navigateur et HTTP encore nécessaires ; aucune validation utilisateur acquise.
+
+## Jalon du 16/12/2026 — domaine et photographies
+- Domaine GitHub Pages et HTTPS validés par `curl` HTTP 200 après correction du cache DNS IPv6 de la box ; l'utilisateur confirme voir les résultats touristiques et la carte.
+- L'utilisateur signale l'absence de photos. Ajout direct sur `main` de photographies à chargement différé dans `alentours/explorer.js` et `alentours/explorer.css` ; source `normalized.mediaCandidates` des détails DATAtourisme, URL externe, crédit, repli si absence ou échec ; aucun média Base64 intégré. Commits `e76da3488be347f02c923f098777ea18ed4a4b17` et `d2d8be3d979c57410dcd4435d6c2d261690446ff`.
+- **Développé, pas encore testé/validé en navigateur.** Prochain test : recharger l'explorateur (Ctrl+F5), constater les photos de certaines fiches ; si aucune photo, inspecter URLs des détails et `mediaCandidates`. Préserver le moteur Ispagnac.
