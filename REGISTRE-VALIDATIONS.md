@@ -20,3 +20,5 @@ Journal des preuves : séparer le développement, les tests automatisés, la pub
 3. Après publication : vérifier URL réelle, HTTPS, chargement sur ordinateur et smartphone, PWA si applicable.
 4. Inscrire les résultats et les liens vers commits ou runs GitHub Actions, sans assimiler tests automatiques et validation utilisateur.
 5. Seule une confirmation explicite de l'utilisateur permet le statut « validé par utilisateur ».
+
+| VAL-008 | 2026-12-16 | Bascule page principale GitHub Pages | L'utilisateur confirme que l'URL racine affiche bien Renaissance V3, sans bandeau de test. | Validation visuelle utilisateur explicite | Validé : identité de la page publiée ; autres fonctions non testées |
