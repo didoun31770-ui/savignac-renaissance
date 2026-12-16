@@ -87,3 +87,9 @@ Ajout de l'ouverture des fiches touristiques par clic dans `alentours/explorer.j
 - Domaine GitHub Pages et HTTPS validés par `curl` HTTP 200 après correction du cache DNS IPv6 de la box ; l'utilisateur confirme voir les résultats touristiques et la carte.
 - L'utilisateur signale l'absence de photos. Ajout direct sur `main` de photographies à chargement différé dans `alentours/explorer.js` et `alentours/explorer.css` ; source `normalized.mediaCandidates` des détails DATAtourisme, URL externe, crédit, repli si absence ou échec ; aucun média Base64 intégré. Commits `e76da3488be347f02c923f098777ea18ed4a4b17` et `d2d8be3d979c57410dcd4435d6c2d261690446ff`.
 - **Développé, pas encore testé/validé en navigateur.** Prochain test : recharger l'explorateur (Ctrl+F5), constater les photos de certaines fiches ; si aucune photo, inspecter URLs des détails et `mediaCandidates`. Préserver le moteur Ispagnac.
+
+## Jalon du 16/12/2026 — réutilisation du moteur complet Ispagnac
+- Décision utilisateur : ne plus enrichir le moteur simplifié de Savignac, mais utiliser directement le moteur complet Ispagnac configuré `zone=savignac`.
+- `alentours/index.html` remplacé par un conteneur Savignac et une iframe vers `https://ispagnac.latelierdescuriosites.fr/prototype-tourisme-v92/index.html?zone=savignac&explorer=1` ; CSS adapté. Commits `3b3ddbfaee6a143ce8e4198e9c3a3cb265fb7cde`, `ba216feeea22f4232da1ac44da5cb04436b2246d`.
+- L'ancien `alentours/explorer.js` reste dans le dépôt, non chargé, pour retour arrière. Aucun changement dans le dépôt Ispagnac, aucune image embarquée.
+- **Non validé en navigateur :** vérifier accès iframe, photos, filtres, comportement retour, éventuelle restriction iframe/CSP et mobile. Si iframe inaccessible, revenir à la version précédente et choisir une intégration compatible.
