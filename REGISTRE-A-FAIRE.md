@@ -12,4 +12,6 @@ Mise à jour : 2026-12-16. Statuts distincts : décidé, à faire, en cours, tes
 | SAV-007 | Haute | À faire | Confirmer la version V3 de référence par SHA Git et documenter la validation utilisateur ; ne pas confondre avec l'ancien index. |
 | SAV-008 | Moyenne | À faire | Compléter le second cerveau sur le statut et les références Savignac-Mona, sans doublons. |
 
+| SAV-009 | Haute | Réalisé : documentation | Maintenir les quatre registres (tâches, idées, reprise, validations) et l'index REGISTRES.md à chaque jalon, suivant la méthode Ispagnac. |
+
 Décision utilisateur du 16 décembre 2026 : `renaissance-v3.html` reconnu visuellement comme le bon site. L'ancien index ne doit plus servir de référence ; ne pas le supprimer avant sauvegarde et vérification de la bascule. La purge Base64 a déjà été réalisée historiquement.
