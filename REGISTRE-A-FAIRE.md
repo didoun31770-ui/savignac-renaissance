@@ -33,3 +33,5 @@ Décision utilisateur du 16 décembre 2026 : `renaissance-v3.html` reconnu visue
 - **SAV-003 : priorité immédiate** — Raccorder le moteur DATAtourisme à partir de son vrai contrat de données ; `tourisme-mutualise` est un dépôt de snapshots et non une application web (`index.html` absent). Vérifier comment Ispagnac consomme les données avant toute intégration.
 
 - **SAV-003 — Investigation réalisée** : moteur `prototype-tourisme-v92/` identifié dans Ispagnac, `?zone=savignac` pris en charge, données mutualisées par manifeste et 7 segments. Prochaine action : adapter module autonome dans Savignac sans dépendances Firebase familiales ; tests HTTP, interface, non-régression et anti-Base64 encore à effectuer.
+
+- **SAV-003 — Prototype développé, tests navigateur en attente** : page `alentours/` créée et reliée à `index.html` ; filtres catégorie/rayon/recherche, carte/liste, données distantes avec repli Ispagnac. Compléter photos, fiches, mosaïque et filtres avancés après validation. Vérifier accès HTTP et CORS, état réel du dépôt mutualisé.
