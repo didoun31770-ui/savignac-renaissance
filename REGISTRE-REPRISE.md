@@ -44,3 +44,8 @@ Index : `REGISTRES.md`. Quatre registres permanents : `REGISTRE-A-FAIRE.md` (feu
 
 ## Validation utilisateur après bascule
 Le 16/12/2026, après ouverture de `https://didoun31770-ui.github.io/savignac-renaissance/`, l'utilisateur confirme : « Oui, c'est bien celui-ci ». Identité visuelle V3 à l'URL racine validée. Ne pas extrapoler cette validation aux liens, formulaires, PWA, mobile ou domaine personnalisé.
+
+## Jalon Alentours du 16/12/2026
+- `index.html` : texte provisoire « seront recensés » remplacé par une introduction éditoriale publique (marchés de Samatan, villages, promenades), commit `d41cc77a54ca5a49f8a2b237bf41ae1c8d2b8b02`.
+- Raccordement DATAtourisme **non effectué** : le dépôt `tourisme-mutualise` existe, mais son point d'entrée public et le contrat de données Savignac n'ont pas encore été identifiés et vérifiés. Ne pas insérer de lien présumé fonctionnel.
+- Contrôle statique anti-Base64 de la page modifiée : OK. Tests navigateur à faire.
