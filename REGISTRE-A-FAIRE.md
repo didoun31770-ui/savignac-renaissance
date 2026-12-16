@@ -37,3 +37,7 @@ Décision utilisateur du 16 décembre 2026 : `renaissance-v3.html` reconnu visue
 - **SAV-003 — Prototype développé, tests navigateur en attente** : page `alentours/` créée et reliée à `index.html` ; filtres catégorie/rayon/recherche, carte/liste, données distantes avec repli Ispagnac. Compléter photos, fiches, mosaïque et filtres avancés après validation. Vérifier accès HTTP et CORS, état réel du dépôt mutualisé.
 
 - **SAV-003 — Fiches détaillées développées, non testées en navigateur** : détails JSON à la demande, description, adresse, téléphone, liens officiels ; vérifier fonctionnement et présentation, ajouter photos/mosaïque ensuite.
+
+## SAV-010 — Photos DATAtourisme (16/12/2026)
+- **Statut : développé, non encore validé dans Chrome par l'utilisateur.** Chargement différé des images depuis `normalized.mediaCandidates` des fiches touristiques, crédits, repli si image absente, sans copie locale ni Base64.
+- **À vérifier :** affichage réel des photos dans les cartes, couverture photographique des fiches, mobile, filtres, erreurs réseau et non-régression.
