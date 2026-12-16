@@ -27,3 +27,7 @@ Décision utilisateur du 16 décembre 2026 : `renaissance-v3.html` reconnu visue
 - **SAV-010 | Haute | Décidé, à mettre en œuvre** — Séparer une version de démonstration stable (branche publiée) des révisions de travail ; validation de la mère et de Bruno avant promotion des changements.
 - **SAV-011 | Haute | Décidé** — Site présenté à Noël comme maquette évolutive, sans ouverture commerciale immédiate ; contenus, textes et photos provisoires jusqu'à arbitrage familial.
 - **SAV-012 | Moyenne | À clarifier avec les intéressés** — Définir les droits d'accès GitHub et la gouvernance éditoriale entre la mère, Bruno et l'administrateur technique, sans partager d'identifiants.
+
+## Décision utilisateur — développement direct, 16/12/2026
+- **SAV-010 : révisé** — Aucune nouvelle branche de développement ; travailler directement sur `main` avec commits ciblés et historique Git pour retour arrière. Ne pas imposer de séparation stable/travail.
+- **SAV-003 : priorité immédiate** — Raccorder le moteur DATAtourisme à partir de son vrai contrat de données ; `tourisme-mutualise` est un dépôt de snapshots et non une application web (`index.html` absent). Vérifier comment Ispagnac consomme les données avant toute intégration.
