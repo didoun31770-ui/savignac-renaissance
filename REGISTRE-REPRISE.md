@@ -41,3 +41,6 @@ Index : `REGISTRES.md`. Quatre registres permanents : `REGISTRE-A-FAIRE.md` (feu
 - `manifest.webmanifest` : `start_url` vers `./index.html`, `id` vers `./` ; commit `953f6a8bded1469d33e21b4b7609118f5a62b85a`.
 - Vérification statique initiale anti-Base64 sur la page source : OK. Tests navigateur, liens, publication GitHub Pages et domaine OVH : non encore validés.
 - Livret `/livret/` reportable après Noël, décision utilisateur ; priorité à la publication du site et aux portails familiaux.
+
+## Validation utilisateur après bascule
+Le 16/12/2026, après ouverture de `https://didoun31770-ui.github.io/savignac-renaissance/`, l'utilisateur confirme : « Oui, c'est bien celui-ci ». Identité visuelle V3 à l'URL racine validée. Ne pas extrapoler cette validation aux liens, formulaires, PWA, mobile ou domaine personnalisé.
