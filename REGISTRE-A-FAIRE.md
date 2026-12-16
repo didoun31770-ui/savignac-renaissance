@@ -5,7 +5,7 @@ Mise à jour : 2026-12-16. Statuts distincts : décidé, à faire, en cours, tes
 |---|---|---|---|
 | SAV-001 | Critique | Bascule réalisée ; tests navigateur en attente | Définir Renaissance V3 (`renaissance-v3.html`) comme site officiel ; préserver et archiver sans perte l'ancien `index.html` de 3,84 Mo ; vérifier les liens avant bascule. |
 | SAV-002 | Haute | Partiellement réalisé : titre, manifest ; autres chemins à vérifier | Harmoniser titre, nom, manifest PWA, start_url, service worker et chemins avec « Château de Savignac-Mona ». |
-| SAV-003 | Haute | À faire | Adapter « Alentours » au moteur mutualisé DATAtourisme, sans modifier la version Ispagnac validée ; sélection éditoriale puis catalogue. |
+| SAV-003 | Haute | En cours : texte éditorial publié ; raccordement données non réalisé | Adapter « Alentours » au moteur mutualisé DATAtourisme, sans modifier la version Ispagnac validée ; sélection éditoriale puis catalogue. |
 | SAV-004 | Basse (après Noël) | Reporté, décision utilisateur 16/12/2026 | Créer le livret d'accueil numérique sous `/livret/` avec la même charte, contenu pratique et moteur DATAtourisme complet. |
 | SAV-005 | Haute | À faire | Préparer et vérifier la publication sur `chateaudesavignacmona.fr`, DNS, hébergement, HTTPS et liens. |
 | SAV-006 | Haute | À faire | Contrôles automatisés : aucune image Base64/Data URI, intégrité des ressources, liens, tests statiques et non-régression. Ne pas refaire l'audit historique de purge sans anomalie nouvelle. |
