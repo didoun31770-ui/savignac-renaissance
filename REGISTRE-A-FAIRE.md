@@ -141,3 +141,7 @@ Suppression des chapitres numérotés et du raccourci séjour en haut des pages 
 
 ## SAV-034 — Transitions narratives validées
 Utilisateur apprécie C et valide les cinq textes proposés. Intégration dans C uniquement, CTA château/parc/suites/événements/projet, réservation et contact accueil conservés, réservation séjour et visite événements conservées. Intentions event/visit conservées. Cache révision 034, syntaxe et relecture exacte, anti-Base64 ciblé OK. A/B inchangées. Publication et tests navigateur à confirmer.
+
+
+## SAV-035 — Propositions d'allègement C et visite immersive (à valider)
+Retour utilisateur : accueil trop générique, supprimer les deux CTA du bandeau en conservant chevron, titre « Laissez-vous raconter Savignac-Mona », réduire sections redondantes ; château et séjour : ouvrir les pièces dans une fenêtre/diaporama avec navigation entre pièces, photos, descriptions et liens, sans défilement vers fiche distante ; parc et événements à compacter. Priorité haute pour explorateur commun et accueil, moyenne pour parc/événements. Proposition seulement, aucune modification du site. Préserver A/B, transitions SAV-034 et données/plans existants ; vérifier affectations photos SAV-021 avant affichage.
