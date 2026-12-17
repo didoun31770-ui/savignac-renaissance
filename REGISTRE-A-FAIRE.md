@@ -81,3 +81,7 @@ Remplacement de sm-int-20 par 1000053240 (photo existante du parc, également ut
 
 ## SAV-018 — 17/12/2026 — Parcours éditorial validé
 Menu Accueil / Le château / Le parc / Séjourner / Événements, icônes réassociées, menu inférieur inchangé. Hospitalité réservée à Accueil (Histoire conserve heritagePanel). Identité artistique avant transition et déplacement du plan interactif existant en fin de page, raccourci conservé. Commit e274af94ffad4e116164ee9779c1a42aa1a9f307. Contrôle statique anti-Base64 et relecture main réussie. Recette navigateur desktop/mobile, liens et non-régression fonctionnelle à effectuer. Photo authentique du deuxième étage toujours à identifier ; SAV-017 remplacement mosaïque à vérifier visuellement. Reprise : lire les deux registres, vérifier main et Pages, tester navigation, plans et galerie avant nouvelle modification.
+
+
+## SAV-020 — 17/12/2026 — Texte de privatisation
+Priorité normale. Titre « Une suite, rien qu’à vous » et deux paragraphes validés par Sylvain. SAV-019 alignement des suites confirmé présent sur main. Commit 69ede84836d67889905ef6a482a8a2e4d52a79ea. Contrôle statique anti-Base64 et relecture main réussie. Simulateur et ressources inchangés. Statut développé ; recette visuelle desktop/mobile, réservation et simulateur à vérifier après publication.
