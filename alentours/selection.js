@@ -44,7 +44,7 @@
     return anchor;
   }
   async function enrich(article, card, links, picture) {
-    if (!/^[a-f0-9-]{36}$/i.test(card.uuid)) return;
+    if (typeof card.uuid !== "string" || !/^[a-f0-9-]{36}$/i.test(card.uuid)) return;
     try {
       const detail = await json(detailRoot + card.uuid + ".json");
       if (!article.isConnected || detail.fiche?.uuid !== card.uuid) return;
@@ -94,6 +94,8 @@
     maps.searchParams.set("api", "1");
     maps.searchParams.set("query", card.latitude + "," + card.longitude);
     links.append(link("Localiser", maps.href));
+    const source = secureUrl(card.editorialSource);
+    if (source) links.append(link("En savoir plus", source.href));
     body.append(links);
     article.append(picture, body);
     return {article, picture, links};
