@@ -129,3 +129,7 @@ Remplacement de sm-int-20 par 1000053240 (photo existante du parc, également ut
 
 ## SAV-018 — 17/12/2026 — Parcours éditorial validé
 Menu Accueil / Le château / Le parc / Séjourner / Événements, icônes réassociées, menu inférieur inchangé. Hospitalité réservée à Accueil (Histoire conserve heritagePanel). Identité artistique avant transition et déplacement du plan interactif existant en fin de page, raccourci conservé. Commit e274af94ffad4e116164ee9779c1a42aa1a9f307. Contrôle statique anti-Base64 et relecture main réussie. Recette navigateur desktop/mobile, liens et non-régression fonctionnelle à effectuer. Photo authentique du deuxième étage toujours à identifier ; SAV-017 remplacement mosaïque à vérifier visuellement. Reprise : lire les deux registres, vérifier main et Pages, tester navigation, plans et galerie avant nouvelle modification.
+
+
+## SAV-019 — 17/12/2026 — Alignement des suites
+CSS ciblé sur stayDiscovery au-dessus de 720px : sept rangées subgrid (étage, titre, diagramme, privatisation, explication facultative, réservation, galerie), repli flex. Mobile inchangé. Commit 589b4cc8b015bbbd0bb6ffe85d263d2052d331e9. Relecture main et contrôle statique anti-Base64 ; aucune modification du JS, des liens ni des ressources. Priorité normale ; développé, recette visuelle desktop/mobile et clics de réservation à vérifier après publication. Reprise : consulter les deux registres et vérifier main/Pages avant modification.
