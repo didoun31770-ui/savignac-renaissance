@@ -141,3 +141,7 @@ Priorité normale. Titre « Une suite, rien qu’à vous » et deux paragraphes 
 
 ## SAV-021 — 17/12/2026 — Affectations photographiques des suites
 Priorité haute, ouvert. Sylvain confirme que les trois vignettes de Séjourner (1000076371, 1000056992, 1000052554) représentent toutes des chambres de l’aile Est ; la dernière représente Klein. Ne pas utiliser 1000076371 pour le Comte ni 1000052554 pour R+2. Identifier des photos authentiques du Comte et de Cristalli/Picabia/Sol LeWitt, puis corriger les onglets des plans de Séjourner et Le château. La vignette du premier étage dans Le château peut illustrer l’aile Est. Le catalogue d’affectations V3 ne contient aucune photo de chambre identifiée ; aucune substitution arbitraire effectuée. Vérifier également les autres usages des trois images. Reprise : consulter les registres et la photothèque avant modification.
+
+
+## SAV-022 — 17/12/2026 — Libellé carte Bruno
+Priorité normale. « Découvrir l’histoire du château » remplace « Explorer son histoire ». Destination Histoire, CSS et ressources inchangés. Commit 1b26bf89f64ed4dab8b4e3a0c1f336cf2946e436. Contrôle anti-Base64 ciblé et relecture main réussie. Développé ; publication, clic et alignement desktop/mobile à vérifier.
