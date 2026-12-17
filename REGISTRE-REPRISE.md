@@ -177,3 +177,7 @@ Priorité haute, correction candidate : cache-busting des cinq scripts éditoria
 
 ## SAV-030 — A/B toujours identiques selon utilisateur
 Priorité haute. Entrée distincte version-b.html créée, active B avant chargement des scripts avec révision 030. Ressources mutualisées, index original inchangé. Copie HTML à synchroniser si modifications ultérieures. Relecture exacte et anti-Base64 ciblé réussis. Aucun run push retourné pour les commits SAV-029 vérifiés ; publication et rendu non confirmés. Statut : correction candidate, vérifier Pages et navigateur avant validation.
+
+
+## SAV-031 — Comparaison A/B : retour utilisateur du 17/12/2026
+Décision : conserver les deux versions sans bascule définitive. Retour utilisateur : version B appréciée, particulièrement adaptée au PC ; photos convaincantes sur smartphone mais textes trop diffus et défilement important. Validation esthétique partielle, pas de validation fonctionnelle globale. À étudier : densité éditoriale mobile, accès rapides et parcours client ; aucune modification visuelle autorisée à ce stade. Priorité moyenne, statut à étudier.
