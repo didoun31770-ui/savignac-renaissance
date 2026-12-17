@@ -145,3 +145,7 @@ Priorité haute, ouvert. Sylvain confirme que les trois vignettes de Séjourner 
 
 ## SAV-022 — 17/12/2026 — Libellé carte Bruno
 Priorité normale. « Découvrir l’histoire du château » remplace « Explorer son histoire ». Destination Histoire, CSS et ressources inchangés. Commit 1b26bf89f64ed4dab8b4e3a0c1f336cf2946e436. Contrôle anti-Base64 ciblé et relecture main réussie. Développé ; publication, clic et alignement desktop/mobile à vérifier.
+
+
+## SAV-023 — 17/12/2026 — Refonte accueil éditorial
+Priorité haute. Prévisualisation https://chateaudesavignacmona.fr/?accueil=editorial ; accueil standard inchangé sans paramètre. CSS et JS séparés, huit références photo existantes vérifiées dans le dépôt, aucune image ajoutée. Six séquences : ouverture, identité, trois invitations, respiration, hospitalité collective, conclusion. Diaporama et navigation existants conservés. Commit intégration 51fa0c083f74bb5d92adf20af0f0d3e96e6cd268. Syntaxe JS, références et anti-Base64 ciblés contrôlés ; recette navigateur desktop/mobile, langues (nouveaux textes FR), liens, publication et validation utilisateur restent à faire avant bascule par défaut. Reprise : consulter les deux registres, vérifier main et Pages, comparer les deux accueils puis corriger et basculer seulement après validation.
