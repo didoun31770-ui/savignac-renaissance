@@ -1,5 +1,6 @@
 (()=>{"use strict";
-if(new URLSearchParams(location.search).get("parc")!=="editorial")return;
+const params=new URLSearchParams(location.search),versionB=params.get("version")==="B";
+if(!versionB&&params.get("parc")!=="editorial")return;
 const previous=go;
 const ids=["sm-int-21","1000076377","1000090270","sm-int-22","sm-int-23","1000053524"];
 const photo=(id,alt)=>'<button type="button" class="pe-photo" data-photo="'+id+'" aria-label="Agrandir : '+esc(alt)+'"><img loading="lazy" decoding="async" src="'+esc(P[id])+'" alt="'+esc(alt)+'"></button>';
@@ -12,5 +13,5 @@ function render(){const w=document.querySelector("#main .wrap");if(!w)return;con
 <section class="pe-care">${photo("1000053524","Les jardins du château")}<div><small>LE SOIN DES LIEUX</small><h2>Un jardin vivant</h2><p>Au fil des saisons, Monsieur Pagès veille sur le parc et les jardins. Nous tenons à saluer son travail et le soin qu’il apporte à ces lieux.</p></div></section>
 <section class="pe-final"><h2>Et si vous preniez le temps de rester ?</h2><p>Prolongez cette parenthèse en découvrant les suites du château.</p><button type="button" class="pe-stay">Découvrir les suites →</button></section>`;
 root.querySelectorAll("[data-photo]").forEach(b=>b.onclick=()=>showPhoto(ids,ids.indexOf(b.dataset.photo)));root.querySelector(".pe-stay").onclick=()=>go("Séjourner");w.replaceChildren(root);}
-go=function(name,...args){const result=previous(name,...args);if(name==="Le parc")render();return result;};go("Le parc");
+go=function(name,...args){const result=previous(name,...args);if(name==="Le parc")render();return result;};if(!versionB)go("Le parc");
 })();
