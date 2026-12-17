@@ -125,3 +125,7 @@ Section art271 désormais limitée à Le château ; Séjourner conserve ses cont
 
 ## SAV-017 — 17/12/2026 — Doublon mosaïque parc
 Remplacement de sm-int-20 par 1000053240 (photo existante du parc, également utilisée en bandeau). Huit emplacements conservés, aucune ressource ajoutée. Commit 3654e607f93437fc996fb7e6a2b7ebe4ab4f63fe. Contrôle statique de référence et anti-Base64 réussi ; vérifier visuellement que la nouvelle image est distincte des sept autres, publication et recette à confirmer. Priorité normale.
+
+
+## SAV-018 — 17/12/2026 — Parcours éditorial validé
+Menu Accueil / Le château / Le parc / Séjourner / Événements, icônes réassociées, menu inférieur inchangé. Hospitalité réservée à Accueil (Histoire conserve heritagePanel). Identité artistique avant transition et déplacement du plan interactif existant en fin de page, raccourci conservé. Commit e274af94ffad4e116164ee9779c1a42aa1a9f307. Contrôle statique anti-Base64 et relecture main réussie. Recette navigateur desktop/mobile, liens et non-régression fonctionnelle à effectuer. Photo authentique du deuxième étage toujours à identifier ; SAV-017 remplacement mosaïque à vérifier visuellement. Reprise : lire les deux registres, vérifier main et Pages, tester navigation, plans et galerie avant nouvelle modification.
