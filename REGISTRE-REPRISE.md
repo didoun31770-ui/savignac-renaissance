@@ -121,3 +121,7 @@ Priorité normale. Titres avec prénom/nom suivi de deux-points et retour à la 
 
 ## SAV-016 — 17/12/2026 — Déduplication éditoriale
 Section art271 désormais limitée à Le château ; Séjourner conserve ses contenus propres. Commit 273f542fae75dfbf9007bc1afb8877bede8456ed. Relecture main et contrôle anti-Base64 ciblé effectués ; recette navigateur et Pages à confirmer. À faire : supprimer le doublon hospitalité de Le château et déplacer la visite interactive en fin de page (orientation proposée, réorganisation à confirmer) ; identifier une photographie authentique du deuxième étage pour remplacer Klein dans les deux usages. Priorité normale, ouvert pour ces suites.
+
+
+## SAV-017 — 17/12/2026 — Doublon mosaïque parc
+Remplacement de sm-int-20 par 1000053240 (photo existante du parc, également utilisée en bandeau). Huit emplacements conservés, aucune ressource ajoutée. Commit 3654e607f93437fc996fb7e6a2b7ebe4ab4f63fe. Contrôle statique de référence et anti-Base64 réussi ; vérifier visuellement que la nouvelle image est distincte des sept autres, publication et recette à confirmer. Priorité normale.
