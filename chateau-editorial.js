@@ -1,5 +1,6 @@
 (()=>{"use strict";
-if(new URLSearchParams(location.search).get("chateau")!=="editorial")return;
+const params=new URLSearchParams(location.search),versionB=params.get("version")==="B";
+if(!versionB&&params.get("chateau")!=="editorial")return;
 const previous=go;
 const photo=(id,alt)=>'<img loading="lazy" decoding="async" src="'+esc(P[id])+'" alt="'+esc(alt)+'">';
 function render(){
@@ -22,5 +23,5 @@ root.querySelector(".ce-final button").onclick=()=>go("Le parc");
 w.replaceChildren(root);
 }
 go=function(name,...args){const result=previous(name,...args);if(name==="Le château")render();return result;};
-go("Le château");
+if(!versionB)go("Le château");
 })();
