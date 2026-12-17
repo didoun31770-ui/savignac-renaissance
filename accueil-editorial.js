@@ -1,5 +1,6 @@
 (()=>{"use strict";
-if(new URLSearchParams(location.search).get("accueil")!=="editorial")return;
+const params=new URLSearchParams(location.search),versionB=params.get("version")==="B";
+if(!versionB&&params.get("accueil")!=="editorial")return;
 const previous=go;
 const photo=(id,alt)=>'<img loading="lazy" decoding="async" src="'+esc(P[id])+'" alt="'+esc(alt)+'">';
 const action=(label,page,cls="")=>'<button type="button" class="'+cls+'" data-home-page="'+esc(page)+'">'+esc(label)+'</button>';
