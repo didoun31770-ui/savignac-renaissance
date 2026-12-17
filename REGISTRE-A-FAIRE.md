@@ -61,3 +61,7 @@ Site vitrine centré sur le château et l'envie de réserver à terme ; quelques
 
 ### Recette réelle — 17/12/2026
 Commit vitrine `1dc463043c72bc6c1cc5d08ef06b2d6df20321c0` déployé via Pages [50043213672](https://github.com/didoun31770-ui/savignac-renaissance/actions/runs/50043213672), tous les jobs réussis. Vérification navigateur cloud en production sur https://chateaudesavignacmona.fr/ → Alentours : 4 cartes, 4 images réellement décodées (largeurs naturelles 1025/1500/2160/960), 4 crédits visibles, 4 liens Localiser et 2 liens Site du lieu présents ; contrôle visuel desktop de la grille et des crédits, navigation Accueil → Alentours réussie. Les univers historiques restent accessibles. Pas de recette mobile réelle ni de validation utilisateur finale de la sélection ; pas de contrôle juridique individuel supplémentaire. Ne pas re-développer cette étape. 
+
+
+## SAV-014 — 17/12/2026 — Rétablissement de la sélection historique
+12 cartes dans l'ordre éditorial, 7 UUID documentés, 5 fiches conservées sans UUID. Distances recalculées depuis 43.48883, 1.00875 ; sources éditoriales accessibles. Commits `6e03277fd9c5591c034fb981ee963e2105a2e535` et `6ca753ca1aaf0127c0153cfca4df98b8d063b141`. Anciennes quatre cartes conservées dans previousProvisionalCards. Contrôle ciblé anti-Base64 effectué. **À faire (haute priorité)** : adapter le test historique prévu pour quatre cartes, vérifier déploiement et navigateur, enrichir les médias manquants et rechercher les cinq correspondances restantes. Aucun test navigateur ni nouvel import de détails attesté à ce stade.
