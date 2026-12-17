@@ -69,3 +69,7 @@ Commit vitrine `1dc463043c72bc6c1cc5d08ef06b2d6df20321c0` déployé via Pages [5
 
 ## SAV-015 — 17/12/2026 — Alignement des cartes hospitalité
 Priorité normale. Titres avec prénom/nom suivi de deux-points et retour à la ligne ; CSS Grid subgrid pour synchroniser les rangées image/titre/paragraphe/bouton, repli flex pour les navigateurs anciens. Textes, images et actions conservés. Commit `a577ba3005d7b6d4ce891d80ad3972fb39b2fdbd`. Contrôle statique ciblé des titres et absence Base64 dans index.html réussi. Statut : développé, recette navigateur desktop/mobile, publication Pages et validation utilisateur à confirmer. Reprise : lire les deux registres et vérifier main/Pages avant toute nouvelle modification ; contrôler l'alignement des trois cartes et la navigation.
+
+
+## SAV-016 — 17/12/2026 — Déduplication éditoriale
+Section art271 désormais limitée à Le château ; Séjourner conserve ses contenus propres. Commit 273f542fae75dfbf9007bc1afb8877bede8456ed. Relecture main et contrôle anti-Base64 ciblé effectués ; recette navigateur et Pages à confirmer. À faire : supprimer le doublon hospitalité de Le château et déplacer la visite interactive en fin de page (orientation proposée, réorganisation à confirmer) ; identifier une photographie authentique du deuxième étage pour remplacer Klein dans les deux usages. Priorité normale, ouvert pour ces suites.
