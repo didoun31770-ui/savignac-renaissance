@@ -137,3 +137,7 @@ CSS ciblé sur stayDiscovery au-dessus de 720px : sept rangées subgrid (étage,
 
 ## SAV-020 — 17/12/2026 — Texte de privatisation
 Priorité normale. Titre « Une suite, rien qu’à vous » et deux paragraphes validés par Sylvain. SAV-019 alignement des suites confirmé présent sur main. Commit 69ede84836d67889905ef6a482a8a2e4d52a79ea. Contrôle statique anti-Base64 et relecture main réussie. Simulateur et ressources inchangés. Statut développé ; recette visuelle desktop/mobile, réservation et simulateur à vérifier après publication.
+
+
+## SAV-021 — 17/12/2026 — Affectations photographiques des suites
+Priorité haute, ouvert. Sylvain confirme que les trois vignettes de Séjourner (1000076371, 1000056992, 1000052554) représentent toutes des chambres de l’aile Est ; la dernière représente Klein. Ne pas utiliser 1000076371 pour le Comte ni 1000052554 pour R+2. Identifier des photos authentiques du Comte et de Cristalli/Picabia/Sol LeWitt, puis corriger les onglets des plans de Séjourner et Le château. La vignette du premier étage dans Le château peut illustrer l’aile Est. Le catalogue d’affectations V3 ne contient aucune photo de chambre identifiée ; aucune substitution arbitraire effectuée. Vérifier également les autres usages des trois images. Reprise : consulter les registres et la photothèque avant modification.
