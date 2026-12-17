@@ -157,3 +157,7 @@ Chevron recalculé selon nav sticky/fixed ; accueil texte hôtes ouvert et CTA c
 
 ## SAV-037 — Galerie artistique intégrée et alentours épurés
 C uniquement : sélection noms remplace les deux emplacements photo sans ouvrir de fiche ; Klein 1000052554 et Saadio sm-int-7 identifiés, autres affectations et deuxième photo à compléter SAV-021, textes artistiques à documenter. Explorateur cartographique masqué ; sélection 12 cartes enrichie par détail DATAtourisme mutualisé, contrôle crédits/périodes et URL, pas de photo inventée. À faire priorité haute : recherche des photos autorisées pour chaque destination, illustrations thématiques générées et explicitement légendées si nécessaire, vérification des références artistiques et tests navigateur. A/B intactes. Syntaxe JS, anti-Base64 ciblé et relecture exacte OK ; publication non vérifiée.
+
+
+## SAV-038 — Ergonomie C
+Accueil titre sur deux lignes ; château nouvelle accroche ; paragraphes gauche château art/parc/séjour/événements ; onglets plans sans photos ; miniature du plan réel avec repère de pièce actualisé au défilement, barre basse sticky précédent/retour au plan/suivant, croix conservée ; retrait CTA parc dans séjour ; alentours trois catégories exclusives Patrimoine, Terroir et marchés, Sorties et nature (aucune ouverte initialement, pas de restaurants inventés). A/B intactes. Syntaxe JS, relecture exacte, anti-Base64 ciblé OK. Tests navigateur, position du repère, barre sticky et publication à confirmer. Photos et données artistiques SAV-037 restent ouvertes.
