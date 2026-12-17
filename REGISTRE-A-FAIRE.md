@@ -133,3 +133,7 @@ Décision : conserver les deux versions sans bascule définitive. Retour utilisa
 
 ## SAV-032 — Version C adaptative, 17/12/2026
 Prototype indépendant https://chateaudesavignacmona.fr/version-c.html ; A et B non modifiées. Base B mutualisée, CSS mobile compact <=700px, grandes photos conservées, détails éditoriaux repliables sur mobile, ouverts sur PC, navigation chapitre précédent/suivant selon les cinq pages, accès rapide séjour mobile. Entrée HTML distincte à synchroniser avec B si évolution. Syntaxe JS, relecture et anti-Base64 ciblé réussis ; publication, rendu et non-régression navigateur non vérifiés. À valider avec utilisateur. Reprise : lire registres, comparer A/B/C sur PC et smartphone, vérifier parcours et déploiement avant adoption.
+
+
+## SAV-033 — Navigation narrative C
+Suppression des chapitres numérotés et du raccourci séjour en haut des pages C. Accueil : ajout lien château en fin ; château/parc : transitions existantes conservées ; séjour : réservation conservée et ajout transition événements ; événements inchangé. Frise des périodes verticale mobile, horizontale PC, données historiques conservées. A/B non modifiées. Syntaxe JS et anti-Base64 ciblé réussis ; rendu et publication à vérifier. Menu supérieur découverte, inférieur services : principe validé par utilisateur.
