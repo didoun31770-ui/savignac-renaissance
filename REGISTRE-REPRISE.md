@@ -189,3 +189,7 @@ Prototype indépendant https://chateaudesavignacmona.fr/version-c.html ; A et B 
 
 ## SAV-033 — Navigation narrative C
 Suppression des chapitres numérotés et du raccourci séjour en haut des pages C. Accueil : ajout lien château en fin ; château/parc : transitions existantes conservées ; séjour : réservation conservée et ajout transition événements ; événements inchangé. Frise des périodes verticale mobile, horizontale PC, données historiques conservées. A/B non modifiées. Syntaxe JS et anti-Base64 ciblé réussis ; rendu et publication à vérifier. Menu supérieur découverte, inférieur services : principe validé par utilisateur.
+
+
+## SAV-034 — Transitions narratives validées
+Utilisateur apprécie C et valide les cinq textes proposés. Intégration dans C uniquement, CTA château/parc/suites/événements/projet, réservation et contact accueil conservés, réservation séjour et visite événements conservées. Intentions event/visit conservées. Cache révision 034, syntaxe et relecture exacte, anti-Base64 ciblé OK. A/B inchangées. Publication et tests navigateur à confirmer.
