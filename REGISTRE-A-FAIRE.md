@@ -121,3 +121,7 @@ Développé, priorité haute. A : https://chateaudesavignacmona.fr/ ; B : https:
 
 ## SAV-029 — Anomalie A/B signalée par utilisateur
 Priorité haute, correction candidate : cache-busting des cinq scripts éditoriaux v=028b. Activation B présente dans les cinq scripts sur main. Cause cache ou publication non confirmée ; test navigateur et Pages indispensable. A préservée. Statut : à valider.
+
+
+## SAV-030 — A/B toujours identiques selon utilisateur
+Priorité haute. Entrée distincte version-b.html créée, active B avant chargement des scripts avec révision 030. Ressources mutualisées, index original inchangé. Copie HTML à synchroniser si modifications ultérieures. Relecture exacte et anti-Base64 ciblé réussis. Aucun run push retourné pour les commits SAV-029 vérifiés ; publication et rendu non confirmés. Statut : correction candidate, vérifier Pages et navigateur avant validation.
