@@ -145,3 +145,7 @@ Utilisateur apprécie C et valide les cinq textes proposés. Intégration dans C
 
 ## SAV-035 — Propositions d'allègement C et visite immersive (à valider)
 Retour utilisateur : accueil trop générique, supprimer les deux CTA du bandeau en conservant chevron, titre « Laissez-vous raconter Savignac-Mona », réduire sections redondantes ; château et séjour : ouvrir les pièces dans une fenêtre/diaporama avec navigation entre pièces, photos, descriptions et liens, sans défilement vers fiche distante ; parc et événements à compacter. Priorité haute pour explorateur commun et accueil, moyenne pour parc/événements. Proposition seulement, aucune modification du site. Préserver A/B, transitions SAV-034 et données/plans existants ; vérifier affectations photos SAV-021 avant affichage.
+
+
+### SAV-035 — Première implémentation C validée pour développement
+Révision 035 : accueil épuré (CTA haut masqués, chevron existant conservé, titre, suppression invitations/citation), parc fusionné en trois sections avec photos conservées, événements cartes compactes et textes repliables, plans château/séjour/événements : dialogue natif avec navigation pièces visibles, flèches clavier et swipe, retour focus. Les chambres conservent le lien vers leur fiche existante ; photos directes dans le dialogue et identification SAV-021 restent à faire, détails événements en fenêtre restent à faire. A/B inchangées. Syntaxe JS, anti-Base64 ciblé et relecture exacte OK. Publication, chevron, plans, dialogue, photos et non-régression navigateur à tester. Statut : prototype partiel à valider.
