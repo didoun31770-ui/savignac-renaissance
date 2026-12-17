@@ -157,3 +157,7 @@ Priorité haute ; développé. https://chateaudesavignacmona.fr/?chateau=editori
 
 ## SAV-025 — 17/12/2026 — Prévisualisation éditoriale parc
 Priorité haute ; développé. https://chateaudesavignacmona.fr/?parc=editorial ouvre la variante ; version standard inchangée. Promenade, piscine, détente, saisons, hommage à Monsieur Pagès et transition vers Séjourner. Six ressources existantes vérifiées, galerie agrandissable via showPhoto, CSS/JS séparés, syntaxe et anti-Base64 ciblés réussis. Commit 36b017230928e643c15edc5a8c90abafe9e30ab3. Recette navigateur, publication, langues, liens et validation utilisateur restent à effectuer. Reprise : lire registres, vérifier main/Pages, comparer variantes avant bascule.
+
+
+## SAV-026 — 17/12/2026 — Prévisualisation éditoriale événements
+Priorité haute ; développé. https://chateaudesavignacmona.fr/?evenements=editorial ; version standard inchangée. Réorganisation des quatre univers existants en deux ensembles, conservation des éléments DOM et gestionnaires des fiches, photos, plans et capacités, CTA vers Informations. Sept ressources existantes vérifiées, CSS/JS séparés, syntaxe et anti-Base64 ciblés réussis. Commit 374c6f30c5c96dd33d1850438e55226031232737. Recette navigateur, publication, langues, parcours détaillés et validation utilisateur restent à effectuer. Reprise : lire registres, vérifier main/Pages, comparer variantes avant bascule.
