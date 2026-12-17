@@ -129,3 +129,7 @@ Priorité haute. Entrée distincte version-b.html créée, active B avant charge
 
 ## SAV-031 — Comparaison A/B : retour utilisateur du 17/12/2026
 Décision : conserver les deux versions sans bascule définitive. Retour utilisateur : version B appréciée, particulièrement adaptée au PC ; photos convaincantes sur smartphone mais textes trop diffus et défilement important. Validation esthétique partielle, pas de validation fonctionnelle globale. À étudier : densité éditoriale mobile, accès rapides et parcours client ; aucune modification visuelle autorisée à ce stade. Priorité moyenne, statut à étudier.
+
+
+## SAV-032 — Version C adaptative, 17/12/2026
+Prototype indépendant https://chateaudesavignacmona.fr/version-c.html ; A et B non modifiées. Base B mutualisée, CSS mobile compact <=700px, grandes photos conservées, détails éditoriaux repliables sur mobile, ouverts sur PC, navigation chapitre précédent/suivant selon les cinq pages, accès rapide séjour mobile. Entrée HTML distincte à synchroniser avec B si évolution. Syntaxe JS, relecture et anti-Base64 ciblé réussis ; publication, rendu et non-régression navigateur non vérifiés. À valider avec utilisateur. Reprise : lire registres, comparer A/B/C sur PC et smartphone, vérifier parcours et déploiement avant adoption.
