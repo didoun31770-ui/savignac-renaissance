@@ -1,0 +1,16 @@
+.sav-discovery-selection{margin:28px 0 34px;text-align:left}
+.sav-discovery-selection[hidden],.sav-discovery-picture[hidden],.sav-discovery-credit[hidden]{display:none!important}
+.sav-discovery-heading{font-size:clamp(1.45rem,2.4vw,2rem);font-weight:500;margin:0 0 18px;color:inherit}
+.sav-discovery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.sav-discovery-card{overflow:hidden;min-width:0;background:var(--paper,#fffdf8);border:1px solid var(--line,#ddd5c7);border-radius:4px;display:flex;flex-direction:column}
+.sav-discovery-picture{margin:0;position:relative;background:#e6e2d9}
+.sav-discovery-image{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.sav-discovery-credit{font-size:.7rem;line-height:1.35;padding:5px 10px;color:#625b50;background:#f5f2eb;overflow-wrap:anywhere}
+.sav-discovery-body{padding:18px;display:flex;flex-direction:column;flex:1}
+.sav-discovery-theme{color:#736143;font-size:.74rem;letter-spacing:.07em;text-transform:uppercase}
+.sav-discovery-body h3{margin:7px 0 4px;font-size:1.25rem;font-weight:500}
+.sav-discovery-body p{margin:5px 0;line-height:1.55}
+.sav-discovery-place{font-size:.85rem;color:#615b50}
+.sav-discovery-links{margin-top:auto;padding-top:12px;display:flex;gap:14px;flex-wrap:wrap}
+.sav-discovery-link{color:#35433e;text-underline-offset:3px;font-size:.9rem}
+@media(max-width:600px){.sav-discovery-grid{grid-template-columns:1fr;gap:16px}.sav-discovery-selection{margin:20px 0 28px}.sav-discovery-body{padding:15px}}

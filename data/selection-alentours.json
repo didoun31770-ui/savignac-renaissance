@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "catalogueSha256": "e2b3066ba9c42764230d57bb02d50a8f30adf62a8f67f7837d963f92892a69fc",
+  "mediaPolicy": "URL source seulement si encore présente dans le détail mutualisé, crédit et périodes contrôlés à l’affichage. HEAD image réussi lors de la campagne ; apparence non validée.",
+  "cards": [
+    {
+      "uuid": "1eb7e197-ed8d-3a2a-9036-01e01f5e4507",
+      "title": "Château de Caumont",
+      "theme": "Patrimoine",
+      "description": "Une demeure Renaissance aux accents italiens, à quelques kilomètres du château.",
+      "commune": "Cazaux-Savès",
+      "latitude": 43.541714,
+      "longitude": 0.983038,
+      "distanceKm": 6.24,
+      "preferredImage": "https://cdt31.media.tourinsoft.eu/upload/Chateau-de-Caumont-.jpg",
+      "sourceUri": "https://data.datatourisme.fr/33/2946aff3-ad09-3c5e-8704-0f92230132b7"
+    },
+    {
+      "uuid": "788246dd-2ff5-39a6-9417-161cdfcff138",
+      "title": "Lac de la Bure",
+      "theme": "Nature",
+      "description": "Un lac paisible au bord du sentier de randonnée des Hospitaliers.",
+      "commune": "Rieumes",
+      "latitude": 43.4121122,
+      "longitude": 1.1175788,
+      "distanceKm": 12.25,
+      "preferredImage": "https://cdt31.media.tourinsoft.eu/upload/EL-Lac-de-la-Bure-POUCHARRAMET.JPG",
+      "sourceUri": "https://data.datatourisme.fr/33/46de2385-7f14-3204-8b89-fc4a8f094cb3"
+    },
+    {
+      "uuid": "5bd4cdc1-8a78-3aeb-a362-b44243762a4e",
+      "title": "La Chèvre’rit Plagnolaise",
+      "theme": "Terroir",
+      "description": "Fromages de chèvre fermiers et vente directe au cœur des prairies de Plagnole.",
+      "commune": "Plagnole",
+      "latitude": 43.411164,
+      "longitude": 1.08298,
+      "distanceKm": 10.51,
+      "preferredImage": "https://cdt31.media.tourinsoft.eu/upload/IMG-2591.jpg",
+      "sourceUri": "https://data.datatourisme.fr/33/dcdda148-6e79-3e22-a21e-29c40de59647"
+    },
+    {
+      "uuid": "052a60eb-fb4b-3d5c-a9b2-d592ae46e6ce",
+      "title": "La Ferme du Paradis",
+      "theme": "En famille",
+      "description": "Une découverte des animaux dans un cadre forestier de quatre hectares.",
+      "commune": "Rieumes",
+      "latitude": 43.4051397,
+      "longitude": 1.09389165,
+      "distanceKm": 11.57,
+      "preferredImage": "https://cdt31.media.tourinsoft.eu/upload/Ferme-du-Paradis2.jpg",
+      "sourceUri": "https://data.datatourisme.fr/33/ae19066b-f5d9-3bef-8adc-3336638a8bef"
+    }
+  ],
+  "editorialMatches": [
+    {
+      "editorialId": 1,
+      "title": "Marché de Samatan",
+      "commune": "Samatan",
+      "status": "correspondance_documentaire",
+      "uuid": "be879fef-1dfb-3988-8c5b-c78595d398b1",
+      "sourceLabel": "Marché Traditionnel du Lundi à Samatan",
+      "currentMediaCount": 0
+    },
+    {
+      "editorialId": 5,
+      "title": "Cathédrale Sainte-Marie",
+      "commune": "Lombez",
+      "status": "correspondance_documentaire",
+      "uuid": "0ca1f255-3953-380c-a6d3-69d17d2f08b6",
+      "sourceLabel": "Cathédrale Sainte-marie",
+      "currentMediaCount": 0
+    },
+    {
+      "editorialId": 6,
+      "title": "Château de Caumont",
+      "commune": "Cazaux-Savès",
+      "status": "correspondance_documentaire",
+      "uuid": "1eb7e197-ed8d-3a2a-9036-01e01f5e4507",
+      "sourceLabel": "CHATEAU DE CAUMONT",
+      "currentMediaCount": 2
+    },
+    {
+      "editorialId": 12,
+      "title": "Randonnées du Savès",
+      "commune": "Samatan",
+      "status": "non_associe",
+      "note": "Thème de randonnée et non un itinéraire unique ; plusieurs parcours locaux existent."
+    },
+    {
+      "editorialId": 17,
+      "title": "Abbaye de Boulaur",
+      "commune": "Boulaur",
+      "status": "correspondance_documentaire",
+      "uuid": "405d68d3-b9cd-30e7-ae1e-c50b2b01ce5b",
+      "sourceLabel": "Abbaye Cistercienne de Boulaur",
+      "currentMediaCount": 0
+    },
+    {
+      "editorialId": 25,
+      "title": "Larressingle",
+      "commune": "Larressingle",
+      "status": "non_associe",
+      "note": "Hors rayon de 60 km selon les coordonnées documentées."
+    },
+    {
+      "editorialId": 29,
+      "title": "Auch",
+      "commune": "Auch",
+      "status": "non_associe",
+      "note": "Destination urbaine, pas un POI unique ; conserver la fiche éditoriale."
+    },
+    {
+      "editorialId": 52,
+      "title": "Le Capitole",
+      "commune": "Toulouse",
+      "status": "correspondance_documentaire",
+      "uuid": "092bee73-96b2-3074-8961-22efc1ea8a6b",
+      "sourceLabel": "LE CAPITOLE - HOTEL DE VILLE",
+      "currentMediaCount": 0
+    },
+    {
+      "editorialId": 62,
+      "title": "Cité de l’espace",
+      "commune": "Toulouse",
+      "status": "correspondance_documentaire",
+      "uuid": "57807c95-1643-377b-b7b3-15322609fb98",
+      "sourceLabel": "CITÉ DE L'ESPACE",
+      "currentMediaCount": 0
+    },
+    {
+      "editorialId": 63,
+      "title": "Aeroscopia",
+      "commune": "Blagnac",
+      "status": "non_associe",
+      "note": "Aucun musée Aeroscopia identifié dans la collecte ; ne pas assimiler à Let’s Visit Airbus."
+    },
+    {
+      "editorialId": 67,
+      "title": "Halle de la Machine",
+      "commune": "Toulouse",
+      "status": "correspondance_documentaire",
+      "uuid": "48af8d58-4a23-31b6-95cb-2988b5e66e78",
+      "sourceLabel": "LA HALLE DE LA MACHINE",
+      "currentMediaCount": 0
+    },
+    {
+      "editorialId": 69,
+      "title": "Marché Victor-Hugo",
+      "commune": "Toulouse",
+      "status": "non_associe",
+      "note": "Aucun marché Victor-Hugo identifié ; l’hôtel homonyme est exclu."
+    }
+  ]
+}
