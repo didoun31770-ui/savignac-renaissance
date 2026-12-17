@@ -97,3 +97,7 @@ Priorité normale. « Découvrir l’histoire du château » remplace « Explore
 
 ## SAV-023 — 17/12/2026 — Refonte accueil éditorial
 Priorité haute. Prévisualisation https://chateaudesavignacmona.fr/?accueil=editorial ; accueil standard inchangé sans paramètre. CSS et JS séparés, huit références photo existantes vérifiées dans le dépôt, aucune image ajoutée. Six séquences : ouverture, identité, trois invitations, respiration, hospitalité collective, conclusion. Diaporama et navigation existants conservés. Commit intégration 51fa0c083f74bb5d92adf20af0f0d3e96e6cd268. Syntaxe JS, références et anti-Base64 ciblés contrôlés ; recette navigateur desktop/mobile, langues (nouveaux textes FR), liens, publication et validation utilisateur restent à faire avant bascule par défaut. Reprise : consulter les deux registres, vérifier main et Pages, comparer les deux accueils puis corriger et basculer seulement après validation.
+
+
+## SAV-024 — Prévisualisation château — priorité haute
+Développé : commit 71998cd1fdbc5c0cd443084984ccaab730ea3073. Variante ?chateau=editorial ; ancienne version conservée. Contrôles syntaxe, ressources et anti-Base64 réussis. Recette navigateur, publication, langues et validation utilisateur en attente. SAV-021 reste ouvert.
