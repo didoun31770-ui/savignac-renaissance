@@ -1,0 +1,16 @@
+(()=>{"use strict";
+if(new URLSearchParams(location.search).get("parc")!=="editorial")return;
+const previous=go;
+const ids=["sm-int-21","1000076377","1000090270","sm-int-22","sm-int-23","1000053524"];
+const photo=(id,alt)=>'<button type="button" class="pe-photo" data-photo="'+id+'" aria-label="Agrandir : '+esc(alt)+'"><img loading="lazy" decoding="async" src="'+esc(P[id])+'" alt="'+esc(alt)+'"></button>';
+function render(){const w=document.querySelector("#main .wrap");if(!w)return;const h=document.querySelector("#main .hero h1,#main .hero-caption241 h1");if(h)h.textContent="Le luxe de prendre son temps";const k=document.querySelector("#main .hero small,#main .hero-caption241 small");if(k)k.textContent="LE PARC · SAVIGNAC-MONA";const credit=w.querySelector(".park-credit");const root=document.createElement("div");root.className="parc-editorial";root.innerHTML=`
+<p class="pe-lead">Une invitation à ralentir, au cœur de la campagne gersoise.</p>
+<section class="pe-split">${photo("sm-int-21","Allée et façade entre les haies")}<div><small>AU FIL DES ALLÉES</small><h2>Un jardin pour s’évader</h2><p>Le château se découvre aussi à ciel ouvert. Les perspectives du parc, les haies et les allées invitent à la promenade, au gré de la lumière et des envies.</p><p>Ici, rien ne presse.</p></div></section>
+<section class="pe-water">${photo("1000076377","Piscine du château")}<div><small>LES HEURES ENSOLEILLÉES</small><h2>Une parenthèse au bord de l’eau</h2><p>Quelques longueurs, un livre, le plaisir de s’attarder au soleil. La piscine offre un autre regard sur les jardins et la douceur des journées gersoises.</p></div></section>
+<section class="pe-split pe-reverse">${photo("1000090270","À l’ombre des arbres")}<div><small>LA DOUCEUR DES INSTANTS</small><h2>Ne rien faire, ou presque</h2><p>Choisir un coin d’ombre, écouter le jardin, partager une conversation. Les plus beaux moments sont parfois les plus simples.</p></div></section>
+<section class="pe-seasons"><small>AU FIL DES LUMIÈRES</small><h2>Un lieu, mille atmosphères</h2><div class="pe-pair">${photo("sm-int-22","Parc fleuri et piscine")}${photo("sm-int-23","Façade éclairée à la nuit tombée")}</div><p>Des couleurs du jardin aux dernières lueurs du soir, chaque instant compose un nouveau paysage.</p></section>
+<section class="pe-care">${photo("1000053524","Les jardins du château")}<div><small>LE SOIN DES LIEUX</small><h2>Un jardin vivant</h2><p>Au fil des saisons, Monsieur Pagès veille sur le parc et les jardins. Nous tenons à saluer son travail et le soin qu’il apporte à ces lieux.</p></div></section>
+<section class="pe-final"><h2>Et si vous preniez le temps de rester ?</h2><p>Prolongez cette parenthèse en découvrant les suites du château.</p><button type="button" class="pe-stay">Découvrir les suites →</button></section>`;
+root.querySelectorAll("[data-photo]").forEach(b=>b.onclick=()=>showPhoto(ids,ids.indexOf(b.dataset.photo)));root.querySelector(".pe-stay").onclick=()=>go("Séjourner");w.replaceChildren(root);}
+go=function(name,...args){const result=previous(name,...args);if(name==="Le parc")render();return result;};go("Le parc");
+})();
