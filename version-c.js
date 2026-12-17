@@ -1,0 +1,10 @@
+(()=>{"use strict";
+const chapters=["Accueil","Le château","Le parc","Séjourner","Événements"],roots=[".editorial-home",".chateau-editorial",".parc-editorial",".se-editorial",".ev-editorial"];
+const previous=go;
+function adapt(name){const i=chapters.indexOf(name);if(i<0)return;const root=document.querySelector("#main "+roots[i]);if(!root||root.querySelector(".vc-chapters"))return;
+const nav=document.createElement("nav");nav.className="vc-chapters";nav.setAttribute("aria-label","Chapitres du château");const progress=document.createElement("p");progress.textContent="Chapitre "+(i+1)+" sur "+chapters.length;nav.append(progress);const links=document.createElement("div");links.className="vc-links";for(const [label,target] of [[i?"← "+chapters[i-1]:"",chapters[i-1]],[i<4?"Chapitre suivant : "+chapters[i+1]+" →":"Préparer votre venue →",chapters[i+1]||"Informations"]]){if(!label)continue;const b=document.createElement("button");b.type="button";b.textContent=label;b.onclick=()=>go(target);links.append(b)}nav.append(links);root.append(nav);
+const quick=document.createElement("div");quick.className="vc-quick";const q=document.createElement("button");q.type="button";q.textContent="Préparer mon séjour";q.onclick=()=>go("Réserver");quick.append(q);root.prepend(quick);
+for(const section of root.querySelectorAll(".eh-story>div,.eh-hosts,.ce-architecture>div:last-child")){const ps=[...section.querySelectorAll(":scope > p")];if(ps.length<2)continue;const details=document.createElement("details");details.className="vc-more";const summary=document.createElement("summary");summary.textContent="Lire la suite";details.append(summary);ps[1].before(details);details.append(...ps.slice(1));}
+}
+go=function(name,...args){const result=previous(name,...args);adapt(name);return result;};adapt("Accueil");
+})();
