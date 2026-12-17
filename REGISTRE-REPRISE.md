@@ -133,3 +133,7 @@ Menu Accueil / Le château / Le parc / Séjourner / Événements, icônes réass
 
 ## SAV-019 — 17/12/2026 — Alignement des suites
 CSS ciblé sur stayDiscovery au-dessus de 720px : sept rangées subgrid (étage, titre, diagramme, privatisation, explication facultative, réservation, galerie), repli flex. Mobile inchangé. Commit 589b4cc8b015bbbd0bb6ffe85d263d2052d331e9. Relecture main et contrôle statique anti-Base64 ; aucune modification du JS, des liens ni des ressources. Priorité normale ; développé, recette visuelle desktop/mobile et clics de réservation à vérifier après publication. Reprise : consulter les deux registres et vérifier main/Pages avant modification.
+
+
+## SAV-020 — 17/12/2026 — Texte de privatisation
+Priorité normale. Titre « Une suite, rien qu’à vous » et deux paragraphes validés par Sylvain. SAV-019 alignement des suites confirmé présent sur main. Commit 69ede84836d67889905ef6a482a8a2e4d52a79ea. Contrôle statique anti-Base64 et relecture main réussie. Simulateur et ressources inchangés. Statut développé ; recette visuelle desktop/mobile, réservation et simulateur à vérifier après publication.
