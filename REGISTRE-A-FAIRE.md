@@ -113,3 +113,7 @@ Priorité haute ; développé. https://chateaudesavignacmona.fr/?evenements=edit
 
 ## SAV-027 — 17/12/2026 — Prévisualisation éditoriale Séjourner
 Priorité haute ; développé. https://chateaudesavignacmona.fr/?sejourner=editorial ; version standard inchangée. Suite et simulateur existants, galerie et plan déplacés avec leurs gestionnaires, vignettes non fiables des trois suites masquées dans la variante (SAV-021), photo piscine existante vérifiée, CTA réservation. CSS/JS séparés, syntaxe et anti-Base64 ciblés réussis. Commit e07cc308f3f4cdad72c8c3716bd6a2a5ef10930d. Recette navigateur, publication, langues, réservation et validation utilisateur restent à effectuer. Reprise : lire registres, vérifier main/Pages, comparer variantes avant bascule.
+
+
+## SAV-028 — 17/12/2026 — Comparaison globale A/B
+Développé, priorité haute. A : https://chateaudesavignacmona.fr/ ; B : https://chateaudesavignacmona.fr/?version=B . Les cinq variantes SAV-023 à SAV-027 sont activées ensemble en B, sans redirections initiales forcées ; navigation interne conserve le paramètre. Les autres rubriques et ressources restent mutualisées, les liens de prévisualisation individuels restent disponibles. Dernier commit code 880f5031202df7fc06c7e4b65f7f79196dd2aef0. Relecture des cinq fichiers, syntaxe JS et anti-Base64 ciblé réussis. Publication Pages, navigation réelle, rendu mobile, interactions et validation utilisateur restent à vérifier. Reprise : lire les deux registres, vérifier main et Pages, tester A/B et consigner les choix avant toute bascule.
