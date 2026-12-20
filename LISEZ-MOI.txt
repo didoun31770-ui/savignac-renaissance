@@ -1,0 +1,39 @@
+SAVIGNAC-MONA · PORTAIL VISITEURS V1.5
+Copie de test du 7 décembre 2026
+
+Fichier HTML autonome
+Ouvrir Portail-Visiteurs-Savignac-Mona-V1.5.html dans un navigateur.
+Les liens externes nécessitent une connexion. Pour tester une installation
+PWA, utiliser la version web ci-dessous, servie en HTTPS.
+
+Version web
+Le dossier dist contient les fichiers de la version web.
+Pour une publication ultérieure, placer le CONTENU du dossier dist sous /portail-visiteur/
+sur l’hébergement choisi. Préserver la barre oblique finale de l’adresse.
+Le manifeste et le service worker restent limités à ce sous-dossier.
+
+Adresse proposée sur l’hébergement actuel
+https://chateaudesavignacmona.fr/portail-visiteur/
+
+Reporter la même adresse définitive sur le QR code et la carte NFC
+après validation et publication. Changer les boutons en éditant
+dist/destinations.js, sans changer l’adresse qui figure sur les cartes.
+
+Destinations
+site — Renaissance vérifié sur GitHub Pages et côté dépôt.
+livret — URL du livret d’accueil de Savignac-Mona à renseigner.
+avis — fiche Google du château vérifiée, avec onglet Avis.
+instagram — profil @chateausavignacmona.
+facebook — lien fourni par Sylvain : https://www.facebook.com/share/1ACK9iCCxC/
+telephone — numéro d’accueil public de Maggy, au format international.
+whatsapp — renseigner le lien de discussion directe du compte dédié
+« Château de Savignac Échange visiteurs ». Le nom du compte se règle dans
+WhatsApp Business. Le bouton reste visible et devient actif quand son lien HTTPS est renseigné.
+Une adresse HTTPS remplie active le bouton web correspondant.
+Le livret affiche une courte information en attendant son adresse.
+
+Le pied de page donne accès au téléphone et à WhatsApp pour les questions
+et les signalements. Il reste visible pendant le défilement.
+
+Préparation du 20 décembre 2026 : destination site mise à jour vers version C.
+Publication non effectuée ; vérifier après déploiement les liens et installation PWA.
