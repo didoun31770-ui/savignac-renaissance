@@ -186,3 +186,5 @@ Accueil titre sur deux lignes ; château nouvelle accroche ; paragraphes gauche 
 ## SAV-041 — Version C équilibrée (20/12/2026)
 - **Développée sur main, validation utilisateur en attente** : `/portail-visiteur-c/`, CSS dédié, PWA officielle inchangée. Réponse au retour « B trop épurée » : logo agrandi, espace vertical distribué, boutons plus généreux, réseaux sociaux côte à côte, contacts compacts, libellés PORTAIL VISITEURS et Appeler.
 - **À vérifier (P1)** : rendu réel sur smartphone, absence de grand vide et de scroll excessif, fonctionnalité des liens et disponibilité des médias ; aucun service worker C enregistré. Ne promouvoir qu'après validation.
+
+- **SAV-041 — Ajustements demandés après capture smartphone (20/12/2026), développés, validation en attente** : réduction du vide entre Bienvenue et premier bouton, partie basse aérée, bouton « Contactez-nous », titre « Portail visiteurs » sans badge de version. Les captures montrent des libellés traduits (« Visiteurs portail », « Appelant ») différents du HTML source (« Portail visiteurs », « Appeler ») : traduction navigateur probable, à vérifier. PWA officielle non modifiée.
