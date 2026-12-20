@@ -178,3 +178,7 @@ Accueil titre sur deux lignes ; château nouvelle accroche ; paragraphes gauche 
 
 ### Nettoyage `dist/` — 20/12/2026
 - **SAV-039 — Réalisé** : après autorisation explicite, les 9 fichiers de l'ancien `dist/` ont été supprimés du dépôt GitHub. Les 9 chemins équivalents avaient été vérifiés présents dans `portail-visiteur/` avant suppression. Les fichiers de Renaissance et du portail visiteur n'ont pas été modifiés. Vérification navigateur post-nettoyage non encore attestée.
+
+## SAV-040 — Portail visiteur B compact (20/12/2026)
+- **Développé et publié dans le dépôt, recette utilisateur en attente** : prévisualisation séparée `/portail-visiteur-b/`, HTML + CSS distinct, ressources réutilisées par chemins relatifs depuis `/portail-visiteur/`. Logo réduit, accueil resserré, réseaux sociaux sur deux colonnes, pied de page contact compact. Version V1.5 PWA originale non modifiée.
+- **À vérifier (P1)** : rendu réel sur téléphone de l'utilisateur, absence de scroll, lisibilité, liens, présence du logo, déploiement Pages ; valider ou ajuster avant toute promotion. Aucun service worker B enregistré.
