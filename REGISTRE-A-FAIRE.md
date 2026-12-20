@@ -194,3 +194,9 @@ Accueil titre sur deux lignes ; château nouvelle accroche ; paragraphes gauche 
 ## SAV-042 — Portail propriétaire (20/12/2026)
 - **Audit commencé, non publié (P1)** : source locale `Portail-Proprietaires-Savignac-Mona-V1.html` (~83 Mo) : 37 images Data URI, 37 scripts `application/octet-stream` contenant des fichiers encodés en Base64 (PDF, PNG, SVG, WebP, etc.), 2 scripts fonctionnels. Une simple extraction HTML ne suffit pas : le JavaScript lit les blobs par identifiant et les décode ; refactoriser les chargements vers fichiers externes et tester les interactions. Aucun fichier propriétaire envoyé dans GitHub public.
 - **Sécurité (P1)** : définir comptes autorisés et hébergement avec authentification réelle avant publication à `/portail-proprietaire/`. Ne pas se contenter de `noindex` ou d'une connexion JavaScript sur GitHub Pages.
+
+## SAV-042 — Décisions confirmées et transfert de conversation (20/12/2026)
+- **VALIDÉ UTILISATEUR** : portail propriétaire exclusivement accessible à Maggy, Bruno et Sylvain (comptes individuels).
+- **VALIDÉ UTILISATEUR** : documents PDF et autres fichiers confidentiels dans le **premier Google Drive personnel** de Sylvain, distinct du compte ATC Documents ; dossier dédié privé, accès nominatif à ces trois personnes seulement. Ne pas publier ces documents dans GitHub.
+- **À FAIRE P1** : vérifier le compte Google Drive réellement connecté avant création ; créer dossier dédié et configurer permissions, sans lien public ; inventorier et extraire PDF et autres ressources du HTML V1 (~81-83 Mo), refactoriser les chargements, sécuriser l'accès au portail lui-même (pas de simple barrière JS sur GitHub Pages public), tester non-régression et Base64, publier après contrôle. Ne pas exposer les données privées au dépôt public.
+- **À FAIRE P1** : reprendre dans un nouveau fil après lecture de ces registres et vérification de l'état réel du dépôt ; préserver Renaissance et portail visiteur C/PWA validé.
