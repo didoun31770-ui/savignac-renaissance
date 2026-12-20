@@ -218,3 +218,7 @@ Accueil titre sur deux lignes ; château nouvelle accroche ; paragraphes gauche 
 - **Tests réussis** : syntaxe JavaScript Node, existence des 35 fichiers de galerie et images/favicons, aucun lien Data URI dans les textes/SVG, ZIP et PDF intègres, fonction réelle `selectedZip` testée en isolation avec deux fichiers source parfaitement identiques dans le ZIP.
 - **Tests non réalisés** : navigateur automatisé bloqué par l'environnement (`ERR_BLOCKED_BY_ADMINISTRATOR`), tests ordinateur/mobile utilisateur, authentification/autorisation serveur, accès anonyme et URL directe, publication.
 - **À faire P1** : partager nominativement avec Maggy/Bruno une fois leurs comptes exacts établis ; Cloudflare Worker privé + autorisation Firebase d'exactement trois UID ; protéger également tous les assets et PDF ; migrer l'atelier logos ; tests de sécurité/navigation réels ; déterminer le routage privé sans perturber le domaine Renaissance existant ; publier après recette. Ne pas publier la refactorisation sans sécurité serveur.
+
+
+### SAV-042 — Correctif de format des ressources, 20/12/2026
+Le fichier historique nommé `original_intact.png` contient en réalité des octets JPEG ; extraction conservatrice en `original_intact.jpg`, référence et MIME corrigés dans le code local. Archive privée `SAV-042-code-seul-PRIVE-v0.2.zip` transférée dans les archives du Drive personnel, V0.1 conservée pour traçabilité et **dépassée**. Vérifications `node --check`, chemins et ZIP multisélection réussies après correction. Navigateur réel et sécurité serveur toujours non validés.
