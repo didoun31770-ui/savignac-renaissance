@@ -26,7 +26,7 @@ Ce fichier est le **registre opérationnel unique** de suivi du portail proprié
 ## Actions prioritaires
 | ID | Priorité | Statut | Action / critère de validation |
 |---|---|---|---|
-| SAV-042-A01 | Haute | À faire | Retrouver l'archive du module de sécurité et le prototype multifichier, vérifier leurs versions et ressources |
+| SAV-042-A01 | Haute | **Réalisé, contrôle local** | Archives retrouvées dans la bibliothèque : `SAV-042-autorisation-serveur-PRIVE-v0.1.zip` et `SAV-042-prototype-multifichier-PRIVE.zip` ; inspection des README et structure, tests locaux effectués le 20/12 |
 | SAV-042-A02 | Haute | À faire | Finaliser l'inscription et la vérification email des deux comptes non présents, puis relever leurs UID sans les exposer |
 | SAV-042-A03 | Haute | À faire | Intégrer le contrôle des trois UID, avec refus par défaut, à **toutes** les routes privées et ressources |
 | SAV-042-A04 | Haute | À faire | Configurer le Worker Cloudflare isolé et l'accès Drive serveur, sans modifier Papa, Ispagnac ni leurs OAuth |
@@ -44,6 +44,8 @@ Ce fichier est le **registre opérationnel unique** de suivi du portail proprié
 - **Gouvernance :** un seul registre opérationnel, **ce fichier**, actualisé à chaque jalon. Les registres historiques restent des archives ; ne pas les supprimer ni recommencer les contrôles déjà réussis sans motif concret.
 
 ## Journal chronologique
+- **20/12/2026 — Reprise effective des sources** : deux archives privées retrouvées dans la bibliothèque ChatGPT, matérialisées en environnement de travail temporaire. Prototype ZIP : 68 entrées, ~53 Mo ; module sécurité ZIP : 7 entrées. Test `node --test sav042-security/test/authorize.test.mjs` : **13/13 réussis**. Scan local des fichiers HTML/CSS/JS/JSON/SVG/MD du prototype : aucune chaîne `data:image/` ni `base64,`. Liens locaux `src`/`href` de l’index : aucune cible manquante. Ces contrôles ne sont **pas** des tests navigateur, Firebase réel ou Cloudflare déployé. Aucun contenu privé publié, aucune modification du Drive ni du DNS.
+
 - **20/12/2026 — Historique confirmé** : 62 ressources transférées sur le Drive ATC et vérifiées, comptes identifiés, module indépendant développé et testé 13/13 en simulation ; pas de déploiement. Source : second cerveau, commit 30e245a.
 - **20/12/2026 — Reprise** : vérification du bon dossier Drive ATC et lecture du dernier jalon wiki. Décision : un seul registre opérationnel de suivi pour ce portail, mis à jour à chaque étape significative. Aucun déploiement effectué à cette étape.
 
