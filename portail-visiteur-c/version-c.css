@@ -20,3 +20,6 @@ nav{flex:none}
 @media(max-height:780px){.welcome{padding:.45rem 0 .7rem}.logo{width:min(58%,11.2rem);max-height:24dvh}.action{min-height:53px}.social-action{min-height:61px}.review-link{min-height:41px}.page{padding-bottom:.5rem}}
 @media(max-height:650px){.welcome{padding:.25rem 0 .4rem}.logo{width:min(49%,9.4rem);max-height:21dvh}.welcome h1{position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal;font-size:1.8rem;margin:.15rem 0 0}.action{min-height:48px}.social-action{min-height:53px}.review-link{min-height:38px}.page{padding-top:.3rem;padding-bottom:.3rem}}
 @media(max-width:350px){.section-label{font-size:.74rem}.social-action{font-size:.78rem}.page,.contact-inner{padding-left:.8rem;padding-right:.8rem}}
+
+/* Neutraliser le masquage de Bienvenue hérité de V1.5 sur écrans courts. */
+@media(max-height:760px){.welcome h1{position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal}}
