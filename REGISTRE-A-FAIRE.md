@@ -167,3 +167,7 @@ Accueil titre sur deux lignes ; château nouvelle accroche ; paragraphes gauche 
 - **Propriétaire — source reçue, non publiée (P1)** : V1 HTML très volumineuse (~86,8 Mo), nombreuses images encodées. Extraire ressources en fichiers et mettre en place authentification effective avant toute publication, sans exposer l'HTML en accès public.
 - **Développeur — source non reçue (P1)** : le fichier `portail-maitre-v5.html` reçu est le portail maître personnel, pas le portail développeur Savignac. Retrouver ZIP prototype développeur et prévoir contrôle d'accès serveur avant mise en ligne.
 - **Sécurité** : GitHub Pages seul ne rend pas privées des pages placées dans un dépôt public ; ne pas publier les deux portails privés sans contrôle d'accès réel.
+
+## SAV-039 — Point de livraison du 20/12/2026
+- **Portail visiteur — publié, affichage confirmé par utilisateur** : `/portail-visiteur/` contient index, manifeste et service worker ; utilisateur confirme « C'est bon, ça fonctionne ». Tests d'installation PWA Android/iOS, liens internes, ressources visuelles et anti-Base64 exhaustif encore à effectuer. Ne pas confondre affichage réussi et recette complète.
+- **Nettoyage (P2, à faire)** : dossier historique `dist/` encore présent ; ne supprimer qu'après contrôle des fichiers transférés et validation PWA. Conserver site Renaissance racine.
