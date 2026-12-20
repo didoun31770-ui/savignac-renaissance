@@ -28,7 +28,7 @@ Ce fichier est le **registre opérationnel unique** de suivi du portail proprié
 |---|---|---|---|
 | SAV-042-A01 | Haute | **Réalisé, contrôle local** | Archives retrouvées dans la bibliothèque : `SAV-042-autorisation-serveur-PRIVE-v0.1.zip` et `SAV-042-prototype-multifichier-PRIVE.zip` ; inspection des README et structure, tests locaux effectués le 20/12 |
 | SAV-042-A02 | Haute | À faire | Finaliser l'inscription et la vérification email des deux comptes non présents, puis relever leurs UID sans les exposer |
-| SAV-042-A03 | Haute | À faire | Intégrer le contrôle des trois UID, avec refus par défaut, à **toutes** les routes privées et ressources |
+| SAV-042-A03 | Haute | Préparé localement, non déployé | Worker V0.2 local reprend le contrôle des trois UID, mais les deux UID manquants empêchent son activation ; aucune route privée ne sert encore de contenu |
 | SAV-042-A04 | Haute | En cours | Worker isolé créé, verrou temporaire refusant toutes les requêtes installé selon retour utilisateur. Restent : Firebase réel, autorisation trois UID, accès Drive serveur et tests ; ne pas modifier Papa, Ispagnac ni leurs OAuth |
 | SAV-042-A05 | Haute | À faire | Préparer un hébergement **distinct sous le domaine Atelier des Curiosités** et son sous-domaine DNS/Cloudflare ; ne pas utiliser `/portail-proprietaire/` sur le domaine public Renaissance comme cible de référence. Adresse candidate `savignac.proprietaire.latelierdescuriosites.fr`, **non validée techniquement, non publiée** |
 | SAV-042-A06 | Haute | À faire | Effectuer recette réelle Firebase, contrôle d'accès, confidentialité, liens, téléchargements et tests négatifs avant publication |
@@ -44,6 +44,8 @@ Ce fichier est le **registre opérationnel unique** de suivi du portail proprié
 - **Gouvernance :** un seul registre opérationnel, **ce fichier**, actualisé à chaque jalon. Les registres historiques restent des archives ; ne pas les supprimer ni recommencer les contrôles déjà réussis sans motif concret.
 
 ## Journal chronologique
+- **20/12/2026 — Préparation Worker V0.2 privée (non déployée)** : archive `SAV-042-worker-v0.2-PRIVE.zip` créée en espace de travail ; réutilisation à l'identique du module `authorize.mjs` v0.1, point d'entrée `src/worker.mjs`, configuration Wrangler et README. 13/13 tests du module réussis, syntaxe JavaScript validée, recherche Base64/Data URI négative. Cette V0.2 refuse tout contenu, même à un membre autorisé (`503 portal_not_yet_enabled`) ; absence de secrets/UID complets = refus. **Pas encore de tests du point d'entrée Worker ni de déploiement réel**. Le verrou HTTP 403 actuel reste en place. Ne pas déposer cette archive privée sur GitHub public.
+
 - **20/12/2026 — Test HTTP réel du verrou provisoire** : l’utilisateur a exécuté un GET dans l’éditeur Cloudflare et constaté **HTTP 403**. Le refus par défaut est confirmé sur le Worker déployé ; aucune authentification Firebase ni accès aux documents n’est encore activé.
 
 - **20/12/2026 — Cloudflare** : utilisateur a créé le Worker dédié `atc-savignac-proprietaire` (`https://atc-savignac-proprietaire.wispy-dust-cc1c.workers.dev/`) puis remplacé Hello World par une réponse JSON `access_denied` prévue en HTTP 403 et `Cache-Control: no-store`. L’utilisateur a confirmé le corps JSON exact. **Ne pas confondre avec l’autorisation Firebase**, non installée. Statut HTTP **403 confirmé** par l'utilisateur dans l'onglet HTTP Cloudflare.
