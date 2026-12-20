@@ -227,3 +227,6 @@ L'utilisateur a transmis `Portail-Visiteurs-Savignac-Mona-V1.5 (1).html`, `Porta
 
 ### Validation utilisateur PWA — 20/12/2026
 L'utilisateur confirme « C'est bon, tout fonctionne, le PWA fonctionne bien. C'est parfait ». Le portail visiteur V1.5 PWA est publié sur https://chateaudesavignacmona.fr/portail-visiteur/ ; affichage et installation PWA validés par utilisateur sur son appareil. **Version fonctionnelle à préserver**. Ne pas modifier le portail sans besoin. Ancien `dist/` à nettoyer ultérieurement après vérification ; tests automatiques exhaustifs non attestés. Prochaine étape éventuelle : nettoyage ciblé puis portails propriétaire/développeur sécurisés.
+
+### Nettoyage de l'ancien répertoire — 20/12/2026
+Après accord explicite utilisateur, suppression GitHub des 9 fichiers `dist/` (destinations.js, index.html, manifest.webmanifest, sw.js, logo-visiteurs.webp et 4 icônes PNG). Chaque équivalent sous `portail-visiteur/` avait été confirmé présent avant suppression. Aucun changement de code du site Renaissance ni du portail visiteur. Git conserve l'historique pour restauration ; contrôle de production après nettoyage à effectuer si besoin.
