@@ -20,7 +20,7 @@ Ce fichier est le **registre opérationnel unique** de suivi du portail proprié
 | SAV-042-04 | Prototype local multifichier | Préparé, non validé utilisateur | HTML ~17 Ko, ressources séparées, galerie et ZIP multisélection ; contrôles syntaxe/chemins/PDF/ZIP réussis |
 | SAV-042-05 | Identités des trois utilisateurs | Confirmées | Trois adresses confirmées ; ne pas publier de coordonnées supplémentaires |
 | SAV-042-06 | Module de contrôle d'accès | Tests simulés réussis | 13/13, syntaxe et ZIP ; **pas d'intégration ni de test Firebase réel** |
-| SAV-042-07 | Worker et routage privés | **Worker créé, verrou provisoire déclaré déployé** | `atc-savignac-proprietaire.wispy-dust-cc1c.workers.dev` ; réponse `access_denied` rapportée par l'utilisateur ; **statut HTTP 403 à vérifier**, authentification réelle non intégrée ; domaine définitif non raccordé |
+| SAV-042-07 | Worker et routage privés | **Worker créé, verrou provisoire déclaré déployé** | `atc-savignac-proprietaire.wispy-dust-cc1c.workers.dev` ; réponse `access_denied` rapportée par l'utilisateur ; **HTTP 403 vérifié par l'utilisateur dans l'onglet HTTP Cloudflare**, authentification réelle non intégrée ; domaine définitif non raccordé |
 | SAV-042-08 | Portail en production | Non publié | Aucune validation utilisateur de bout en bout |
 
 ## Actions prioritaires
@@ -44,7 +44,9 @@ Ce fichier est le **registre opérationnel unique** de suivi du portail proprié
 - **Gouvernance :** un seul registre opérationnel, **ce fichier**, actualisé à chaque jalon. Les registres historiques restent des archives ; ne pas les supprimer ni recommencer les contrôles déjà réussis sans motif concret.
 
 ## Journal chronologique
-- **20/12/2026 — Cloudflare** : utilisateur a créé le Worker dédié `atc-savignac-proprietaire` (`https://atc-savignac-proprietaire.wispy-dust-cc1c.workers.dev/`) puis remplacé Hello World par une réponse JSON `access_denied` prévue en HTTP 403 et `Cache-Control: no-store`. L’utilisateur a confirmé le corps JSON exact. **Ne pas confondre avec l’autorisation Firebase**, non installée. Statut HTTP effectif encore à contrôler.
+- **20/12/2026 — Test HTTP réel du verrou provisoire** : l’utilisateur a exécuté un GET dans l’éditeur Cloudflare et constaté **HTTP 403**. Le refus par défaut est confirmé sur le Worker déployé ; aucune authentification Firebase ni accès aux documents n’est encore activé.
+
+- **20/12/2026 — Cloudflare** : utilisateur a créé le Worker dédié `atc-savignac-proprietaire` (`https://atc-savignac-proprietaire.wispy-dust-cc1c.workers.dev/`) puis remplacé Hello World par une réponse JSON `access_denied` prévue en HTTP 403 et `Cache-Control: no-store`. L’utilisateur a confirmé le corps JSON exact. **Ne pas confondre avec l’autorisation Firebase**, non installée. Statut HTTP **403 confirmé** par l'utilisateur dans l'onglet HTTP Cloudflare.
 - **20/12/2026 — DNS** : OVH reste autoritaire (`dns17.ovh.net`, `ns17.ovh.net`) ; Cloudflare ne possède aucune zone DNS dans le compte affiché. Aucun changement de DNS OVH. Le sous-domaine final proposé reste non raccordé ; vérifier la solution de raccordement avant toute action sur le DNS.
 
 - **20/12/2026 — Reprise effective des sources** : deux archives privées retrouvées dans la bibliothèque ChatGPT, matérialisées en environnement de travail temporaire. Prototype ZIP : 68 entrées, ~53 Mo ; module sécurité ZIP : 7 entrées. Test `node --test sav042-security/test/authorize.test.mjs` : **13/13 réussis**. Scan local des fichiers HTML/CSS/JS/JSON/SVG/MD du prototype : aucune chaîne `data:image/` ni `base64,`. Liens locaux `src`/`href` de l’index : aucune cible manquante. Ces contrôles ne sont **pas** des tests navigateur, Firebase réel ou Cloudflare déployé. Aucun contenu privé publié, aucune modification du Drive ni du DNS.
