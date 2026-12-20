@@ -22,3 +22,12 @@ Journal des preuves : séparer le développement, les tests automatisés, la pub
 5. Seule une confirmation explicite de l'utilisateur permet le statut « validé par utilisateur ».
 
 | VAL-008 | 2026-12-16 | Bascule page principale GitHub Pages | L'utilisateur confirme que l'URL racine affiche bien Renaissance V3, sans bandeau de test. | Validation visuelle utilisateur explicite | Validé : identité de la page publiée ; autres fonctions non testées |
+
+
+## SAV-042 — Contrôles techniques du 20/12/2026 (NON validation utilisateur)
+- **Identité des sources** : deux HTML de la bibliothèque de 86 794 921 octets, empreinte SHA-256 identique (contrôle réussi).
+- **Extraction de ressources** : 4 PDF lisibles, 31 variantes graphiques, 27 images d'interface uniques ; vérification d'intégrité ZIP réussie.
+- **Transfert Drive personnel** : 4 PDF, 31 logos, 27 images et 1 manifeste vérifiés par listing des dossiers ; aucun partage public créé ; droit propriétaire vérifié sur la racine et un PDF.
+- **Prototype multifichier local** : HTML allégé à 17 378 octets, syntaxe JS `node --check` réussie, contrôle fichiers référencés et anti-Data URI réussi.
+- **ZIP multisélection** : fonction JavaScript de l'application exécutée avec deux ressources ; archive obtenue avec deux noms corrects, contenu byte-identique, CRC valide.
+- **État** : validé techniquement pour ces contrôles ciblés seulement. Non testé sur navigateur (politique locale bloque Chromium) ; non déployé ; aucune validation utilisateur ; générateur de logos et sécurité serveur à faire.
