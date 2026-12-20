@@ -280,3 +280,9 @@ Source locale retrouvée : `Portail-Proprietaires-Savignac-Mona-V1.html` (~83 Mo
 
 ### SAV-042 — Correctif de format des ressources, 20/12/2026
 Le fichier historique nommé `original_intact.png` contient en réalité des octets JPEG ; extraction conservatrice en `original_intact.jpg`, référence et MIME corrigés dans le code local. Archive privée `SAV-042-code-seul-PRIVE-v0.2.zip` transférée dans les archives du Drive personnel, V0.1 conservée pour traçabilité et **dépassée**. Vérifications `node --check`, chemins et ZIP multisélection réussies après correction. Navigateur réel et sécurité serveur toujours non validés.
+
+
+### SAV-042 — Stockage opérationnel ATC : intégrité du transfert validée le 20/12/2026
+- Décision actualisée : l'utilisateur a transféré lui-même l'extraction dans le Drive Atelier des Curiosités, désormais répertoire de référence pour le portail propriétaire. La copie du Drive personnel est conservée ; ne pas la supprimer. Cette décision remplace le choix initial du Drive personnel comme stockage opérationnel.
+- Contrôle effectif via connecteur ATC : 4 PDF, 31 logos, 27 ressources d'interface (62/62 fichiers, 58 856 675 octets) présents dans leurs dossiers attendus, sans écart de chemin ni de taille avec l'inventaire SHA-256 transféré ; 62/62 empreintes SHA-256 Google Drive concordantes. Les 62 fichiers sont non partagés, propriétaire ATC seul ; dossier racine non partagé. Aucun identifiant Drive privé ni document publié dans ce dépôt public.
+- Reste à faire : définir et configurer les accès individuels des trois personnes autorisées, liaison applicative et contrôle serveur, migration du générateur de logos, tests de sécurité/fonctionnels et recette avant publication. Aucun droit modifié ni portail publié à ce jalon. Ne pas modifier les autres applications ou leurs infrastructures OAuth.
