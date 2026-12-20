@@ -161,3 +161,9 @@ C uniquement : sélection noms remplace les deux emplacements photo sans ouvrir 
 
 ## SAV-038 — Ergonomie C
 Accueil titre sur deux lignes ; château nouvelle accroche ; paragraphes gauche château art/parc/séjour/événements ; onglets plans sans photos ; miniature du plan réel avec repère de pièce actualisé au défilement, barre basse sticky précédent/retour au plan/suivant, croix conservée ; retrait CTA parc dans séjour ; alentours trois catégories exclusives Patrimoine, Terroir et marchés, Sorties et nature (aucune ouverte initialement, pas de restaurants inventés). A/B intactes. Syntaxe JS, relecture exacte, anti-Base64 ciblé OK. Tests navigateur, position du repère, barre sticky et publication à confirmer. Photos et données artistiques SAV-037 restent ouvertes.
+
+## SAV-039 — Publication des trois portails (20/12/2026)
+- **Visiteur — préparé, non publié (P1)** : prototype V1.5 reçu ; favicon PNG et logo WebP extraits des Data URI, chemins relatifs, HTML nettoyé, lien site redirigé vers version C. ZIP prêt pour intégration dans `portail-visiteur/`. Vérifier liens (livret non publié, WhatsApp inactif), rendu mobile et publication GitHub Pages.
+- **Propriétaire — source reçue, non publiée (P1)** : V1 HTML très volumineuse (~86,8 Mo), nombreuses images encodées. Extraire ressources en fichiers et mettre en place authentification effective avant toute publication, sans exposer l'HTML en accès public.
+- **Développeur — source non reçue (P1)** : le fichier `portail-maitre-v5.html` reçu est le portail maître personnel, pas le portail développeur Savignac. Retrouver ZIP prototype développeur et prévoir contrôle d'accès serveur avant mise en ligne.
+- **Sécurité** : GitHub Pages seul ne rend pas privées des pages placées dans un dépôt public ; ne pas publier les deux portails privés sans contrôle d'accès réel.
