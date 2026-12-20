@@ -224,3 +224,6 @@ L'utilisateur a transmis `Portail-Visiteurs-Savignac-Mona-V1.5 (1).html`, `Porta
 - **Statuts distincts** : publication et affichage validés par utilisateur ; installation PWA mobile, fonctionnement des liens, intégrité de toutes les ressources et contrôle anti-Base64 global non encore validés.
 - **Prochaine action** : contrôler PWA et liens, nettoyer `dist/` seulement ensuite, puis traiter portails privés propriétaire/développeur sans exposition publique.
 - **Prompt de reprise complémentaire** : « Reprendre SAV-039 : portail visiteur en ligne et affichage confirmé ; tester installation PWA et liens, vérifier ressources et supprimer `dist/` après contrôle. Préserver Renaissance. Préparer séparément propriétaire/développeur avec authentification réelle. »
+
+### Validation utilisateur PWA — 20/12/2026
+L'utilisateur confirme « C'est bon, tout fonctionne, le PWA fonctionne bien. C'est parfait ». Le portail visiteur V1.5 PWA est publié sur https://chateaudesavignacmona.fr/portail-visiteur/ ; affichage et installation PWA validés par utilisateur sur son appareil. **Version fonctionnelle à préserver**. Ne pas modifier le portail sans besoin. Ancien `dist/` à nettoyer ultérieurement après vérification ; tests automatiques exhaustifs non attestés. Prochaine étape éventuelle : nettoyage ciblé puis portails propriétaire/développeur sécurisés.
