@@ -20,7 +20,7 @@ Ce fichier est le **registre opérationnel unique** de suivi du portail proprié
 | SAV-042-04 | Prototype local multifichier | Préparé, non validé utilisateur | HTML ~17 Ko, ressources séparées, galerie et ZIP multisélection ; contrôles syntaxe/chemins/PDF/ZIP réussis |
 | SAV-042-05 | Identités des trois utilisateurs | Confirmées | Trois adresses confirmées ; ne pas publier de coordonnées supplémentaires |
 | SAV-042-06 | Module de contrôle d'accès | Tests simulés réussis | 13/13, syntaxe et ZIP ; **pas d'intégration ni de test Firebase réel** |
-| SAV-042-07 | Worker et routage privés | Non déployés | Aucun Worker dédié publié selon dernier état du wiki |
+| SAV-042-07 | Worker et routage privés | **Worker créé, verrou provisoire déclaré déployé** | `atc-savignac-proprietaire.wispy-dust-cc1c.workers.dev` ; réponse `access_denied` rapportée par l'utilisateur ; **statut HTTP 403 à vérifier**, authentification réelle non intégrée ; domaine définitif non raccordé |
 | SAV-042-08 | Portail en production | Non publié | Aucune validation utilisateur de bout en bout |
 
 ## Actions prioritaires
@@ -29,7 +29,7 @@ Ce fichier est le **registre opérationnel unique** de suivi du portail proprié
 | SAV-042-A01 | Haute | **Réalisé, contrôle local** | Archives retrouvées dans la bibliothèque : `SAV-042-autorisation-serveur-PRIVE-v0.1.zip` et `SAV-042-prototype-multifichier-PRIVE.zip` ; inspection des README et structure, tests locaux effectués le 20/12 |
 | SAV-042-A02 | Haute | À faire | Finaliser l'inscription et la vérification email des deux comptes non présents, puis relever leurs UID sans les exposer |
 | SAV-042-A03 | Haute | À faire | Intégrer le contrôle des trois UID, avec refus par défaut, à **toutes** les routes privées et ressources |
-| SAV-042-A04 | Haute | À faire | Configurer le Worker Cloudflare isolé et l'accès Drive serveur, sans modifier Papa, Ispagnac ni leurs OAuth |
+| SAV-042-A04 | Haute | En cours | Worker isolé créé, verrou temporaire refusant toutes les requêtes installé selon retour utilisateur. Restent : Firebase réel, autorisation trois UID, accès Drive serveur et tests ; ne pas modifier Papa, Ispagnac ni leurs OAuth |
 | SAV-042-A05 | Haute | À faire | Préparer un hébergement **distinct sous le domaine Atelier des Curiosités** et son sous-domaine DNS/Cloudflare ; ne pas utiliser `/portail-proprietaire/` sur le domaine public Renaissance comme cible de référence. Adresse candidate `savignac.proprietaire.latelierdescuriosites.fr`, **non validée techniquement, non publiée** |
 | SAV-042-A06 | Haute | À faire | Effectuer recette réelle Firebase, contrôle d'accès, confidentialité, liens, téléchargements et tests négatifs avant publication |
 | SAV-042-A07 | Moyenne | À faire | Migrer les encodages graphiques encore présents dans l'ancien générateur ; contrôle automatisé absence de Base64/Data URI dans les livrables |
@@ -44,6 +44,9 @@ Ce fichier est le **registre opérationnel unique** de suivi du portail proprié
 - **Gouvernance :** un seul registre opérationnel, **ce fichier**, actualisé à chaque jalon. Les registres historiques restent des archives ; ne pas les supprimer ni recommencer les contrôles déjà réussis sans motif concret.
 
 ## Journal chronologique
+- **20/12/2026 — Cloudflare** : utilisateur a créé le Worker dédié `atc-savignac-proprietaire` (`https://atc-savignac-proprietaire.wispy-dust-cc1c.workers.dev/`) puis remplacé Hello World par une réponse JSON `access_denied` prévue en HTTP 403 et `Cache-Control: no-store`. L’utilisateur a confirmé le corps JSON exact. **Ne pas confondre avec l’autorisation Firebase**, non installée. Statut HTTP effectif encore à contrôler.
+- **20/12/2026 — DNS** : OVH reste autoritaire (`dns17.ovh.net`, `ns17.ovh.net`) ; Cloudflare ne possède aucune zone DNS dans le compte affiché. Aucun changement de DNS OVH. Le sous-domaine final proposé reste non raccordé ; vérifier la solution de raccordement avant toute action sur le DNS.
+
 - **20/12/2026 — Reprise effective des sources** : deux archives privées retrouvées dans la bibliothèque ChatGPT, matérialisées en environnement de travail temporaire. Prototype ZIP : 68 entrées, ~53 Mo ; module sécurité ZIP : 7 entrées. Test `node --test sav042-security/test/authorize.test.mjs` : **13/13 réussis**. Scan local des fichiers HTML/CSS/JS/JSON/SVG/MD du prototype : aucune chaîne `data:image/` ni `base64,`. Liens locaux `src`/`href` de l’index : aucune cible manquante. Ces contrôles ne sont **pas** des tests navigateur, Firebase réel ou Cloudflare déployé. Aucun contenu privé publié, aucune modification du Drive ni du DNS.
 
 - **20/12/2026 — Historique confirmé** : 62 ressources transférées sur le Drive ATC et vérifiées, comptes identifiés, module indépendant développé et testé 13/13 en simulation ; pas de déploiement. Source : second cerveau, commit 30e245a.
