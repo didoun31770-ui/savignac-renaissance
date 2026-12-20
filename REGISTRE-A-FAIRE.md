@@ -227,3 +227,9 @@ Le fichier historique nommé `original_intact.png` contient en réalité des oct
 ### SAV-042 — Transfert ATC vérifié le 20/12/2026
 - **Réalisé et testé** : extraction transférée manuellement par Sylvain sur le Drive Atelier des Curiosités, nouveau stockage opérationnel de référence. Copie personnelle conservée. 62/62 fichiers (4 PDF, 31 logos, 27 ressources d'interface) conformes à l'inventaire en chemin, taille et SHA-256 ; tous non partagés et uniquement détenus par ATC. Aucun fichier confidentiel publié sur GitHub.
 - **À faire P1** : accès individuels Maggy, Bruno, Sylvain ; établir identités exactes, contrôle d'accès serveur et ressources privées, sans ouvrir de lien public. Configuration non exécutée. Maintenir migration du générateur de logos, tests navigateur et sécurité, recette et publication en attente. Aucun changement aux autres applications.
+
+
+### SAV-042 — Identités et contrôle serveur, 20/12/2026
+- Adresses individuelles confirmées par Sylvain ; identité administrateur existante retrouvée dans Firebase ATC Portails. Les deux autres comptes ne figurent pas dans la liste actuelle du projet ; UID à obtenir après inscription et vérification email. Les coordonnées restent privées.
+- Module local indépendant dérivé du contrôle Papa, avec exactement trois UID et emails vérifiés, refus si configuration incomplète. Tests unitaires simulés 13/13 réussis (anonyme, autre compte, UID divergent, compte non vérifié/désactivé, jeton expiré/révoqué, erreur fournisseur, etc.), contrôle syntaxe et ZIP réussis. Aucun compte créé, aucune permission Drive modifiée, aucun Worker déployé. Ce module n'est pas encore intégré aux routes ni testé avec Firebase réel.
+- À faire : onboarding individuel et validation UID, session et liaison aux routes privées et Drive, déploiement isolé et recette. Ne pas modifier Papa/Ispagnac ni publier les fichiers privés.
