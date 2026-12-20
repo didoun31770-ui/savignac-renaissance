@@ -23,3 +23,11 @@ nav{flex:none}
 
 /* Neutraliser le masquage de Bienvenue hérité de V1.5 sur écrans courts. */
 @media(max-height:760px){.welcome h1{position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal}}
+
+/* SAV-041 ajustement smartphone : resserrer l'espace central et aérer les actions basses. */
+.welcome{flex:0 1 auto;padding:.9rem 0 1.1rem}
+.page nav{margin-top:auto}
+.social-actions{margin-top:.95rem}
+.contact-inner{padding-top:.65rem;padding-bottom:max(.7rem,env(safe-area-inset-bottom))}
+@media(min-height:780px){.welcome{margin-top:auto;margin-bottom:auto;padding:.6rem 0 .8rem}.page nav{margin-top:0}.social-actions{margin-top:1rem}}
+@media(max-height:780px){.welcome{padding:.35rem 0 .55rem}.social-actions{margin-top:.65rem}.contact-inner{padding-top:.4rem}}
