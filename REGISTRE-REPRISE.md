@@ -230,3 +230,10 @@ L'utilisateur confirme « C'est bon, tout fonctionne, le PWA fonctionne bien. C'
 
 ### Nettoyage de l'ancien répertoire — 20/12/2026
 Après accord explicite utilisateur, suppression GitHub des 9 fichiers `dist/` (destinations.js, index.html, manifest.webmanifest, sw.js, logo-visiteurs.webp et 4 icônes PNG). Chaque équivalent sous `portail-visiteur/` avait été confirmé présent avant suppression. Aucun changement de code du site Renaissance ni du portail visiteur. Git conserve l'historique pour restauration ; contrôle de production après nettoyage à effectuer si besoin.
+
+## SAV-040 — Prévisualisation B du portail visiteur (20/12/2026)
+- Dossier séparé : `portail-visiteur-b/index.html` + `version-b.css`, URL https://chateaudesavignacmona.fr/portail-visiteur-b/.
+- Reprise exacte du HTML fonctionnel de V1.5 ; liens vers `../portail-visiteur/destinations.js`, `../portail-visiteur/logo-visiteurs.webp` et icônes existantes. Aucune image Base64 ; PWA V1.5 originale préservée. Aucun SW enregistré par la prévisualisation.
+- Ajustements : réduction du logo et des espacements, boutons compacts, réseaux sociaux côte à côte, pied de page contacts en une ligne, retrait du texte long.
+- **Statut** : développé et commité, pas encore validé par utilisateur en navigateur. Ne pas remplacer `/portail-visiteur/` avant confirmation explicite.
+- **Prompt de reprise** : « Comparer sur smartphone `/portail-visiteur-b/` et `/portail-visiteur/`, corriger si nécessaire, puis promouvoir B seulement sur validation ; préserver la PWA et l'historique Git. »
