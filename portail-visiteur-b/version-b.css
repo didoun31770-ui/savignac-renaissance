@@ -1,0 +1,24 @@
+/* SAV-040 — Proposition B. Aucune modification du portail V1.5 publié. */
+.preview-label{display:inline-block;margin-left:.4rem;padding:.1rem .35rem;border:1px solid var(--line);border-radius:.3rem;font-size:.62rem;letter-spacing:.04em;vertical-align:middle;color:var(--gold)}
+.page{padding-top:max(.45rem,env(safe-area-inset-top));padding-bottom:.55rem}
+.top{padding-bottom:.35rem}
+.gear{width:40px;height:40px;flex-basis:40px;font-size:1.35rem}
+.welcome{padding:.35rem 0 .7rem}
+.logo{width:min(55%,10.9rem)}
+h1{font-size:clamp(1.85rem,7vw,2.4rem);margin:.12rem 0 0}
+.actions{gap:.46rem}
+.action{min-height:53px;padding:.42rem .7rem;gap:.65rem;font-size:.94rem}
+.symbol{width:2rem;height:2rem;flex-basis:2rem}
+.action small{font-size:.77rem;line-height:1.25}
+.review-link{min-height:40px;margin-top:.46rem}
+.social-actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin-top:.5rem}
+.social-action{min-height:59px;flex-direction:column;justify-content:center;gap:.2rem;padding:.4rem .3rem;text-align:center;font-size:.79rem;line-height:1.25}
+.social-action svg{order:-1;width:1.2rem;height:1.2rem;flex:0 0 1.2rem}
+.social-action small{font-size:.68rem}
+.contact-inner{padding:.35rem 1.25rem max(.4rem,env(safe-area-inset-bottom))}
+.contact-actions{gap:.5rem}
+.footer-link{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:.45rem;min-height:44px;padding:.25rem .4rem;border:1px solid var(--line);border-radius:.55rem;background:var(--light);font-weight:600;font-size:.88rem}
+.footer-link svg{width:18px;height:18px}
+@media(max-height:760px){.welcome{padding:.15rem 0 .45rem}.welcome h1{position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal;margin:.1rem 0 0;font-size:1.8rem}.logo{width:min(46%,8.6rem)}.action{min-height:48px}.social-action{min-height:51px}.review-link{min-height:38px}.page{padding-bottom:.35rem}}
+@media(max-height:610px){.welcome h1{font-size:1.5rem}.logo{width:min(38%,7rem)}.top{padding-bottom:.2rem}.social-action{min-height:45px}.action{min-height:44px}.welcome{padding:.1rem 0 .3rem}}
+@media(max-width:350px){.section-label{font-size:.73rem}.social-action{font-size:.72rem}.page,.contact-inner{padding-left:.8rem;padding-right:.8rem}}
