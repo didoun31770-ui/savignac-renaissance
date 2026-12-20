@@ -1,6 +1,6 @@
 # Registre unique de suivi — Portail propriétaire Savignac-Mona
 
-**Projet : SAV-042** · **Dernière synchronisation : 20 décembre 2026** · **État : préparation, non publié**
+**Projet : SAV-042** · **Dernière synchronisation : 20 décembre 2026 (architecture et confidentialité confirmées)** · **État : préparation, non publié**
 
 Ce fichier est le **registre opérationnel unique** de suivi du portail propriétaire. Il réunit état réel, décisions, tâches, validations, incidents et reprise. Les registres historiques existants restent conservés comme archives ; ne pas les supprimer. Ne jamais y inscrire de secret, jeton, UID privé ou document confidentiel.
 
@@ -16,7 +16,7 @@ Ce fichier est le **registre opérationnel unique** de suivi du portail proprié
 |---|---|---|---|
 | SAV-042-01 | Extraction des ressources | Réalisé | 4 PDF, 31 logos, 27 images |
 | SAV-042-02 | Copie vers Drive ATC | Validé | 62/62 fichiers, tailles et SHA-256 concordants, selon contrôle documenté du 20/12 |
-| SAV-042-03 | Confidentialité Drive | Validé au contrôle | Racine et fichiers non partagés selon vérification documentée ; recontrôler à la mise en service |
+| SAV-042-03 | Confidentialité Drive | Validé au contrôle | 62 fichiers et empreintes vérifiés antérieurement ; racine et sous-dossiers `documents` et `assets` signalés `shared:false` lors de la reprise du 20/12 ; recontrôler les permissions effectives à la mise en service |
 | SAV-042-04 | Prototype local multifichier | Préparé, non validé utilisateur | HTML ~17 Ko, ressources séparées, galerie et ZIP multisélection ; contrôles syntaxe/chemins/PDF/ZIP réussis |
 | SAV-042-05 | Identités des trois utilisateurs | Confirmées | Trois adresses confirmées ; ne pas publier de coordonnées supplémentaires |
 | SAV-042-06 | Module de contrôle d'accès | Tests simulés réussis | 13/13, syntaxe et ZIP ; **pas d'intégration ni de test Firebase réel** |
@@ -30,14 +30,24 @@ Ce fichier est le **registre opérationnel unique** de suivi du portail proprié
 | SAV-042-A02 | Haute | À faire | Finaliser l'inscription et la vérification email des deux comptes non présents, puis relever leurs UID sans les exposer |
 | SAV-042-A03 | Haute | À faire | Intégrer le contrôle des trois UID, avec refus par défaut, à **toutes** les routes privées et ressources |
 | SAV-042-A04 | Haute | À faire | Configurer le Worker Cloudflare isolé et l'accès Drive serveur, sans modifier Papa, Ispagnac ni leurs OAuth |
-| SAV-042-A05 | Haute | À faire | Vérifier le routage de `/portail-proprietaire/` sans régression du site Renaissance ni du portail visiteur ; choisir une origine privée dédiée si nécessaire |
+| SAV-042-A05 | Haute | À faire | Préparer un hébergement **distinct sous le domaine Atelier des Curiosités** et son sous-domaine DNS/Cloudflare ; ne pas utiliser `/portail-proprietaire/` sur le domaine public Renaissance comme cible de référence. Adresse candidate `savignac.proprietaire.latelierdescuriosites.fr`, **non validée techniquement, non publiée** |
 | SAV-042-A06 | Haute | À faire | Effectuer recette réelle Firebase, contrôle d'accès, confidentialité, liens, téléchargements et tests négatifs avant publication |
 | SAV-042-A07 | Moyenne | À faire | Migrer les encodages graphiques encore présents dans l'ancien générateur ; contrôle automatisé absence de Base64/Data URI dans les livrables |
 | SAV-042-A08 | Moyenne | À faire | Recette navigateur desktop/mobile et validation explicite utilisateur |
 
+## Décisions d'architecture et sécurité — à conserver à chaque reprise
+- **Hébergement retenu : Atelier des Curiosités**, et non GitHub Pages du château. Le site Renaissance (`chateaudesavignacmona.fr`) et le portail visiteur public restent inchangés. L'adresse `https://savignac.proprietaire.latelierdescuriosites.fr/` est **proposée**, pas encore configurée ni publiée ; vérifier DNS et compatibilité Cloudflare avant de l'adopter.
+- **Données : Drive ATC privé**, dossier canonique `04 - Château de Savignac-Mona / Portail Propriétaire` (ID `1GKpwnFoJnGar_FMuCFKTUdorxnt1DuEZ`). Sous-dossiers `documents` et `assets` signalés non partagés lors d'une nouvelle consultation le 20/12. **Ne pas confondre avec la copie conservée sur le Drive personnel**.
+- **Accès exclusivement individuels : Sylvain, Maggy, Bruno** ; leurs adresses sont déjà confirmées dans le second cerveau, ne pas les redemander. Firebase Auth et liste autorisée de trois UID, vérification des emails et des jetons ; le Worker Cloudflare doit appliquer un contrôle **côté serveur** sur toutes les routes, les fichiers et les téléchargements, avec refus par défaut. Un écran de connexion seul n'est pas une protection suffisante.
+- **État réel de sécurité :** Drive privé confirmé au contrôle, **portail non encore publié et sécurité de production non validée**. Le module indépendant a réussi 13/13 tests **simulés seulement** ; aucune intégration Firebase réelle, aucun Worker dédié déployé, aucune attribution de droits individuels attestée.
+- **Ordre de travail :** (1) reprendre le prototype multifichier et le module existant ; (2) préparer l'hébergement ATC isolé ; (3) intégrer et vérifier la protection serveur et l'accès Drive ; (4) première publication **privée** ; (5) recette réelle accès autorisé/refusé, documents, navigation, mobile, non-régression ; (6) validation utilisateur. Ne jamais exposer des fichiers privés pendant les étapes préparatoires.
+- **Gouvernance :** un seul registre opérationnel, **ce fichier**, actualisé à chaque jalon. Les registres historiques restent des archives ; ne pas les supprimer ni recommencer les contrôles déjà réussis sans motif concret.
+
 ## Journal chronologique
 - **20/12/2026 — Historique confirmé** : 62 ressources transférées sur le Drive ATC et vérifiées, comptes identifiés, module indépendant développé et testé 13/13 en simulation ; pas de déploiement. Source : second cerveau, commit 30e245a.
 - **20/12/2026 — Reprise** : vérification du bon dossier Drive ATC et lecture du dernier jalon wiki. Décision : un seul registre opérationnel de suivi pour ce portail, mis à jour à chaque étape significative. Aucun déploiement effectué à cette étape.
+
+- **20/12/2026 — Décision hébergement/sécurité** : rattachement confirmé au domaine Atelier des Curiosités, Drive ATC privé ; contrôle direct `shared:false` sur `documents` et `assets`. Aucun déploiement, DNS, autorisation Firebase réelle ou partage Drive modifié lors de cette reprise.
 
 ## Contraintes non négociables
 - Ne jamais publier les documents privés, leurs liens publics ni les secrets dans GitHub Pages.
@@ -46,4 +56,4 @@ Ce fichier est le **registre opérationnel unique** de suivi du portail proprié
 - Distinguer : développement effectué, tests simulés, tests réels, validation utilisateur et publication.
 
 ## Prompt de reprise
-> Reprendre le projet SAV-042 du portail propriétaire privé Savignac-Mona. Lire en premier `REGISTRE-SUIVI-PORTAIL-PROPRIETAIRE.md` dans `didoun31770-ui/savignac-renaissance`, puis le jalon SAV-042 du wiki `didoun31770-ui/jalberterie-wiki`. Vérifier l'état réel du dépôt et du Drive ATC `04 - Château de Savignac-Mona / Portail Propriétaire`. Ne pas recommencer le transfert des 62 fichiers ni redévelopper le module de sécurité déjà testé 13/13. Poursuivre les tâches ouvertes par priorité, sans exposer de données privées, sans modifier Papa/Ispagnac, et actualiser ce registre après chaque étape.
+> Reprendre le projet SAV-042 du portail propriétaire privé Savignac-Mona. Lire en premier `REGISTRE-SUIVI-PORTAIL-PROPRIETAIRE.md` dans `didoun31770-ui/savignac-renaissance`, puis le jalon SAV-042 du wiki `didoun31770-ui/jalberterie-wiki`. Respecter la décision d'hébergement sur un sous-domaine privé de l'Atelier des Curiosités (adresse candidate non encore publiée), et vérifier l'état réel du dépôt et du Drive ATC `04 - Château de Savignac-Mona / Portail Propriétaire`. Ne pas recommencer le transfert des 62 fichiers ni redévelopper le module de sécurité déjà testé 13/13. Poursuivre les tâches ouvertes par priorité, sans exposer de données privées, sans modifier Papa/Ispagnac, et actualiser ce registre après chaque étape.
