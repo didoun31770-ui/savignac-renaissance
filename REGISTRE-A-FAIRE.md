@@ -175,3 +175,6 @@ Accueil titre sur deux lignes ; château nouvelle accroche ; paragraphes gauche 
 ### Validation utilisateur complémentaire — 20/12/2026
 - **SAV-039 — Portail visiteur V1.5 PWA : VALIDÉ PAR UTILISATEUR.** L'utilisateur confirme : « C'est bon, tout fonctionne, le PWA fonctionne bien. C'est parfait ». Publication, affichage et installation PWA validés sur son appareil. Préserver la version actuelle ; aucun changement fonctionnel demandé.
 - **Entretien restant (P3)** : ancien répertoire `dist/` encore présent ; suppression à faire uniquement après accord ou contrôle de sécurité, sans toucher à `portail-visiteur/` ni au site Renaissance. Tests automatisés exhaustifs et vérification de tous les liens non attestés.
+
+### Nettoyage `dist/` — 20/12/2026
+- **SAV-039 — Réalisé** : après autorisation explicite, les 9 fichiers de l'ancien `dist/` ont été supprimés du dépôt GitHub. Les 9 chemins équivalents avaient été vérifiés présents dans `portail-visiteur/` avant suppression. Les fichiers de Renaissance et du portail visiteur n'ont pas été modifiés. Vérification navigateur post-nettoyage non encore attestée.
