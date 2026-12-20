@@ -171,3 +171,7 @@ Accueil titre sur deux lignes ; château nouvelle accroche ; paragraphes gauche 
 ## SAV-039 — Point de livraison du 20/12/2026
 - **Portail visiteur — publié, affichage confirmé par utilisateur** : `/portail-visiteur/` contient index, manifeste et service worker ; utilisateur confirme « C'est bon, ça fonctionne ». Tests d'installation PWA Android/iOS, liens internes, ressources visuelles et anti-Base64 exhaustif encore à effectuer. Ne pas confondre affichage réussi et recette complète.
 - **Nettoyage (P2, à faire)** : dossier historique `dist/` encore présent ; ne supprimer qu'après contrôle des fichiers transférés et validation PWA. Conserver site Renaissance racine.
+
+### Validation utilisateur complémentaire — 20/12/2026
+- **SAV-039 — Portail visiteur V1.5 PWA : VALIDÉ PAR UTILISATEUR.** L'utilisateur confirme : « C'est bon, tout fonctionne, le PWA fonctionne bien. C'est parfait ». Publication, affichage et installation PWA validés sur son appareil. Préserver la version actuelle ; aucun changement fonctionnel demandé.
+- **Entretien restant (P3)** : ancien répertoire `dist/` encore présent ; suppression à faire uniquement après accord ou contrôle de sécurité, sans toucher à `portail-visiteur/` ni au site Renaissance. Tests automatisés exhaustifs et vérification de tous les liens non attestés.
