@@ -1,0 +1,49 @@
+# Registre unique de suivi — Portail propriétaire Savignac-Mona
+
+**Projet : SAV-042** · **Dernière synchronisation : 20 décembre 2026** · **État : préparation, non publié**
+
+Ce fichier est le **registre opérationnel unique** de suivi du portail propriétaire. Il réunit état réel, décisions, tâches, validations, incidents et reprise. Les registres historiques existants restent conservés comme archives ; ne pas les supprimer. Ne jamais y inscrire de secret, jeton, UID privé ou document confidentiel.
+
+## Sources de référence
+- Second cerveau : [Plan directeur numérique](https://github.com/didoun31770-ui/jalberterie-wiki/blob/main/22_gouvernance_v10/07_Plan_directeur_numerique.md), jalon SAV-042, commit du 20/12/2026 [30e245a](https://github.com/didoun31770-ui/jalberterie-wiki/commit/30e245a5a170a81100195d5e939f54b5e26f0d86).
+- Dépôt public du site : https://github.com/didoun31770-ui/savignac-renaissance ; branche main.
+- Stockage opérationnel **privé** : Drive du compte Atelier des Curiosités, `04 - Château de Savignac-Mona / Portail Propriétaire`, [dossier](https://drive.google.com/drive/folders/1GKpwnFoJnGar_FMuCFKTUdorxnt1DuEZ). Copie personnelle conservée, non canonique.
+- Prototype original V1 et V1(1) : 86 794 921 octets, identiques, préservés.
+- Module d'autorisation privé archivé dans la bibliothèque ChatGPT, selon le plan directeur ; ne pas redévelopper sans l'inspecter.
+
+## État et validations
+| ID | Élément | État | Preuve / réserve |
+|---|---|---|---|
+| SAV-042-01 | Extraction des ressources | Réalisé | 4 PDF, 31 logos, 27 images |
+| SAV-042-02 | Copie vers Drive ATC | Validé | 62/62 fichiers, tailles et SHA-256 concordants, selon contrôle documenté du 20/12 |
+| SAV-042-03 | Confidentialité Drive | Validé au contrôle | Racine et fichiers non partagés selon vérification documentée ; recontrôler à la mise en service |
+| SAV-042-04 | Prototype local multifichier | Préparé, non validé utilisateur | HTML ~17 Ko, ressources séparées, galerie et ZIP multisélection ; contrôles syntaxe/chemins/PDF/ZIP réussis |
+| SAV-042-05 | Identités des trois utilisateurs | Confirmées | Trois adresses confirmées ; ne pas publier de coordonnées supplémentaires |
+| SAV-042-06 | Module de contrôle d'accès | Tests simulés réussis | 13/13, syntaxe et ZIP ; **pas d'intégration ni de test Firebase réel** |
+| SAV-042-07 | Worker et routage privés | Non déployés | Aucun Worker dédié publié selon dernier état du wiki |
+| SAV-042-08 | Portail en production | Non publié | Aucune validation utilisateur de bout en bout |
+
+## Actions prioritaires
+| ID | Priorité | Statut | Action / critère de validation |
+|---|---|---|---|
+| SAV-042-A01 | Haute | À faire | Retrouver l'archive du module de sécurité et le prototype multifichier, vérifier leurs versions et ressources |
+| SAV-042-A02 | Haute | À faire | Finaliser l'inscription et la vérification email des deux comptes non présents, puis relever leurs UID sans les exposer |
+| SAV-042-A03 | Haute | À faire | Intégrer le contrôle des trois UID, avec refus par défaut, à **toutes** les routes privées et ressources |
+| SAV-042-A04 | Haute | À faire | Configurer le Worker Cloudflare isolé et l'accès Drive serveur, sans modifier Papa, Ispagnac ni leurs OAuth |
+| SAV-042-A05 | Haute | À faire | Vérifier le routage de `/portail-proprietaire/` sans régression du site Renaissance ni du portail visiteur ; choisir une origine privée dédiée si nécessaire |
+| SAV-042-A06 | Haute | À faire | Effectuer recette réelle Firebase, contrôle d'accès, confidentialité, liens, téléchargements et tests négatifs avant publication |
+| SAV-042-A07 | Moyenne | À faire | Migrer les encodages graphiques encore présents dans l'ancien générateur ; contrôle automatisé absence de Base64/Data URI dans les livrables |
+| SAV-042-A08 | Moyenne | À faire | Recette navigateur desktop/mobile et validation explicite utilisateur |
+
+## Journal chronologique
+- **20/12/2026 — Historique confirmé** : 62 ressources transférées sur le Drive ATC et vérifiées, comptes identifiés, module indépendant développé et testé 13/13 en simulation ; pas de déploiement. Source : second cerveau, commit 30e245a.
+- **20/12/2026 — Reprise** : vérification du bon dossier Drive ATC et lecture du dernier jalon wiki. Décision : un seul registre opérationnel de suivi pour ce portail, mis à jour à chaque étape significative. Aucun déploiement effectué à cette étape.
+
+## Contraintes non négociables
+- Ne jamais publier les documents privés, leurs liens publics ni les secrets dans GitHub Pages.
+- Aucun Base64 ou Data URI pour les images ; code, ressources et données séparés ; chemins relatifs et contrôles de non-régression.
+- Préserver les versions stables et les applications existantes.
+- Distinguer : développement effectué, tests simulés, tests réels, validation utilisateur et publication.
+
+## Prompt de reprise
+> Reprendre le projet SAV-042 du portail propriétaire privé Savignac-Mona. Lire en premier `REGISTRE-SUIVI-PORTAIL-PROPRIETAIRE.md` dans `didoun31770-ui/savignac-renaissance`, puis le jalon SAV-042 du wiki `didoun31770-ui/jalberterie-wiki`. Vérifier l'état réel du dépôt et du Drive ATC `04 - Château de Savignac-Mona / Portail Propriétaire`. Ne pas recommencer le transfert des 62 fichiers ni redévelopper le module de sécurité déjà testé 13/13. Poursuivre les tâches ouvertes par priorité, sans exposer de données privées, sans modifier Papa/Ispagnac, et actualiser ce registre après chaque étape.
