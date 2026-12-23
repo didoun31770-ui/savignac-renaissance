@@ -261,3 +261,8 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 - Réalisé : index officiel, galerie immersive, miniatures, navigation tactile, cartes chambres associées, disposition responsive, accès depuis plans par libellé. Commits d2c3992989992bd024cc5d4350fbbabd958c0afc et 1a988f3b392a21cf9937f1c51e56448eac19d5a4. A/B/C historiques et ressources inchangées.
 - Contrôle anti-Base64 image réussi avant écriture. Recette navigateur et syntaxe complète non réalisées ; utilisateur assure la recette PC/mobile/APK. Priorité haute : vérifier les sept chambres, plans, galerie, fermeture et salle de bains Comte. Retour arrière : index précédent blob 06f06c17a77f4d91e4371cfac02de748e70ead50.
 - Reprise : lire les registres, vérifier main et le déploiement, corriger les anomalies signalées sans refaire la conception.
+
+
+## SAV-045 — Plans et salles de bains
+- Réalisé sur main : commit 8b2932ea9c2cb7f0a471fa00e156858aeef44ab1. Plan ciblé par suite et chambre, défilement après rendu avec compensation bandeau ; bouton salle de bains dans les sept fiches et trois cartes suites. Catalogue authentique : Comte 3, Est 2, deuxième étage 4 vues. Aucun média ajouté.
+- Contrôles : relecture et anti-Base64 image. Recette utilisateur à faire (plan exact, galerie, retour, PC/mobile), déploiement non vérifié. Retour arrière blob c096582a2de791da598c3a0a30f29be27b17d8f1. Reprise : lire registres, vérifier main, corriger selon recette.
