@@ -271,3 +271,8 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 ## SAV-046 — Miniatures salles de bains dans la visite interactive
 - Réalisé : version-c.js associe les trois salles de bains aux cibles sdb-comte, sdb-r1, sdb-r-2 et réutilise v3MountStrip. Cache index v046. Commits ff705a946b7e0245e2521698f7f7242bc72bff37 et 0d4d34276572ccc69a28d028153579207ebf5e24.
 - Contrôle anti-Base64 image effectué. Recette utilisateur : ouvrir les trois salles de bains depuis les plans, tester miniatures et navigation précédente/suivante. Déploiement et navigateur non vérifiés. Reprise : lire registres et vérifier main avant correction.
+
+
+## SAV-047 — Navigation sans empilement
+- Réalisé : index officiel ferme la fiche chambre avant ouverture de la salle de bains, retour explicite chambre et plan, galerie à gauche et texte à droite sur PC, hauteur photo limitée. Commit 3d90aa16a8cea72ec635b829f78d481a6c951c8f. Deux dialogues distincts mais non superposés ; onglets permanents non implémentés.
+- Contrôle anti-Base64 image réussi. Recette PC/mobile et propagation à vérifier. Retour arrière : index blob 6e85078dd94fa2b016505754b046608cadee51fa. Reprise : lire registres, vérifier main et retours utilisateur.
