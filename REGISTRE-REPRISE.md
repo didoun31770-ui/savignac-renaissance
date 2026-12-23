@@ -340,3 +340,8 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 ## SAV-048 — Explorateur unique des suites
 - Maquette interactive validée par Sylvain. Réalisé : index officiel, dialogue unique, onglets chambres/salle de bains/plan réel avec repères, galerie tactile, accès cartes et plans. Commit f0136af3a5242ae0940894257e0f5146dca057bb. Agrandissement intégré par changement de cadrage, pas de fenêtre supplémentaire. Ancien code conservé pour compatibilité, version historique inchangée.
 - Contrôle anti-Base64 image et relecture GitHub réussis. Recette navigateur, syntaxe exhaustive et propagation non vérifiées. Retour arrière blob b0670dd3362c2c6f08496a3f90f85374ce2aea44. Reprise : lire registres, vérifier main, tester les trois suites et corriger les anomalies signalées.
+
+
+## SAV-049 — Cartes suites compactes
+- Maquette validée. Index officiel : trois vues maximum par suite, une grande et deux petites dont salle de bains si disponible ; diaporama complet à la demande avec dédoublonnage des cibles suite/chambres/SDB ; accès explorateur. Schémas existants conservés. Commit c8a574543f3b93e2f823762bfa00730e16730e2f.
+- Contrôle anti-Base64 image et relecture GitHub. Recette à effectuer : alignement trois cartes, photos et boutons PC/mobile, propagation. Aucun nouveau média. Retour arrière blob 68d2480d2152af3ff9cfec5996d785f72013a89b. Reprise : lire registres et vérifier main.
