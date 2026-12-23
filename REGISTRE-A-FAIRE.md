@@ -244,3 +244,10 @@ Le fichier historique nommé `original_intact.png` contient en réalité des oct
 ### SAV-039 — Sélection éditoriale (23/12/2026)
 - Planches contact examinées : sélection des vues complémentaires, priorité aux luminaires allumés ; conservation de toutes les ressources originales dans GitHub. Catalogue public C réduit de 79 à 43 vues. Aucun fichier image supprimé. Versions A/B intactes.
 - Contrôle statique : chaque entrée sélectionnée provient du catalogue précédent ; miniatures conservées. Recette navigateur et validation utilisateur à faire. Crédits et plans des espaces communs restent à vérifier.
+
+
+## SAV-043 — 23/12/2026 — Version C officielle
+- Validation utilisateur : publier C à la racine du domaine officiel https://chateaudesavignacmona.fr/.
+- Réalisé sur main : index.html identique à version-c.html, commit `e7eb42b40bf932ccb864f506ef085a961ea8381f`, blob `eedb36724b2020363c55d3cdc31e0351108774a2`. Ancien index récupérable dans Git (blob `58e78a08dd6f326dfee6af019a277e299bb710fb`). A/B, C directe et portails non modifiés.
+- Contrôles réussis : relecture du blob, existence et scan anti-Base64 des 15 dépendances CSS/JS/manifeste directes et du HTML. Recette navigateur, médias, liens exhaustifs et déploiement public non vérifiés.
+- Priorité haute : confirmer GitHub Pages et tester PC/mobile, galeries, réservation et navigation. Reprise : lire les deux registres, vérifier main et le domaine, conserver C comme référence officielle sans réécrire les versions A/B.
