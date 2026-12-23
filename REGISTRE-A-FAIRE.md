@@ -251,3 +251,7 @@ Le fichier historique nommé `original_intact.png` contient en réalité des oct
 - Réalisé sur main : index.html identique à version-c.html, commit `e7eb42b40bf932ccb864f506ef085a961ea8381f`, blob `eedb36724b2020363c55d3cdc31e0351108774a2`. Ancien index récupérable dans Git (blob `58e78a08dd6f326dfee6af019a277e299bb710fb`). A/B, C directe et portails non modifiés.
 - Contrôles réussis : relecture du blob, existence et scan anti-Base64 des 15 dépendances CSS/JS/manifeste directes et du HTML. Recette navigateur, médias, liens exhaustifs et déploiement public non vérifiés.
 - Priorité haute : confirmer GitHub Pages et tester PC/mobile, galeries, réservation et navigation. Reprise : lire les deux registres, vérifier main et le domaine, conserver C comme référence officielle sans réécrire les versions A/B.
+
+
+### SAV-043 — Correctif accueil officiel, 23/12/2026
+Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B` (« L’art de vivre au château »). Le paramètre B active les modules éditoriaux partagés par C, ce n'est pas une branche. Commit `4b7512f1640b2cb4c63fdc408c764b3ed9e65175` : index officiel conserve cette activation, harmonise les deux titres de repli et renouvelle les références des scripts éditoriaux et CSS/JS C (v043). A/B/C directes et portails inchangés. Relecture et scan anti-Base64 HTML réussis ; dépendances identiques au contrôle précédent. À faire : vérifier déploiement public, démarrage APK (URL réelle ou contenu embarqué), recette mobile et PC ; ne pas déclarer APK corrigée sans essai utilisateur.
