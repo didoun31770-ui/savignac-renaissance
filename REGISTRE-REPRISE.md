@@ -335,3 +335,8 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 ## SAV-047 — Navigation sans empilement
 - Réalisé : index officiel ferme la fiche chambre avant ouverture de la salle de bains, retour explicite chambre et plan, galerie à gauche et texte à droite sur PC, hauteur photo limitée. Commit 3d90aa16a8cea72ec635b829f78d481a6c951c8f. Deux dialogues distincts mais non superposés ; onglets permanents non implémentés.
 - Contrôle anti-Base64 image réussi. Recette PC/mobile et propagation à vérifier. Retour arrière : index blob 6e85078dd94fa2b016505754b046608cadee51fa. Reprise : lire registres, vérifier main et retours utilisateur.
+
+
+## SAV-048 — Explorateur unique des suites
+- Maquette interactive validée par Sylvain. Réalisé : index officiel, dialogue unique, onglets chambres/salle de bains/plan réel avec repères, galerie tactile, accès cartes et plans. Commit f0136af3a5242ae0940894257e0f5146dca057bb. Agrandissement intégré par changement de cadrage, pas de fenêtre supplémentaire. Ancien code conservé pour compatibilité, version historique inchangée.
+- Contrôle anti-Base64 image et relecture GitHub réussis. Recette navigateur, syntaxe exhaustive et propagation non vérifiées. Retour arrière blob b0670dd3362c2c6f08496a3f90f85374ce2aea44. Reprise : lire registres, vérifier main, tester les trois suites et corriger les anomalies signalées.
