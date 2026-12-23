@@ -292,3 +292,9 @@ Le fichier historique nommé `original_intact.png` contient en réalité des oct
 - Adresses individuelles confirmées par Sylvain ; identité administrateur existante retrouvée dans Firebase ATC Portails. Les deux autres comptes ne figurent pas dans la liste actuelle du projet ; UID à obtenir après inscription et vérification email. Les coordonnées restent privées.
 - Module local indépendant dérivé du contrôle Papa, avec exactement trois UID et emails vérifiés, refus si configuration incomplète. Tests unitaires simulés 13/13 réussis (anonyme, autre compte, UID divergent, compte non vérifié/désactivé, jeton expiré/révoqué, erreur fournisseur, etc.), contrôle syntaxe et ZIP réussis. Aucun compte créé, aucune permission Drive modifiée, aucun Worker déployé. Ce module n'est pas encore intégré aux routes ni testé avec Firebase réel.
 - À faire : onboarding individuel et validation UID, session et liaison aux routes privées et Drive, déploiement isolé et recette. Ne pas modifier Papa/Ispagnac ni publier les fichiers privés.
+
+
+## SAV-039 — Photothèque authentique (23/12/2026)
+- Dépôt manuel utilisateur vérifié : 79 WebP + 79 miniatures, paires complètes, Aude exclue, Comte 8 chambre + 3 SDB. Catalogue dédié version C, chemins relatifs. Versions A/B non modifiées.
+- Intégration : galeries chambres, suites, galerie générale et sélection artistique ; salle de bains privative distincte. Contrôle statique des chemins du catalogue et absence de Data URI dans le nouveau catalogue. Recette navigateur, vérification crédits et affectation des espaces communs aux plans restent à faire ; publication à confirmer.
+- Reprise : vérifier le dernier commit et GitHub Pages, tester version-c.html sur PC/mobile, contrôler les galeries et compléter les espaces communs et crédits sans toucher A/B.

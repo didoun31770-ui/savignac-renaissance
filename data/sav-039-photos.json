@@ -1,0 +1,866 @@
+{
+  "images/sav-039/r1/anti-chambre/img-20261223-wa0034.webp": {
+    "title": "Antichambre",
+    "alt": "Antichambre",
+    "targets": [
+      "anti-chambre",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/anti-chambre/img-20261223-wa0034-mini.webp"
+  },
+  "images/sav-039/r1/anti-chambre/img-20261223-wa0035.webp": {
+    "title": "Antichambre",
+    "alt": "Antichambre",
+    "targets": [
+      "anti-chambre",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/anti-chambre/img-20261223-wa0035-mini.webp"
+  },
+  "images/sav-039/r1/chambre-du-comte/20261223_153735.webp": {
+    "title": "Chambre du Comte",
+    "alt": "Chambre du Comte",
+    "targets": [
+      "chambre-comte",
+      "suite-comte",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-du-comte/20261223_153735-mini.webp"
+  },
+  "images/sav-039/r1/chambre-du-comte/20261223_153743.webp": {
+    "title": "Chambre du Comte",
+    "alt": "Chambre du Comte",
+    "targets": [
+      "chambre-comte",
+      "suite-comte",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-du-comte/20261223_153743-mini.webp"
+  },
+  "images/sav-039/r1/chambre-du-comte/20261223_153745.webp": {
+    "title": "Chambre du Comte",
+    "alt": "Chambre du Comte",
+    "targets": [
+      "chambre-comte",
+      "suite-comte",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-du-comte/20261223_153745-mini.webp"
+  },
+  "images/sav-039/r1/chambre-du-comte/20261223_153754.webp": {
+    "title": "Chambre du Comte",
+    "alt": "Chambre du Comte",
+    "targets": [
+      "chambre-comte",
+      "suite-comte",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-du-comte/20261223_153754-mini.webp"
+  },
+  "images/sav-039/r1/chambre-du-comte/20261223_153805.webp": {
+    "title": "Chambre du Comte",
+    "alt": "Chambre du Comte",
+    "targets": [
+      "chambre-comte",
+      "suite-comte",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-du-comte/20261223_153805-mini.webp"
+  },
+  "images/sav-039/r1/chambre-du-comte/20261223_153808.webp": {
+    "title": "Chambre du Comte",
+    "alt": "Chambre du Comte",
+    "targets": [
+      "chambre-comte",
+      "suite-comte",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-du-comte/20261223_153808-mini.webp"
+  },
+  "images/sav-039/r1/chambre-du-comte/20261223_153817.webp": {
+    "title": "Chambre du Comte",
+    "alt": "Chambre du Comte",
+    "targets": [
+      "chambre-comte",
+      "suite-comte",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-du-comte/20261223_153817-mini.webp"
+  },
+  "images/sav-039/r1/chambre-du-comte/20261223_153819.webp": {
+    "title": "Chambre du Comte",
+    "alt": "Chambre du Comte",
+    "targets": [
+      "chambre-comte",
+      "suite-comte",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-du-comte/20261223_153819-mini.webp"
+  },
+  "images/sav-039/r1/chambre-klein/img-20261223-wa0004.webp": {
+    "title": "Chambre Klein",
+    "alt": "Chambre Klein",
+    "targets": [
+      "chambre-klein",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-klein/img-20261223-wa0004-mini.webp"
+  },
+  "images/sav-039/r1/chambre-klein/img-20261223-wa0005.webp": {
+    "title": "Chambre Klein",
+    "alt": "Chambre Klein",
+    "targets": [
+      "chambre-klein",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-klein/img-20261223-wa0005-mini.webp"
+  },
+  "images/sav-039/r1/chambre-klein/img-20261223-wa0019.webp": {
+    "title": "Chambre Klein",
+    "alt": "Chambre Klein",
+    "targets": [
+      "chambre-klein",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-klein/img-20261223-wa0019-mini.webp"
+  },
+  "images/sav-039/r1/chambre-klein/img-20261223-wa0024.webp": {
+    "title": "Chambre Klein",
+    "alt": "Chambre Klein",
+    "targets": [
+      "chambre-klein",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-klein/img-20261223-wa0024-mini.webp"
+  },
+  "images/sav-039/r1/chambre-klein/img-20261223-wa0026.webp": {
+    "title": "Chambre Klein",
+    "alt": "Chambre Klein",
+    "targets": [
+      "chambre-klein",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-klein/img-20261223-wa0026-mini.webp"
+  },
+  "images/sav-039/r1/chambre-phocea/img-20261223-wa0025.webp": {
+    "title": "Chambre Phocéa",
+    "alt": "Chambre Phocéa",
+    "targets": [
+      "chambre-phocea",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-phocea/img-20261223-wa0025-mini.webp"
+  },
+  "images/sav-039/r1/chambre-phocea/img-20261223-wa0028.webp": {
+    "title": "Chambre Phocéa",
+    "alt": "Chambre Phocéa",
+    "targets": [
+      "chambre-phocea",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-phocea/img-20261223-wa0028-mini.webp"
+  },
+  "images/sav-039/r1/chambre-phocea/img-20261223-wa0029.webp": {
+    "title": "Chambre Phocéa",
+    "alt": "Chambre Phocéa",
+    "targets": [
+      "chambre-phocea",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-phocea/img-20261223-wa0029-mini.webp"
+  },
+  "images/sav-039/r1/chambre-phocea/img-20261223-wa0032.webp": {
+    "title": "Chambre Phocéa",
+    "alt": "Chambre Phocéa",
+    "targets": [
+      "chambre-phocea",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-phocea/img-20261223-wa0032-mini.webp"
+  },
+  "images/sav-039/r1/chambre-phocea/img-20261223-wa0053.webp": {
+    "title": "Chambre Phocéa",
+    "alt": "Chambre Phocéa",
+    "targets": [
+      "chambre-phocea",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-phocea/img-20261223-wa0053-mini.webp"
+  },
+  "images/sav-039/r1/chambre-saadio/img-20261223-wa0016.webp": {
+    "title": "Chambre Saadio",
+    "alt": "Chambre Saadio",
+    "targets": [
+      "chambre-saadio",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-saadio/img-20261223-wa0016-mini.webp"
+  },
+  "images/sav-039/r1/chambre-saadio/img-20261223-wa0022.webp": {
+    "title": "Chambre Saadio",
+    "alt": "Chambre Saadio",
+    "targets": [
+      "chambre-saadio",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/chambre-saadio/img-20261223-wa0022-mini.webp"
+  },
+  "images/sav-039/r1/couloir-r1/20261223_153916.webp": {
+    "title": "Couloir du premier étage",
+    "alt": "Couloir du premier étage",
+    "targets": [
+      "couloir-r1",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/couloir-r1/20261223_153916-mini.webp"
+  },
+  "images/sav-039/r1/couloir-r1/img-20261223-wa0036.webp": {
+    "title": "Couloir du premier étage",
+    "alt": "Couloir du premier étage",
+    "targets": [
+      "couloir-r1",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/couloir-r1/img-20261223-wa0036-mini.webp"
+  },
+  "images/sav-039/r1/sdb-comte/img-20261223-wa0041.webp": {
+    "title": "Salle de bains privative du Comte",
+    "alt": "Salle de bains privative du Comte",
+    "targets": [
+      "sdb-comte",
+      "suite-comte",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/sdb-comte/img-20261223-wa0041-mini.webp"
+  },
+  "images/sav-039/r1/sdb-comte/img-20261223-wa0042.webp": {
+    "title": "Salle de bains privative du Comte",
+    "alt": "Salle de bains privative du Comte",
+    "targets": [
+      "sdb-comte",
+      "suite-comte",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/sdb-comte/img-20261223-wa0042-mini.webp"
+  },
+  "images/sav-039/r1/sdb-comte/img-20261223-wa0044.webp": {
+    "title": "Salle de bains privative du Comte",
+    "alt": "Salle de bains privative du Comte",
+    "targets": [
+      "sdb-comte",
+      "suite-comte",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/sdb-comte/img-20261223-wa0044-mini.webp"
+  },
+  "images/sav-039/r1/sdb-r1/img-20261223-wa0006.webp": {
+    "title": "Salle de bains du premier étage",
+    "alt": "Salle de bains du premier étage",
+    "targets": [
+      "sdb-r1",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/sdb-r1/img-20261223-wa0006-mini.webp"
+  },
+  "images/sav-039/r1/sdb-r1/img-20261223-wa0007.webp": {
+    "title": "Salle de bains du premier étage",
+    "alt": "Salle de bains du premier étage",
+    "targets": [
+      "sdb-r1",
+      "suite-est",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r1/sdb-r1/img-20261223-wa0007-mini.webp"
+  },
+  "images/sav-039/r2/chambre-cristalli/20261223_153033.webp": {
+    "title": "Chambre Cristalli",
+    "alt": "Chambre Cristalli",
+    "targets": [
+      "chambre-cristalli",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-cristalli/20261223_153033-mini.webp"
+  },
+  "images/sav-039/r2/chambre-cristalli/20261223_153054.webp": {
+    "title": "Chambre Cristalli",
+    "alt": "Chambre Cristalli",
+    "targets": [
+      "chambre-cristalli",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-cristalli/20261223_153054-mini.webp"
+  },
+  "images/sav-039/r2/chambre-cristalli/20261223_153056.webp": {
+    "title": "Chambre Cristalli",
+    "alt": "Chambre Cristalli",
+    "targets": [
+      "chambre-cristalli",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-cristalli/20261223_153056-mini.webp"
+  },
+  "images/sav-039/r2/chambre-cristalli/20261223_153102.webp": {
+    "title": "Chambre Cristalli",
+    "alt": "Chambre Cristalli",
+    "targets": [
+      "chambre-cristalli",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-cristalli/20261223_153102-mini.webp"
+  },
+  "images/sav-039/r2/chambre-cristalli/20261223_153115.webp": {
+    "title": "Chambre Cristalli",
+    "alt": "Chambre Cristalli",
+    "targets": [
+      "chambre-cristalli",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-cristalli/20261223_153115-mini.webp"
+  },
+  "images/sav-039/r2/chambre-cristalli/20261223_153137.webp": {
+    "title": "Chambre Cristalli",
+    "alt": "Chambre Cristalli",
+    "targets": [
+      "chambre-cristalli",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-cristalli/20261223_153137-mini.webp"
+  },
+  "images/sav-039/r2/chambre-cristalli/20261223_153142.webp": {
+    "title": "Chambre Cristalli",
+    "alt": "Chambre Cristalli",
+    "targets": [
+      "chambre-cristalli",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-cristalli/20261223_153142-mini.webp"
+  },
+  "images/sav-039/r2/chambre-cristalli/20261223_153220.webp": {
+    "title": "Chambre Cristalli",
+    "alt": "Chambre Cristalli",
+    "targets": [
+      "chambre-cristalli",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-cristalli/20261223_153220-mini.webp"
+  },
+  "images/sav-039/r2/chambre-cristalli/img-20261223-wa0010.webp": {
+    "title": "Chambre Cristalli",
+    "alt": "Chambre Cristalli",
+    "targets": [
+      "chambre-cristalli",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-cristalli/img-20261223-wa0010-mini.webp"
+  },
+  "images/sav-039/r2/chambre-cristalli/img-20261223-wa0014.webp": {
+    "title": "Chambre Cristalli",
+    "alt": "Chambre Cristalli",
+    "targets": [
+      "chambre-cristalli",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-cristalli/img-20261223-wa0014-mini.webp"
+  },
+  "images/sav-039/r2/chambre-cristalli/img-20261223-wa0015.webp": {
+    "title": "Chambre Cristalli",
+    "alt": "Chambre Cristalli",
+    "targets": [
+      "chambre-cristalli",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-cristalli/img-20261223-wa0015-mini.webp"
+  },
+  "images/sav-039/r2/chambre-cristalli/img-20261223-wa0017.webp": {
+    "title": "Chambre Cristalli",
+    "alt": "Chambre Cristalli",
+    "targets": [
+      "chambre-cristalli",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-cristalli/img-20261223-wa0017-mini.webp"
+  },
+  "images/sav-039/r2/chambre-picabia/20261223_152801.webp": {
+    "title": "Chambre Picabia",
+    "alt": "Chambre Picabia",
+    "targets": [
+      "chambre-picabia",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-picabia/20261223_152801-mini.webp"
+  },
+  "images/sav-039/r2/chambre-picabia/20261223_152822.webp": {
+    "title": "Chambre Picabia",
+    "alt": "Chambre Picabia",
+    "targets": [
+      "chambre-picabia",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-picabia/20261223_152822-mini.webp"
+  },
+  "images/sav-039/r2/chambre-picabia/20261223_152825.webp": {
+    "title": "Chambre Picabia",
+    "alt": "Chambre Picabia",
+    "targets": [
+      "chambre-picabia",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-picabia/20261223_152825-mini.webp"
+  },
+  "images/sav-039/r2/chambre-picabia/20261223_152833.webp": {
+    "title": "Chambre Picabia",
+    "alt": "Chambre Picabia",
+    "targets": [
+      "chambre-picabia",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-picabia/20261223_152833-mini.webp"
+  },
+  "images/sav-039/r2/chambre-picabia/20261223_152835.webp": {
+    "title": "Chambre Picabia",
+    "alt": "Chambre Picabia",
+    "targets": [
+      "chambre-picabia",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-picabia/20261223_152835-mini.webp"
+  },
+  "images/sav-039/r2/chambre-picabia/20261223_152840.webp": {
+    "title": "Chambre Picabia",
+    "alt": "Chambre Picabia",
+    "targets": [
+      "chambre-picabia",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-picabia/20261223_152840-mini.webp"
+  },
+  "images/sav-039/r2/chambre-picabia/20261223_152849.webp": {
+    "title": "Chambre Picabia",
+    "alt": "Chambre Picabia",
+    "targets": [
+      "chambre-picabia",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-picabia/20261223_152849-mini.webp"
+  },
+  "images/sav-039/r2/chambre-picabia/20261223_152853.webp": {
+    "title": "Chambre Picabia",
+    "alt": "Chambre Picabia",
+    "targets": [
+      "chambre-picabia",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-picabia/20261223_152853-mini.webp"
+  },
+  "images/sav-039/r2/chambre-picabia/20261223_152904.webp": {
+    "title": "Chambre Picabia",
+    "alt": "Chambre Picabia",
+    "targets": [
+      "chambre-picabia",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-picabia/20261223_152904-mini.webp"
+  },
+  "images/sav-039/r2/chambre-picabia/img-20261223-wa0013.webp": {
+    "title": "Chambre Picabia",
+    "alt": "Chambre Picabia",
+    "targets": [
+      "chambre-picabia",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-picabia/img-20261223-wa0013-mini.webp"
+  },
+  "images/sav-039/r2/chambre-picabia/img-20261223-wa0020.webp": {
+    "title": "Chambre Picabia",
+    "alt": "Chambre Picabia",
+    "targets": [
+      "chambre-picabia",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-picabia/img-20261223-wa0020-mini.webp"
+  },
+  "images/sav-039/r2/chambre-picabia/img-20261223-wa0023.webp": {
+    "title": "Chambre Picabia",
+    "alt": "Chambre Picabia",
+    "targets": [
+      "chambre-picabia",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-picabia/img-20261223-wa0023-mini.webp"
+  },
+  "images/sav-039/r2/chambre-picabia/img-20261223-wa0043.webp": {
+    "title": "Chambre Picabia",
+    "alt": "Chambre Picabia",
+    "targets": [
+      "chambre-picabia",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-picabia/img-20261223-wa0043-mini.webp"
+  },
+  "images/sav-039/r2/chambre-picabia/img-20261223-wa0045.webp": {
+    "title": "Chambre Picabia",
+    "alt": "Chambre Picabia",
+    "targets": [
+      "chambre-picabia",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-picabia/img-20261223-wa0045-mini.webp"
+  },
+  "images/sav-039/r2/chambre-sol-lewitt/20261223_152412.webp": {
+    "title": "Chambre Sol LeWitt",
+    "alt": "Chambre Sol LeWitt",
+    "targets": [
+      "chambre-sol-lewitt",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-sol-lewitt/20261223_152412-mini.webp"
+  },
+  "images/sav-039/r2/chambre-sol-lewitt/20261223_152424.webp": {
+    "title": "Chambre Sol LeWitt",
+    "alt": "Chambre Sol LeWitt",
+    "targets": [
+      "chambre-sol-lewitt",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-sol-lewitt/20261223_152424-mini.webp"
+  },
+  "images/sav-039/r2/chambre-sol-lewitt/img-20261223-wa0008.webp": {
+    "title": "Chambre Sol LeWitt",
+    "alt": "Chambre Sol LeWitt",
+    "targets": [
+      "chambre-sol-lewitt",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-sol-lewitt/img-20261223-wa0008-mini.webp"
+  },
+  "images/sav-039/r2/chambre-sol-lewitt/img-20261223-wa0009.webp": {
+    "title": "Chambre Sol LeWitt",
+    "alt": "Chambre Sol LeWitt",
+    "targets": [
+      "chambre-sol-lewitt",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-sol-lewitt/img-20261223-wa0009-mini.webp"
+  },
+  "images/sav-039/r2/chambre-sol-lewitt/img-20261223-wa0033.webp": {
+    "title": "Chambre Sol LeWitt",
+    "alt": "Chambre Sol LeWitt",
+    "targets": [
+      "chambre-sol-lewitt",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-sol-lewitt/img-20261223-wa0033-mini.webp"
+  },
+  "images/sav-039/r2/chambre-sol-lewitt/img-20261223-wa0048.webp": {
+    "title": "Chambre Sol LeWitt",
+    "alt": "Chambre Sol LeWitt",
+    "targets": [
+      "chambre-sol-lewitt",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-sol-lewitt/img-20261223-wa0048-mini.webp"
+  },
+  "images/sav-039/r2/chambre-sol-lewitt/img-20261223-wa0049.webp": {
+    "title": "Chambre Sol LeWitt",
+    "alt": "Chambre Sol LeWitt",
+    "targets": [
+      "chambre-sol-lewitt",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-sol-lewitt/img-20261223-wa0049-mini.webp"
+  },
+  "images/sav-039/r2/chambre-sol-lewitt/img-20261223-wa0051.webp": {
+    "title": "Chambre Sol LeWitt",
+    "alt": "Chambre Sol LeWitt",
+    "targets": [
+      "chambre-sol-lewitt",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-sol-lewitt/img-20261223-wa0051-mini.webp"
+  },
+  "images/sav-039/r2/chambre-sol-lewitt/img-20261223-wa0052.webp": {
+    "title": "Chambre Sol LeWitt",
+    "alt": "Chambre Sol LeWitt",
+    "targets": [
+      "chambre-sol-lewitt",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/chambre-sol-lewitt/img-20261223-wa0052-mini.webp"
+  },
+  "images/sav-039/r2/couloirs/20261223_152526.webp": {
+    "title": "Couloirs du deuxième étage",
+    "alt": "Couloirs du deuxième étage",
+    "targets": [
+      "couloirs",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/couloirs/20261223_152526-mini.webp"
+  },
+  "images/sav-039/r2/couloirs/20261223_153316.webp": {
+    "title": "Couloirs du deuxième étage",
+    "alt": "Couloirs du deuxième étage",
+    "targets": [
+      "couloirs",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/couloirs/20261223_153316-mini.webp"
+  },
+  "images/sav-039/r2/couloirs/20261223_153320.webp": {
+    "title": "Couloirs du deuxième étage",
+    "alt": "Couloirs du deuxième étage",
+    "targets": [
+      "couloirs",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/couloirs/20261223_153320-mini.webp"
+  },
+  "images/sav-039/r2/sdb-r-2/20261223_152553.webp": {
+    "title": "Salle de bains du deuxième étage",
+    "alt": "Salle de bains du deuxième étage",
+    "targets": [
+      "sdb-r-2",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/sdb-r-2/20261223_152553-mini.webp"
+  },
+  "images/sav-039/r2/sdb-r-2/20261223_152601.webp": {
+    "title": "Salle de bains du deuxième étage",
+    "alt": "Salle de bains du deuxième étage",
+    "targets": [
+      "sdb-r-2",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/sdb-r-2/20261223_152601-mini.webp"
+  },
+  "images/sav-039/r2/sdb-r-2/20261223_152623.webp": {
+    "title": "Salle de bains du deuxième étage",
+    "alt": "Salle de bains du deuxième étage",
+    "targets": [
+      "sdb-r-2",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/sdb-r-2/20261223_152623-mini.webp"
+  },
+  "images/sav-039/r2/sdb-r-2/20261223_152632.webp": {
+    "title": "Salle de bains du deuxième étage",
+    "alt": "Salle de bains du deuxième étage",
+    "targets": [
+      "sdb-r-2",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/sdb-r-2/20261223_152632-mini.webp"
+  },
+  "images/sav-039/r2/sdb-r-2/20261223_152656.webp": {
+    "title": "Salle de bains du deuxième étage",
+    "alt": "Salle de bains du deuxième étage",
+    "targets": [
+      "sdb-r-2",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/sdb-r-2/20261223_152656-mini.webp"
+  },
+  "images/sav-039/r2/sdb-r-2/20261223_152702.webp": {
+    "title": "Salle de bains du deuxième étage",
+    "alt": "Salle de bains du deuxième étage",
+    "targets": [
+      "sdb-r-2",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/sdb-r-2/20261223_152702-mini.webp"
+  },
+  "images/sav-039/r2/sdb-r-2/20261223_152709.webp": {
+    "title": "Salle de bains du deuxième étage",
+    "alt": "Salle de bains du deuxième étage",
+    "targets": [
+      "sdb-r-2",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/sdb-r-2/20261223_152709-mini.webp"
+  },
+  "images/sav-039/r2/sdb-r-2/img-20261223-wa0011.webp": {
+    "title": "Salle de bains du deuxième étage",
+    "alt": "Salle de bains du deuxième étage",
+    "targets": [
+      "sdb-r-2",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/sdb-r-2/img-20261223-wa0011-mini.webp"
+  },
+  "images/sav-039/r2/sdb-r-2/img-20261223-wa0012.webp": {
+    "title": "Salle de bains du deuxième étage",
+    "alt": "Salle de bains du deuxième étage",
+    "targets": [
+      "sdb-r-2",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/sdb-r-2/img-20261223-wa0012-mini.webp"
+  },
+  "images/sav-039/r2/sdb-r-2/img-20261223-wa0046.webp": {
+    "title": "Salle de bains du deuxième étage",
+    "alt": "Salle de bains du deuxième étage",
+    "targets": [
+      "sdb-r-2",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/sdb-r-2/img-20261223-wa0046-mini.webp"
+  },
+  "images/sav-039/r2/sdb-r-2/img-20261223-wa0047.webp": {
+    "title": "Salle de bains du deuxième étage",
+    "alt": "Salle de bains du deuxième étage",
+    "targets": [
+      "sdb-r-2",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/sdb-r-2/img-20261223-wa0047-mini.webp"
+  },
+  "images/sav-039/r2/sdb-r-2/img-20261223-wa0050.webp": {
+    "title": "Salle de bains du deuxième étage",
+    "alt": "Salle de bains du deuxième étage",
+    "targets": [
+      "sdb-r-2",
+      "suite-etage",
+      "galerie",
+      "sejour-interieurs"
+    ],
+    "mini": "images/sav-039/r2/sdb-r-2/img-20261223-wa0050-mini.webp"
+  }
+}
