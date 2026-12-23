@@ -290,3 +290,8 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-050 — Clic cartes événements
 - Index officiel : clic couverture ou zone non interactive de carte déclenche le bouton détail existant ; galerie interne, liens et détails conservés. Contrôle anti-Base64 image réussi. Recette des quatre cartes et propagation à vérifier. Retour arrière blob b80a575cfe6206cd7fde768ee0b35ddc1b9760b2.
+
+
+## SAV-051 — Refonte éditoriale Séjourner et Événements
+- Proposition globale validée. Index officiel : titres éditoriaux, cartes suites allégées, suppression simulateur et répétitions de privatisation, plans via explorateur, quatre univers événementiels alternés, capacités regroupées, contact conservé. Photographies existantes réutilisées. Commit 9828d2beecb448c67f509f8bae47b068c18a40ce.
+- Contrôle anti-Base64 image et relecture GitHub. Recette PC/mobile, syntaxe exhaustive, accès explorateur et quatre fiches, propagation à vérifier. Les fiches événementielles détaillées restent à auditer pour répétitions. Retour arrière SAV-050 blob 64bbc935d893ad5eaf6a42b32cc5fd98090f1e53. Reprise : lire registres, vérifier main, corriger selon recette.
