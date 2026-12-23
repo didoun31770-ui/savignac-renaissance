@@ -325,3 +325,8 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 ## SAV-045 — Plans et salles de bains
 - Réalisé sur main : commit 8b2932ea9c2cb7f0a471fa00e156858aeef44ab1. Plan ciblé par suite et chambre, défilement après rendu avec compensation bandeau ; bouton salle de bains dans les sept fiches et trois cartes suites. Catalogue authentique : Comte 3, Est 2, deuxième étage 4 vues. Aucun média ajouté.
 - Contrôles : relecture et anti-Base64 image. Recette utilisateur à faire (plan exact, galerie, retour, PC/mobile), déploiement non vérifié. Retour arrière blob c096582a2de791da598c3a0a30f29be27b17d8f1. Reprise : lire registres, vérifier main, corriger selon recette.
+
+
+## SAV-046 — Miniatures salles de bains dans la visite interactive
+- Réalisé : version-c.js associe les trois salles de bains aux cibles sdb-comte, sdb-r1, sdb-r-2 et réutilise v3MountStrip. Cache index v046. Commits ff705a946b7e0245e2521698f7f7242bc72bff37 et 0d4d34276572ccc69a28d028153579207ebf5e24.
+- Contrôle anti-Base64 image effectué. Recette utilisateur : ouvrir les trois salles de bains depuis les plans, tester miniatures et navigation précédente/suivante. Déploiement et navigateur non vérifiés. Reprise : lire registres et vérifier main avant correction.
