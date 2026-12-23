@@ -255,3 +255,9 @@ Le fichier historique nommé `original_intact.png` contient en réalité des oct
 
 ### SAV-043 — Correctif accueil officiel, 23/12/2026
 Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B` (« L’art de vivre au château »). Le paramètre B active les modules éditoriaux partagés par C, ce n'est pas une branche. Commit `4b7512f1640b2cb4c63fdc408c764b3ed9e65175` : index officiel conserve cette activation, harmonise les deux titres de repli et renouvelle les références des scripts éditoriaux et CSS/JS C (v043). A/B/C directes et portails inchangés. Relecture et scan anti-Base64 HTML réussis ; dépendances identiques au contrôle précédent. À faire : vérifier déploiement public, démarrage APK (URL réelle ou contenu embarqué), recette mobile et PC ; ne pas déclarer APK corrigée sans essai utilisateur.
+
+
+## SAV-044 — Refonte fiches chambres (23/12/2026)
+- Réalisé : index officiel, galerie immersive, miniatures, navigation tactile, cartes chambres associées, disposition responsive, accès depuis plans par libellé. Commits d2c3992989992bd024cc5d4350fbbabd958c0afc et 1a988f3b392a21cf9937f1c51e56448eac19d5a4. A/B/C historiques et ressources inchangées.
+- Contrôle anti-Base64 image réussi avant écriture. Recette navigateur et syntaxe complète non réalisées ; utilisateur assure la recette PC/mobile/APK. Priorité haute : vérifier les sept chambres, plans, galerie, fermeture et salle de bains Comte. Retour arrière : index précédent blob 06f06c17a77f4d91e4371cfac02de748e70ead50.
+- Reprise : lire les registres, vérifier main et le déploiement, corriger les anomalies signalées sans refaire la conception.
