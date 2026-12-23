@@ -286,3 +286,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 ## SAV-049 — Cartes suites compactes
 - Maquette validée. Index officiel : trois vues maximum par suite, une grande et deux petites dont salle de bains si disponible ; diaporama complet à la demande avec dédoublonnage des cibles suite/chambres/SDB ; accès explorateur. Schémas existants conservés. Commit c8a574543f3b93e2f823762bfa00730e16730e2f.
 - Contrôle anti-Base64 image et relecture GitHub. Recette à effectuer : alignement trois cartes, photos et boutons PC/mobile, propagation. Aucun nouveau média. Retour arrière blob 68d2480d2152af3ff9cfec5996d785f72013a89b. Reprise : lire registres et vérifier main.
+
+
+## SAV-050 — Clic cartes événements
+- Index officiel : clic couverture ou zone non interactive de carte déclenche le bouton détail existant ; galerie interne, liens et détails conservés. Contrôle anti-Base64 image réussi. Recette des quatre cartes et propagation à vérifier. Retour arrière blob b80a575cfe6206cd7fde768ee0b35ddc1b9760b2.
