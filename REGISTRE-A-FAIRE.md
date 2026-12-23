@@ -239,3 +239,8 @@ Le fichier historique nommé `original_intact.png` contient en réalité des oct
 - Dépôt manuel utilisateur vérifié : 79 WebP + 79 miniatures, paires complètes, Aude exclue, Comte 8 chambre + 3 SDB. Catalogue dédié version C, chemins relatifs. Versions A/B non modifiées.
 - Intégration : galeries chambres, suites, galerie générale et sélection artistique ; salle de bains privative distincte. Contrôle statique des chemins du catalogue et absence de Data URI dans le nouveau catalogue. Recette navigateur, vérification crédits et affectation des espaces communs aux plans restent à faire ; publication à confirmer.
 - Reprise : vérifier le dernier commit et GitHub Pages, tester version-c.html sur PC/mobile, contrôler les galeries et compléter les espaces communs et crédits sans toucher A/B.
+
+
+### SAV-039 — Sélection éditoriale (23/12/2026)
+- Planches contact examinées : sélection des vues complémentaires, priorité aux luminaires allumés ; conservation de toutes les ressources originales dans GitHub. Catalogue public C réduit de 79 à 43 vues. Aucun fichier image supprimé. Versions A/B intactes.
+- Contrôle statique : chaque entrée sélectionnée provient du catalogue précédent ; miniatures conservées. Recette navigateur et validation utilisateur à faire. Crédits et plans des espaces communs restent à vérifier.
