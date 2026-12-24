@@ -415,3 +415,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-066 — Fiches chambres
 - Suppression de « sans cloison intermédiaire » dans Klein. Commit 7c14f97d6e270f6d82fd7a9f42cdcd8b8aa7d477. Relecture et anti-Base64 OK ; propagation à vérifier. À FAIRE : enrichir les sept fiches, confirmer literie et équipements chambre par chambre, valider textes avant publication.
+
+
+## SAV-067 — Chambre Klein
+- Descriptif enrichi, lit king size demandé, salon et bureau, 45 m². Commit 4b3495f8620589934d65eebe8a2b8137bbc8ddfe. Relecture et anti-Base64 OK. Recette visuelle et confirmation dimensions literie à faire. Autres chambres à traiter individuellement.
