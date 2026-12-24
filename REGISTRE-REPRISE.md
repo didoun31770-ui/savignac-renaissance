@@ -362,3 +362,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-053 — Version visible temporairement
 - Badge SAV-053 discret sous langue/paramètres, commun à toutes les pages du site officiel. Commit 8223f270102e760e0154a516c83bd60b4c38f9b3. Relecture et anti-Base64 OK. À chaque livraison incrémenter le badge ; retirer après validation finale utilisateur (P2). Recette visuelle PC/mobile et propagation à vérifier. Retour arrière blob 09d9b278fd2bb1e92ec581fb73d0a194a62c988e. Reprise : lire registres, vérifier main et badge.
+
+
+## SAV-054 — Photo introduction accueil
+- Choix utilisateur : vue aérienne sm-int-1.webp (identité visuelle vérifiée sur fichier original GitHub), remplace uniquement sm-int-2 dans eh-story. Couverture et autres photos inchangées. Script partagé accueil éditorial B/C ; index officiel badge SAV-054 et cache script v054. Commits 08fe0d907ab0653e55f43737f0d98084f2b088fc et 1ec050da32b7eb81ae2a26cf57b40698c30e8f45. Relecture et anti-Base64 OK ; recette visuelle et propagation à vérifier. Autres photos à examiner progressivement avec utilisateur. Reprise : lire registres, vérifier main, poursuivre choix photo par photo.
