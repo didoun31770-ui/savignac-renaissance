@@ -332,3 +332,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-060 — Visite patrimoniale
 - Validation utilisateur : préserver narration château → parc → séjourner ; aucun CTA supplémentaire. Plans authentiques conservés, zones stay exclues uniquement du plan Le château (chambres et SDB), RDC interactif conservé, répertoire vide et détails initiaux masqués, sous-onglets ailes et version locale retirés du parcours patrimonial. Zoom/plein écran conservés pour lisibilité. Autres plans et CTA parc inchangés. Badge SAV-060, relecture et anti-Base64 OK. Commit 664c27524e22e9fbee7237f49faf2d8187a6ac23. Recette navigateur et propagation à confirmer. Reprise : lire registres, vérifier main, tester étages et parcours.
+
+
+## SAV-061 — Recentrage des plans
+- Sélection étage/suite et bouton Explorer : alignement des onglets principaux sous le bandeau mesuré dynamiquement (8 px), après rendu, sans déplacement en plein écran ; respect réduction animations. Applicable au module partagé, pas aux clics ouvrant des fiches. Badge SAV-061. Relecture et anti-Base64 OK. Commit 897dbf86e5e5ee97692394e67e11ecb85b3cae82. Recette réelle PC/PWA et propagation à vérifier. Reprise : lire registres, vérifier main, tester alignement des étages.
