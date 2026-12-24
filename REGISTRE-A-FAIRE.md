@@ -412,3 +412,5 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 - SAV-080 : réservation mobile compacte, suites et options dépliables, compteurs adultes/enfants reliés aux sélecteurs existants, récapitulatif sticky, palette dérivée des variables du thème actif sur PC/mobile. Moteur existant conservé. Commit 5060d82af2973d36f8cfdd57c72f5a2d9e791911. Contrôle statique et anti-data:image OK ; recette fonctionnelle et propagation à confirmer. Doublon parc signalé sur SAV-075 : identification à confirmer.
 
 - SAV-081 : suppression du rappel « Votre suite, exclusivement à vous » sur Réserver PC/mobile et de son initialisation JS ; mentions par suite et page Séjourner conservées. Commit d8aa3ddac5a033412799e417bc915af6882015d5. Contrôles statiques OK, recette navigateur à confirmer.
+
+- SAV-082 : accords dynamiques Adulte/Enfant selon 0, 1 ou 2, accord des compteurs de chambres et voyageurs dans les suites. Commit 3a7699fc56ae7d8e84126d12df8e853c080bacc8. Contrôle statique et anti-Base64 OK ; recette navigateur à confirmer.
