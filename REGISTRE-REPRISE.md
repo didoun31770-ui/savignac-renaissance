@@ -435,3 +435,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-071 — Suite deuxième étage
 - Descriptifs validés Cristalli, Picabia, Sol LeWitt et salle de bains intégrés. Surfaces référentiel Wix 39, 24, 34 et 10 m² ; literies conservées. Équipements ajoutés au bandeau existant. Photos et navigation inchangées. Commit cec746f93f689fa4e52c9e7479daea9c8d4deffe. Relecture et anti-data:image OK ; recette PC/PWA et propagation à vérifier. Reste Comte et salle de bains. Reprise : lire registres et vérifier main.
+
+
+## SAV-072 — Volumes historiques et Comte
+- Plans Cadot septembre 2016, pages 3–4 : ordres de grandeur validés par Sylvain, premier étage près de 4,50 m (certaines cotes supérieures), deuxième étage environ 4 m. Descriptif Comte octogonal, bandeaux chambres, cartes suites et présentation architecture enrichis. Commit f9d3a31ea7c214485436895e965f078af0953fd0. Relecture et anti-data:image OK. Recette navigateur et propagation à vérifier ; salle de bains Comte reste à traiter. Reprise : lire les deux registres et vérifier main.
