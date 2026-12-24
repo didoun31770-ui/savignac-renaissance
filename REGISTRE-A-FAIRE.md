@@ -295,3 +295,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 ## SAV-051 — Refonte éditoriale Séjourner et Événements
 - Proposition globale validée. Index officiel : titres éditoriaux, cartes suites allégées, suppression simulateur et répétitions de privatisation, plans via explorateur, quatre univers événementiels alternés, capacités regroupées, contact conservé. Photographies existantes réutilisées. Commit 9828d2beecb448c67f509f8bae47b068c18a40ce.
 - Contrôle anti-Base64 image et relecture GitHub. Recette PC/mobile, syntaxe exhaustive, accès explorateur et quatre fiches, propagation à vérifier. Les fiches événementielles détaillées restent à auditer pour répétitions. Retour arrière SAV-050 blob 64bbc935d893ad5eaf6a42b32cc5fd98090f1e53. Reprise : lire registres, vérifier main, corriger selon recette.
+
+
+## SAV-052 — Chevron et PWA
+- PWA : utilisateur confirme le bon site après désinstallation/réinstallation Chrome le 24/12. Régression chevron signalée sur mobile : titre et photo masqués par mast sticky. Correction index officiel : interception commune avant version-c.js, hauteur complète mast + marge 16 px, repli handler local corrigé. Commit 9c4b905d521b06620606ab1d76b0276f6003a0ff. Relecture et anti-Base64 OK. Recette PC/mobile toutes rubriques et propagation à vérifier (P1). Retour arrière blob e568954b40b7a126faed35503eb6033fcbcf916b. Reprise : lire registres, vérifier main et recette chevron.
