@@ -414,3 +414,5 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 - SAV-081 : suppression du rappel « Votre suite, exclusivement à vous » sur Réserver PC/mobile et de son initialisation JS ; mentions par suite et page Séjourner conservées. Commit d8aa3ddac5a033412799e417bc915af6882015d5. Contrôles statiques OK, recette navigateur à confirmer.
 
 - SAV-082 : accords dynamiques Adulte/Enfant selon 0, 1 ou 2, accord des compteurs de chambres et voyageurs dans les suites. Commit 3a7699fc56ae7d8e84126d12df8e853c080bacc8. Contrôle statique et anti-Base64 OK ; recette navigateur à confirmer.
+
+- SAV-083 : parcours guidé dates (calendrier unique existant), adultes/enfants à répartir, sélection des chambres existante, bouton masqué tant que configuration invalide, récapitulatif avant formulaire existant. Maximum 14 couchages ordinaires, supplément éventuel dans la limite de 15. Commits 14cff799a8caa5b2fa0cddfd057b867f1405eea2 et 76a06d3cb5da3ec4a269d1e799def0f7f548776e. Recette navigateur et transmission non testées ; vérifier fermeture/reprise du guide, calendrier, options et récapitulatif. Contrôle anti-Base64 effectué.
