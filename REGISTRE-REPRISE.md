@@ -370,3 +370,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-055 — Doublon jardins
 - Utilisateur demande retirer photo 8 carrée, garder 26 portrait. Identification visuelle originale 1000053524.webp confirmée. Filtre galerie officiel exclut cet ID, fichier conservé pour illustrations existantes et retour arrière. Autres images inchangées. Badge SAV-055. Commit 0672dd78e226e83022025696169ee904336b9388. Relecture anti-Base64 OK. Recette galerie 118 attendues, présence portrait et propagation à vérifier. Reprise : lire registres, vérifier main, poursuivre dédoublonnage sur validation utilisateur.
+
+
+## SAV-056 — Doublon vue aérienne
+- SAV-055 propagation PWA validée par utilisateur. Galerie Toutes reconstruite : 118 entrées, n°2 1000051409, n°45 sm-int-1, doublon confirmé visuellement. Exclusion du premier de la galerie uniquement, second et accueil préservés. 117 attendues. Badge SAV-056, anti-Base64 et relecture OK. Commit ae16935206681904f88a09a05f5a283e2de80351. Recette publique à confirmer. Reprise : lire registres, vérifier main, poursuivre sur numérotation actualisée.
