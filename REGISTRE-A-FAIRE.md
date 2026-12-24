@@ -315,3 +315,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-056 — Doublon vue aérienne
 - SAV-055 propagation PWA validée par utilisateur. Galerie Toutes reconstruite : 118 entrées, n°2 1000051409, n°45 sm-int-1, doublon confirmé visuellement. Exclusion du premier de la galerie uniquement, second et accueil préservés. 117 attendues. Badge SAV-056, anti-Base64 et relecture OK. Commit ae16935206681904f88a09a05f5a283e2de80351. Recette publique à confirmer. Reprise : lire registres, vérifier main, poursuivre sur numérotation actualisée.
+
+
+## SAV-057 — Doublon petit déjeuner
+- Numérotation SAV-055 confirmée : 59 sm-int-16 paysage et 60 sm-int-17 portrait, comparées visuellement. Exclusion galerie uniquement de sm-int-16 ; conservation des fichiers et autres illustrations. Corrections SAV-056 préservées, 116 photos attendues. Badge SAV-057, relecture et anti-Base64 OK. Commit 18cf3d8fa9b60d4e15ce4e94c3d01c743bfeeca7. Recette publique à confirmer. Reprise : lire registres, vérifier main, poursuivre sur numérotation actualisée.
