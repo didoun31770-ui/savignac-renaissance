@@ -299,3 +299,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-052 — Chevron et PWA
 - PWA : utilisateur confirme le bon site après désinstallation/réinstallation Chrome le 24/12. Régression chevron signalée sur mobile : titre et photo masqués par mast sticky. Correction index officiel : interception commune avant version-c.js, hauteur complète mast + marge 16 px, repli handler local corrigé. Commit 9c4b905d521b06620606ab1d76b0276f6003a0ff. Relecture et anti-Base64 OK. Recette PC/mobile toutes rubriques et propagation à vérifier (P1). Retour arrière blob e568954b40b7a126faed35503eb6033fcbcf916b. Reprise : lire registres, vérifier main et recette chevron.
+
+
+## SAV-053 — Version visible temporairement
+- Badge SAV-053 discret sous langue/paramètres, commun à toutes les pages du site officiel. Commit 8223f270102e760e0154a516c83bd60b4c38f9b3. Relecture et anti-Base64 OK. À chaque livraison incrémenter le badge ; retirer après validation finale utilisateur (P2). Recette visuelle PC/mobile et propagation à vérifier. Retour arrière blob 09d9b278fd2bb1e92ec581fb73d0a194a62c988e. Reprise : lire registres, vérifier main et badge.
