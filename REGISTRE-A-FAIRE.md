@@ -348,3 +348,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-064 — Repères patrimoniaux des suites
 - Correction de SAV-060 : repères nominatifs statiques sur les plans du premier et second étage, positions reprises des coordonnées existantes. Comte, Aile Est, second étage ; aucun bouton ni data-room sur ces repères. RDC inchangé. Fiches accessibles uniquement dans le parcours prévu. Badge SAV-064. Commit ec50f1e05f8ac00f101cebb37d337f32d5b2599a. Relecture et anti-Base64 OK. P1 À TESTER : visibilité, zoom, plein écran, absence d'ouverture de fiche, propagation PC/PWA. Reprise : lire registres, vérifier main, poursuivre recette SAV-063/064.
+
+
+## SAV-065 — Organigramme Séjourner
+- Intitulés Chambre du Comte, Chambre Klein, Chambre Saadio, Chambre Phocéa, Chambre Cristalli, Chambre Picabia, Chambre Sol LeWitt. Deux lignes centrées sur mobile. Structure et simulateur inchangés. Commit 63d2b3cacad9e169293f4baee028986d90e71206. Relecture et anti-Base64 OK. À vérifier : rendu mobile/PC et propagation PWA.
