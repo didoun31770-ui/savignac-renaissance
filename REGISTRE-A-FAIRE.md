@@ -422,3 +422,5 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 - SAV-085 : prototype Worker dans services/savignac-mail, SMTP TLS 465, Turnstile, limitation, destinataire fixe. Syntaxe contrôlée ; aucun déploiement ni test SMTP. À faire : configurer secrets Cloudflare, vérifier compatibilité SMTP et réception, idempotence durable, intégrer formulaire puis recette. Site SAV-084 inchangé. Reprise : lire services/savignac-mail/README.md et les deux registres, vérifier le dépôt, déployer et tester avant intégration.
 
 - SAV-085 : Worker créé par Sylvain sur atc-savignac-mail.wispy-dust-cc1c.workers.dev ; diagnostic éditeur TS2345 corrigé dans GitHub par allowHalfOpen:false. Déploiement corrigé et test SMTP encore à confirmer.
+
+- SAV-085 : déploiement Worker confirmé par réponse racine ; secrets SMTP_PASSWORD et TURNSTILE_SECRET et liaison MAIL_LIMIT 8501 visibles en production (capture utilisateur). Page temporaire diagnostic-mail-sav085.html créée, clé publique Turnstile intégrée. Test SMTP/réception et propagation à confirmer. Retirer la page après recette ; finaliser idempotence avant intégration publique.
