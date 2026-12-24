@@ -336,3 +336,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-061 — Recentrage des plans
 - Sélection étage/suite et bouton Explorer : alignement des onglets principaux sous le bandeau mesuré dynamiquement (8 px), après rendu, sans déplacement en plein écran ; respect réduction animations. Applicable au module partagé, pas aux clics ouvrant des fiches. Badge SAV-061. Relecture et anti-Base64 OK. Commit 897dbf86e5e5ee97692394e67e11ecb85b3cae82. Recette réelle PC/PWA et propagation à vérifier. Reprise : lire registres, vérifier main, tester alignement des étages.
+
+
+## SAV-062 — Transition parc vers séjourner
+- Titre validé : « Le charme d’une nuit au château. » dans parc-editorial.js et version-c.js ; texte secondaire et bouton inchangés. Nuitées sans accès aux salons et cuisines privés, éviter toute promesse d’appropriation du château. Badge et scripts v062. Relecture et anti-Base64 OK ; propagation et recette visuelle à confirmer. Reprise : lire registres, vérifier main et poursuivre recette.
