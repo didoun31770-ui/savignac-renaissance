@@ -469,3 +469,5 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 - SAV-079 : mosaïque événements 2×2 sous 701 px, images 4:3, descriptions masquées uniquement sur les vignettes mobiles, liens courts et fiches conservées, quinconce PC conservé. Commit 66b4a02930fedfc5a4a490cde4715bed71c61ab9. Contrôle statique et anti-data:image OK ; recette mobile/PC et propagation à confirmer.
 
 - SAV-080 : réservation mobile compacte, suites et options dépliables, compteurs adultes/enfants reliés aux sélecteurs existants, récapitulatif sticky, palette dérivée des variables du thème actif sur PC/mobile. Moteur existant conservé. Commit 5060d82af2973d36f8cfdd57c72f5a2d9e791911. Contrôle statique et anti-data:image OK ; recette fonctionnelle et propagation à confirmer. Doublon parc signalé sur SAV-075 : identification à confirmer.
+
+- SAV-081 : suppression du rappel « Votre suite, exclusivement à vous » sur Réserver PC/mobile et de son initialisation JS ; mentions par suite et page Séjourner conservées. Commit d8aa3ddac5a033412799e417bc915af6882015d5. Contrôles statiques OK, recette navigateur à confirmer.
