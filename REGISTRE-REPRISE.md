@@ -455,3 +455,9 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-076 — Allègement de Séjourner
 - Suppression du bloc se-pause (photo parc/piscine et texte), conservation de l’encart final et des suites. Commit a91d56b5e9bb2c50236a4da7b9e5a557199549c0. Relecture distante et anti-data:image OK ; recette visuelle et propagation à vérifier. Reprise : lire les deux registres et vérifier main.
+
+
+## SAV-077 — Couloirs et transfert des ressources (24/12/2026)
+- P1 EN ATTENTE : cinq originaux Drive identifiés et téléchargés (2 R+1, 3 R+2). Transfert manuel des WebP par Sylvain prévu aujourd’hui ; vérifier les ressources réellement présentes avant intégration des onglets Couloir, tests et publication. SAV-076 conservée.
+- P1 REPORTÉ — ATC-TRANSFERT : étudier une passerelle mutualisée Drive → optimisation WebP et miniatures → GitHub, authentifiée, avec contrôle d’intégrité, suppression des métadonnées sensibles et journalisation. Décision Sylvain : après livraison de Noël. Aucun développement de passerelle validé à ce stade.
+- Prompt de reprise : lire les deux registres et vérifier main, inventorier les ressources couloirs réellement transférées, intégrer les onglets Aile Est et deuxième étage avant Plan, contrôler les liens et l’absence de data:image, publier SAV-077 puis effectuer la recette.
