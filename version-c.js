@@ -81,7 +81,7 @@ if(i===3){for(const b of root.querySelectorAll(".se-pause button")){if(b.textCon
 const endings=[
 [".eh-final","Une demeure qui a tant à raconter.","Découvrez son histoire, son architecture et ses sensibilités.",[["Découvrir le château →","Le château"]]],
 [".ce-final","Au-delà des murs, la nature.","Prolongez votre découverte au cœur des jardins.",[["Découvrir le parc →","Le parc"]]],
-[".pe-final","Et si vous preniez le temps de rester ?","Prolongez votre parenthèse en découvrant les suites.",[["Découvrir les suites →","Séjourner"]]],
+[".pe-final","Le charme d’une nuit au château.","Prolongez votre parenthèse en découvrant les suites.",[["Découvrir les suites →","Séjourner"]]],
 [".se-final","Et si votre séjour devenait un moment à célébrer ?","Une occasion particulière, des retrouvailles ou simplement le plaisir d’être ensemble.",[["Découvrir les événements →","Événements"],["Préparer mon séjour","Réserver"]]],
 [".ev-final","À vous d’écrire la suite de l’histoire.","Imaginons ensemble votre prochain événement au château.",[["Parlons de votre projet","Informations","event"],["Organiser une visite","Informations","visit"]]]
 ];
