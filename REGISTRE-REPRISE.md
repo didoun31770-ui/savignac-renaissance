@@ -431,3 +431,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-070 — Salle de bains Aile Est
 - Validation Sylvain : 8 m² (Wix), douche vitrée, sèche-serviettes, lavabo, WC suspendu, usage exclusif. Descriptif intégré au dialogue de suite, bandeau existant conservé. Autres salles de bains et photos inchangées. Commit 73df8c3c7ba18a02001eb1cff886c8e0def7c867. Relecture et anti-data:image OK ; recette navigateur et propagation à vérifier. Poursuivre Cristalli, Picabia, Sol LeWitt et salle de bains second étage, puis Comte. Reprise : lire registres et vérifier main.
+
+
+## SAV-071 — Suite deuxième étage
+- Descriptifs validés Cristalli, Picabia, Sol LeWitt et salle de bains intégrés. Surfaces référentiel Wix 39, 24, 34 et 10 m² ; literies conservées. Équipements ajoutés au bandeau existant. Photos et navigation inchangées. Commit cec746f93f689fa4e52c9e7479daea9c8d4deffe. Relecture et anti-data:image OK ; recette PC/PWA et propagation à vérifier. Reste Comte et salle de bains. Reprise : lire registres et vérifier main.
