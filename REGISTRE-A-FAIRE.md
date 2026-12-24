@@ -448,3 +448,5 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 - SAV-089.2 : brouillon sessionStorage sur choix explicite, dates/voyageurs/chambres/options/remarques/étape, sans coordonnées ; bouton Réserver devient Reprendre doré, suppression après abandon ou SMTP accepté. Commits 1315a19, ec0bad1, a454ac3, 9f34532. Syntaxe et anti-image Base64 vérifiés ; recette navigation/reprise et fermeture onglet à confirmer. Audit reporté.
 
 - SAV-089.3 : utilisateur valide reprise étapes 1–5 ; coordonnées étape 6 absentes par conception initiale. Correction : sauvegarde et restauration des dix champs autorisés dans sessionStorage uniquement, exclusion jeton Turnstile, suppression sur abandon/succès inchangée. Syntaxe et contrôle anti-image Base64 vérifiés ; recette étape 6 à confirmer.
+
+- 24/12/2026 — SAV-089.3 : validation utilisateur de la restauration des coordonnées après reprise du brouillon. Parcours de réservation et réception SMTP précédemment validés. Version de référence pour livraison ; audit global reporté après Noël. Aucun changement applicatif.
