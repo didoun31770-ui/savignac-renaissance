@@ -387,3 +387,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-059 — Phocéa
 - Information confirmée par utilisateur : nom de chambre en référence à Marseille où les propriétaires ont vécu, non à un artiste. Retrait du paragraphe et des boutons de la seule rubrique artistique du château. Autres fiches et plans préservés. Badge SAV-059, script v059, relecture et anti-Base64 OK. Commit 7c8de17329794872a1dddf1cfcc4c169ba15dab0. Recette publique à confirmer. Reprise : lire registres, vérifier main et rendu, doublons SAV-058 toujours en attente.
+
+
+## SAV-060 — Visite patrimoniale
+- Validation utilisateur : préserver narration château → parc → séjourner ; aucun CTA supplémentaire. Plans authentiques conservés, zones stay exclues uniquement du plan Le château (chambres et SDB), RDC interactif conservé, répertoire vide et détails initiaux masqués, sous-onglets ailes et version locale retirés du parcours patrimonial. Zoom/plein écran conservés pour lisibilité. Autres plans et CTA parc inchangés. Badge SAV-060, relecture et anti-Base64 OK. Commit 664c27524e22e9fbee7237f49faf2d8187a6ac23. Recette navigateur et propagation à confirmer. Reprise : lire registres, vérifier main, tester étages et parcours.
