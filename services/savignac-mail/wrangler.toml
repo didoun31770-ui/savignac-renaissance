@@ -1,0 +1,7 @@
+name = "atc-savignac-mail"
+main = "src/index.js"
+compatibility_date = "2026-12-24"
+[[ratelimits]]
+name = "MAIL_LIMIT"
+namespace_id = "8501"
+simple = { limit = 5, period = 60 }
