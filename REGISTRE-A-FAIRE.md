@@ -307,3 +307,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-054 — Photo introduction accueil
 - Choix utilisateur : vue aérienne sm-int-1.webp (identité visuelle vérifiée sur fichier original GitHub), remplace uniquement sm-int-2 dans eh-story. Couverture et autres photos inchangées. Script partagé accueil éditorial B/C ; index officiel badge SAV-054 et cache script v054. Commits 08fe0d907ab0653e55f43737f0d98084f2b088fc et 1ec050da32b7eb81ae2a26cf57b40698c30e8f45. Relecture et anti-Base64 OK ; recette visuelle et propagation à vérifier. Autres photos à examiner progressivement avec utilisateur. Reprise : lire registres, vérifier main, poursuivre choix photo par photo.
+
+
+## SAV-055 — Doublon jardins
+- Utilisateur demande retirer photo 8 carrée, garder 26 portrait. Identification visuelle originale 1000053524.webp confirmée. Filtre galerie officiel exclut cet ID, fichier conservé pour illustrations existantes et retour arrière. Autres images inchangées. Badge SAV-055. Commit 0672dd78e226e83022025696169ee904336b9388. Relecture anti-Base64 OK. Recette galerie 118 attendues, présence portrait et propagation à vérifier. Reprise : lire registres, vérifier main, poursuivre dédoublonnage sur validation utilisateur.
