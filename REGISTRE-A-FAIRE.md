@@ -456,3 +456,5 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 - SAV-089.5 : suppression demandée du paragraphe informatif en bas de l’étape 6. Aucun changement de traitement, SMTP ou brouillon. Syntaxe vérifiée ; affichage smartphone à confirmer.
 
 - SAV-089.6 : confirmation après SMTP accepté personnalisée et signée Maggy & Bruno, titre coordonnées et progression masqués, retour accueil explicite. Aucun changement SMTP ou brouillon. Contrôle statique ; rendu smartphone à confirmer.
+
+- SAV-090 : refonte Informations, accès Réserver/Événements, formulaires courts visite/question avec Turnstile et SMTP existant, téléphone, adresse visiteurs, itinéraire, panneaux pratiques et légaux conservés. Assistant événementiel embarqué conservé. Commit 51548fa. Syntaxe des scripts et absence data:image vérifiées, relecture GitHub conforme. Recette mobile/PC, liens et réception des formulaires à valider. Objet SMTP existant reste Demande de séjour au château ; nature réelle en première ligne du corps. Audit global différé.
