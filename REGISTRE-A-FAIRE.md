@@ -364,3 +364,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-068 — Référentiel chambres validé par Sylvain
 - Source officielle : https://maggyjulia.wixsite.com/savignacmona/nos-suites ; prime sur estimations mémoire. Comte 20 m² queen 160×200 ; Klein 46 m² queen 160×200, salon bureau, ne pas afficher télévision ; Saadio 27 m² queen 160×200 ; Phocéa 20 m² double 140×200 ; Cristalli 39 m² queen 160×200 ; Picabia 24 m² king 180×200 séparable 2×90×200 (page générale retenue malgré contradiction fiche) ; Sol LeWitt 34 m² queen 160×200. Surfaces salles de bains non modifiées en attente arbitrage. Descriptifs éditoriaux à poursuivre. Commit 8c42e79f17d24f8c5aba30e1a3c410ed8543754f. Relecture et anti-Base64 OK ; recette et propagation à vérifier.
+
+
+## SAV-069 — Suite Aile Est
+- Textes Saadio et Phocéa validés par Sylvain et intégrés, caractéristiques cheminée et Wi-Fi ajoutées au bandeau existant. Klein conservée (référence SAV-068, sans télévision). Phocéa : hommage à Marseille, pas un artiste. Photos et navigation inchangées. Commit a84ec5e3cc40a116b2e27a6ab021c4ae2031090a. Relecture et absence de data:image vérifiées. Recette PC/PWA et propagation à vérifier ; poursuivre salle de bains Aile Est, second étage et Comte. Reprise : lire les deux registres et vérifier main avant modification.
