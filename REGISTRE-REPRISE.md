@@ -427,3 +427,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-069 — Suite Aile Est
 - Textes Saadio et Phocéa validés par Sylvain et intégrés, caractéristiques cheminée et Wi-Fi ajoutées au bandeau existant. Klein conservée (référence SAV-068, sans télévision). Phocéa : hommage à Marseille, pas un artiste. Photos et navigation inchangées. Commit a84ec5e3cc40a116b2e27a6ab021c4ae2031090a. Relecture et absence de data:image vérifiées. Recette PC/PWA et propagation à vérifier ; poursuivre salle de bains Aile Est, second étage et Comte. Reprise : lire les deux registres et vérifier main avant modification.
+
+
+## SAV-070 — Salle de bains Aile Est
+- Validation Sylvain : 8 m² (Wix), douche vitrée, sèche-serviettes, lavabo, WC suspendu, usage exclusif. Descriptif intégré au dialogue de suite, bandeau existant conservé. Autres salles de bains et photos inchangées. Commit 73df8c3c7ba18a02001eb1cff886c8e0def7c867. Relecture et anti-data:image OK ; recette navigateur et propagation à vérifier. Poursuivre Cristalli, Picabia, Sol LeWitt et salle de bains second étage, puis Comte. Reprise : lire registres et vérifier main.
