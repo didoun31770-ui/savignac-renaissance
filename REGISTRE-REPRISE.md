@@ -411,3 +411,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-065 — Organigramme Séjourner
 - Intitulés Chambre du Comte, Chambre Klein, Chambre Saadio, Chambre Phocéa, Chambre Cristalli, Chambre Picabia, Chambre Sol LeWitt. Deux lignes centrées sur mobile. Structure et simulateur inchangés. Commit 63d2b3cacad9e169293f4baee028986d90e71206. Relecture et anti-Base64 OK. À vérifier : rendu mobile/PC et propagation PWA.
+
+
+## SAV-066 — Fiches chambres
+- Suppression de « sans cloison intermédiaire » dans Klein. Commit 7c14f97d6e270f6d82fd7a9f42cdcd8b8aa7d477. Relecture et anti-Base64 OK ; propagation à vérifier. À FAIRE : enrichir les sept fiches, confirmer literie et équipements chambre par chambre, valider textes avant publication.
