@@ -404,3 +404,5 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 - Prompt de reprise : lire les deux registres et vérifier main, inventorier les ressources couloirs réellement transférées, intégrer les onglets Aile Est et deuxième étage avant Plan, contrôler les liens et l’absence de data:image, publier SAV-077 puis effectuer la recette.
 
 - SAV-077 — 24/12 : transfert manuel réalisé par Sylvain ; 10 WebP présents, onglets Couloir intégrés aux deux suites modulables, commit 8625ecd0c6416fa3dd3009e7f041298a25d2575a. Contrôle statique et absence de data:image OK ; recette navigateur et déploiement public à confirmer. Passerelle ATC toujours reportée.
+
+- SAV-078 : remplacement des usages éditoriaux de 1000076420 par sm-int-28 (photo 68, tables dressées), exclusion de l’ancienne image de la galerie via filtre, original conservé. Commit c115cacf20fab3dabc5a715b36cafaae6142fdd2 ; contrôles statiques OK, recette publique à confirmer.
