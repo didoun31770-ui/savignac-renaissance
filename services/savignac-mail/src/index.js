@@ -4,7 +4,7 @@ const origins=new Set(["https://chateaudesavignacmona.fr","https://www.chateaude
 const enc=new TextEncoder();
 const b64=s=>btoa(Array.from(enc.encode(s),b=>String.fromCharCode(b)).join(""));
 async function smtp(env,email,body){
- const socket=connect({hostname:"ssl0.ovh.net",port:465},{secureTransport:"on"});
+ const socket=connect({hostname:"ssl0.ovh.net",port:465},{secureTransport:"on",allowHalfOpen:false});
  const reader=socket.readable.getReader(),writer=socket.writable.getWriter();
  let buffer="";const decoder=new TextDecoder();
  async function response(expected){for(;;){let i=buffer.indexOf("\r\n");if(i<0){const r=await reader.read();if(r.done)throw Error("SMTP closed");buffer+=decoder.decode(r.value,{stream:true});continue}const line=buffer.slice(0,i);buffer=buffer.slice(i+2);if(!/^\d{3}[ -]/.test(line))throw Error("SMTP protocol");if(line[3]==="-")continue;if(!expected.includes(Number(line.slice(0,3))))throw Error("SMTP rejected "+line.slice(0,3));return}}
