@@ -319,3 +319,8 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-057 — Doublon petit déjeuner
 - Numérotation SAV-055 confirmée : 59 sm-int-16 paysage et 60 sm-int-17 portrait, comparées visuellement. Exclusion galerie uniquement de sm-int-16 ; conservation des fichiers et autres illustrations. Corrections SAV-056 préservées, 116 photos attendues. Badge SAV-057, relecture et anti-Base64 OK. Commit 18cf3d8fa9b60d4e15ce4e94c3d01c743bfeeca7. Recette publique à confirmer. Reprise : lire registres, vérifier main, poursuivre sur numérotation actualisée.
+
+
+## SAV-058 — Galerie et accroche château
+- SAV-055 n°21 1000076372 conservée, n°64 sm-int-21 exclue galerie, comparaison visuelle OK. 115 photos attendues. Accroche ce-lead retour après virgule, script v058, badge SAV-058. Relecture et anti-Base64 OK. Recette publique à confirmer.
+- P1 EN ATTENTE : couples SAV-055 25/53 et 56/60 ne correspondent pas visuellement dans la reconstruction (jardin/chambre et fenêtre/table). Ne rien supprimer sans captures ou identification fiable. Reprise : lire registres, vérifier main, identifier les doublons restants et vérifier rendu accroche.
