@@ -324,3 +324,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 ## SAV-058 — Galerie et accroche château
 - SAV-055 n°21 1000076372 conservée, n°64 sm-int-21 exclue galerie, comparaison visuelle OK. 115 photos attendues. Accroche ce-lead retour après virgule, script v058, badge SAV-058. Relecture et anti-Base64 OK. Recette publique à confirmer.
 - P1 EN ATTENTE : couples SAV-055 25/53 et 56/60 ne correspondent pas visuellement dans la reconstruction (jardin/chambre et fenêtre/table). Ne rien supprimer sans captures ou identification fiable. Reprise : lire registres, vérifier main, identifier les doublons restants et vérifier rendu accroche.
+
+
+## SAV-059 — Phocéa
+- Information confirmée par utilisateur : nom de chambre en référence à Marseille où les propriétaires ont vécu, non à un artiste. Retrait du paragraphe et des boutons de la seule rubrique artistique du château. Autres fiches et plans préservés. Badge SAV-059, script v059, relecture et anti-Base64 OK. Commit 7c8de17329794872a1dddf1cfcc4c169ba15dab0. Recette publique à confirmer. Reprise : lire registres, vérifier main et rendu, doublons SAV-058 toujours en attente.
