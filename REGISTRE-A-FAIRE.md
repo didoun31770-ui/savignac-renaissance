@@ -424,3 +424,5 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 - SAV-085 : Worker créé par Sylvain sur atc-savignac-mail.wispy-dust-cc1c.workers.dev ; diagnostic éditeur TS2345 corrigé dans GitHub par allowHalfOpen:false. Déploiement corrigé et test SMTP encore à confirmer.
 
 - SAV-085 : déploiement Worker confirmé par réponse racine ; secrets SMTP_PASSWORD et TURNSTILE_SECRET et liaison MAIL_LIMIT 8501 visibles en production (capture utilisateur). Page temporaire diagnostic-mail-sav085.html créée, clé publique Turnstile intégrée. Test SMTP/réception et propagation à confirmer. Retirer la page après recette ; finaliser idempotence avant intégration publique.
+
+- SAV-085 — 24/12/2026 : recette réelle réussie : HTTP 200 smtp_accepted, réception du message technique confirmée par Sylvain. SMTP OVH, Turnstile et Worker opérationnels pour ce test. Restent : idempotence durable, intégration formulaire, recette et retrait diagnostic.
