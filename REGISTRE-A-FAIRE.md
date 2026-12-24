@@ -392,3 +392,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-075 — Navigation des suites sur smartphone
 - Maquette approuvée par Sylvain. Onglets Comte/Aile Est/2e étage, Comte par défaut, navigation précédente/suivante et geste horizontal hors galerie, accès depuis titres organigramme. Cartes existantes conservées ; PC conserve trois cartes. Commit 09ecab1705e33949b399faa260912c76ac7f195a. Relecture distante et anti-data:image OK ; tests navigateur, tactile, sticky et propagation PWA à effectuer. Reprise : lire les deux registres et vérifier main.
+
+
+## SAV-076 — Allègement de Séjourner
+- Suppression du bloc se-pause (photo parc/piscine et texte), conservation de l’encart final et des suites. Commit a91d56b5e9bb2c50236a4da7b9e5a557199549c0. Relecture distante et anti-data:image OK ; recette visuelle et propagation à vérifier. Reprise : lire les deux registres et vérifier main.
