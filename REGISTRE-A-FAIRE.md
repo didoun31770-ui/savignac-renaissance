@@ -380,3 +380,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-072 — Volumes historiques et Comte
 - Plans Cadot septembre 2016, pages 3–4 : ordres de grandeur validés par Sylvain, premier étage près de 4,50 m (certaines cotes supérieures), deuxième étage environ 4 m. Descriptif Comte octogonal, bandeaux chambres, cartes suites et présentation architecture enrichis. Commit f9d3a31ea7c214485436895e965f078af0953fd0. Relecture et anti-data:image OK. Recette navigateur et propagation à vérifier ; salle de bains Comte reste à traiter. Reprise : lire les deux registres et vérifier main.
+
+
+## SAV-073 — Salle de bains du Comte
+- Descriptif et équipements validés par Sylvain : environ 9 m², grande douche vitrée, lavabo sur colonne, WC, usage privatif ; aucune mention du sèche-serviettes. Enrichissement éditorial des trois suites terminé. Commit ce0b1d2b60bc6714638dd8381bae1d236c4749f7. Relecture distante et anti-data:image OK ; photos et navigation non modifiées. Recette PC/PWA et propagation à vérifier. Reprise : lire les deux registres et vérifier main avant toute modification.
