@@ -450,3 +450,5 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 - SAV-089.3 : utilisateur valide reprise étapes 1–5 ; coordonnées étape 6 absentes par conception initiale. Correction : sauvegarde et restauration des dix champs autorisés dans sessionStorage uniquement, exclusion jeton Turnstile, suppression sur abandon/succès inchangée. Syntaxe et contrôle anti-image Base64 vérifiés ; recette étape 6 à confirmer.
 
 - 24/12/2026 — SAV-089.3 : validation utilisateur de la restauration des coordonnées après reprise du brouillon. Parcours de réservation et réception SMTP précédemment validés. Version de référence pour livraison ; audit global reporté après Noël. Aucun changement applicatif.
+
+- SAV-089.4 : passerelle événementielle conditionnelle étape 4, huit types, participants distincts des hébergés, précisions, rappel privatisation intégrale et devis. Intégration récapitulatif, SMTP et brouillon de session. Commits f33ca19, 5f74221, e24ebcb, 30f3a48. Contrôles statiques réussis ; recette smartphone avec/sans événement, reprise et réception à confirmer. SAV-089.3 conservée dans historique.
