@@ -384,3 +384,7 @@ Utilisateur confirme la présentation PC à `/?utm_source=chatgpt.com&version=B`
 
 ## SAV-073 — Salle de bains du Comte
 - Descriptif et équipements validés par Sylvain : environ 9 m², grande douche vitrée, lavabo sur colonne, WC, usage privatif ; aucune mention du sèche-serviettes. Enrichissement éditorial des trois suites terminé. Commit ce0b1d2b60bc6714638dd8381bae1d236c4749f7. Relecture distante et anti-data:image OK ; photos et navigation non modifiées. Recette PC/PWA et propagation à vérifier. Reprise : lire les deux registres et vérifier main avant toute modification.
+
+
+## SAV-074 — Simulateur interactif
+- Chambres 1/2/3 sélectionnables au clic, tactile et clavier, synchronisées avec 2/4/6 personnes via le rendu existant. Salle de bains et style conservés. Commit 8e233b92228522084b11dbacc297431297ca7335. Relecture distante et anti-data:image OK ; recette PC/PWA et propagation à vérifier. Reprise : lire les deux registres et vérifier main.
